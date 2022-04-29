@@ -17,6 +17,19 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 
 # Getting Started
 
-//Note: How to add users using ADMIN User(Add Organization, Portfolio, Program Level users)
+## How to add/ Invite Users into AMIGO Organization Hierarchey
+//Note: How to add users using ADMIN User (Add Organization, Portfolio, Program Level users)
+//Note: For Admin (Read/ Write), Non-Admin Users (Read Only)
+
+# AMIGO Utility Bar
+//Note: Use cases for the Global Actions on the Utility Bar
+
+## Road Map
+
+## My Favorites
+
+## Custom User Notification
+
+# Navigating within AMIGO Application
 
 
