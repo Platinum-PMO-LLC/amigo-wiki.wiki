@@ -5,12 +5,16 @@ Systems are something that's fairly technical, so they fall under the technology
 Data tables is probably a technical thing, but also has the word data in it. So from an integrated core perspective, it touches on data and it touches on the technology, the actual technical aspects of storing that data, and something called the data table. So a data table is a display of information traditionally in a tabular form that has rows and columns. So if you think of an Excel spreadsheet, that is a data table, information is stored and then some kind of logical grouping and then you can also take a bunch of these tables and integrate them into something that is called a database. So we use AMIGO to define all the different data tables that are associated with a current state or future state system that is going to be in scope or is gonna be impacted by the scope of our program and or our overall portfolio.
 
 # Data Fields
+Data fields fall under technology. And as you can imagine, data, since it is data related that we're talking about. The actual data fields of information that we're going to be storing within a data table, which is stored within a system. So that's how all these things work together. So a data field is an individual type of data that you want to store into a data table, which if you have a spreadsheet, think about your columns. That column header is the data field itself. And this information stored together and you put all these data fields together within a table and your group does those tables together. This is what's forming something that's called a database.
 
 # Data Cleansing Tracker
+The data cleansing tracker represents, it's a project tracking tool that allows you to look at all your different current legacy data that cannot be corrected through a data migration transformation, and subsequently has to be manually corrected in the legacy environment, or through a temporary staging environment. So what this functionality allows you to do is track that progress, set up a data cleansing plan, and track the progress of all that data cleansing activities to ensure that all cleansing will be completed prior to the start of your production cutover activities.
 
 # Data Mapping Register
+A data mapping register is some special functionality that is used to create a work package where the user needs to document the transformation of data from one system to another. The data mapping registers are typically created when documenting a deliverable that has a deliverable type. That is if a data migration or an interface because those are the two primary types of deliverables that require moving data from one place to another. This functionality allows the user to create multiple data mapping register records, to move field-level data from one place to another. It also allows the user to create transformation rules associated with each one of these data mapping register records to instruct the developer on just how to transform that field-level data from one system to another.
 
 # Data Mapping Rules
+Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.
 
 # Data Migration Execution Statistics
 
