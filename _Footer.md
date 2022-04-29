@@ -3,4 +3,5 @@ AMIGO Documentation
 | ---            | :--        |         --: |      :-:     |
 
 
---:> > > > > > > > > > Right Align
+A
+> Right Align
