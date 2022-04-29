@@ -1,5 +1,6 @@
 Welcome to the amigo-wiki wiki!
 Table Of Content
+##
 ### [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
 ### [AMIGO Road Map](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
 * [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization)
