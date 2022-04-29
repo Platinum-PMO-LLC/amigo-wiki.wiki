@@ -32,4 +32,8 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 
 # Navigating within AMIGO Application
 
+//Note: get points from the Teams Recording: Time stamp: 23 Minutes
+
+
+
 
