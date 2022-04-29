@@ -7,3 +7,14 @@ Applying one or multiple methodologies is not an issue either. As one of the cor
 ## Target Audience  
 This User manual is the guide for Admins, and other licensed users of the AMIGO software to create, update the different Project Management and Tracking Objects as listed in this document.  
 
+# Table Of Content
+
+## Section A
+
+### Doc A
+
+### Doc B
+
+### Doc C
+
+
