@@ -1,0 +1,9 @@
+# Introduction
+
+## Amigo Background and Description
+Platinum PMO believes that once the whole organization(employees, consultants and vendors alike) sees the interdependent pieces of the Digital Transformation puzzle, and how important each granular part is, making sure there is a way to thread the needle throughout, gives real clarity and understanding to it all. This is done by the Platinum PMO Software solution known as AMIGO. It provides unparalleled optics, interactivity, capabilities, and management of a program or project down to the work package level. Granular indeed!
+Applying one or multiple methodologies is not an issue either. As one of the core values is the RACI matrix integrated within the solution that ties each project element (Work Packages, Tests, Code, etc.) and the groups or people attached to those elements, regardless how far apart they are located, by what specific swim lane, or team they are a part of.
+
+## Target Audience  
+This User manual is the guide for Admins, and other licensed users of the AMIGO software to create, update the different Project Management and Tracking Objects as listed in this document.  
+
