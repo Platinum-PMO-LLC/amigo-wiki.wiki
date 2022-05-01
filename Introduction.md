@@ -5,13 +5,13 @@ Applying one or multiple methodologies is not an issue either. As one of the cor
 # Target Audience  
 This User manual is the guide for Admins, and other licensed users of the AMIGO software to create, update the different Project Management and Tracking Objects as listed in this document.  
 
-# Installation
+# Pre Installation Tasks (ADMIN Only)
 
-//Note: Add Prequisits
+![img.png](img.png)
 
 # Post Installation Tasks (ADMIN Only)
 
-//Note: Need to add list of Post Installation Tasks from Cutover Document
+![img_1.png](img_1.png)
 
 # Getting Started
 
