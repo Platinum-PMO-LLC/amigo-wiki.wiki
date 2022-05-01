@@ -1,7 +1,9 @@
-<details>
-<summary>AMIGO WIKI</summary>
-### [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
-### [AMIGO Road Map](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
+<details><summary>AMIGO WIKI</summary>
+
+ ### [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
+ <details> 
+    <summary> AMIGO Road Map </summary>
+
 * [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization)
 * [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
 * [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
@@ -16,4 +18,5 @@
 * [Time And Expense](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-and-Expense)
 * [Report and Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-and-Expense)
 * [AMIGO Planner (Optional)](https://amigo.my.salesforce.com)
+</details>
 </details>
