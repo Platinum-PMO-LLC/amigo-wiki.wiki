@@ -7,11 +7,11 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 
 # Pre Installation Tasks (ADMIN Only)
 
-![img.png](img.png)
+![img.png](image-resources/img.png)
 
 # Post Installation Tasks (ADMIN Only)
 
-![img_1.png](img_1.png)
+![img_1.png](image-resources/img_1.png)
 
 # Getting Started
 
