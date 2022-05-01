@@ -1,7 +1,7 @@
-<details><summary>AMIGO WIKI</summary>
+# <details><summary> AMIGO WIKI</summary>
 
- ### [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
- <details> 
+ ## [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
+<details> 
     <summary> AMIGO Road Map </summary>
 
 * [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization)
