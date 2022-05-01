@@ -1,4 +1,4 @@
-# <details><summary> AMIGO WIKI</summary>
+<details><summary> AMIGO WIKI</summary>
 
  ## [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
 <details> 
