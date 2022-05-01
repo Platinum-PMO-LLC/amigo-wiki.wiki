@@ -1,7 +1,4 @@
-Table of Content
-##
 ### [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
-##
 ### [Road Map](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
 * [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization)
 * [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
