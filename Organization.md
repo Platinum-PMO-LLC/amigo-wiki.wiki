@@ -15,7 +15,8 @@ Notes:in our AMIGO platform and goals do tie to the hierarchy, I recommend putti
 
 # Objectives
 Notes:An objective is a specific, measurable activity that you will do to work towards your overall goal. That's what we talked about using the SMART acronym. You could set up objectives any way that you want within AMIGO. However, what we try to do is define a very SMART goal. We want to understand how we're going to achieve that SMART goal, and we use objectives to do that. So in this example, we talked about increasing revenues by 25% in Q4 of next year to improve shareholder value. This lays out what the SMART goal is. The objectives are how we're going to go about doing that. So, we need to increase our market share. We need to enter three new markets. We need to reduce abandoned online shopping carts by thirty-five percent. And those are some of the objectives that we have tied to this fictitious goal in this example. So, again, this is just one way to set up your objectives. 
-![Copy of Schema relationship (5)](https://user-images.githubusercontent.com/85743317/166230875-b3cddaaa-9538-4df4-af64-0f04de2db1f9.jpeg)
+
+
 
 
 # Measures and Metrics
