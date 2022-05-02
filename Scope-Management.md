@@ -21,7 +21,6 @@ An AMIGO gate provides functionality to assess where you are. Your program is a 
 An AMIGO gate metric and its corresponding results provide the functionality to establish exactly how one will be measured when completing a program gate. AMIGOs gate metric and results from functionality allow program leadership to establish upfront the metrics by which a gate will be completed, the method by which the metric will be measured, and what the definition of done is for that metric. This functionality also provides the capability to capture the actual results of the gate metric along with the RACI level sign off for each one of these established metrics.
 ![Blank diagram (6)](https://user-images.githubusercontent.com/85743317/166223529-0a8b5eb0-7247-49d6-a7a3-cc1067e34537.jpeg)
 
-
 # Objects
 An object in AMIGO refers to any combination of variables functions and or data structures. And are commonly used to reference things such as customer, product, vendor, assets, general ledger, orders, resources. Really could be anything that you want an object to be. It's used to tie AMIGO functionality and teams together using a common reference. The key thing that you need to understand about the object is that it is a key driver for the AMIGO AI messenger and you'll see that objects are tied to a lot of different things within the AMIGO platform. So on the right-hand side, here are some examples of what objects can be. Again predefined however you deem necessary for your implementation.
 ![Copy of Schema relationship (3)](https://user-images.githubusercontent.com/85743317/166224609-2e576017-adb3-4d3f-b94d-fe224a1e473a.jpeg)
@@ -32,11 +31,4 @@ We have predecessor objects and successor objects. These are what we refer to as
 
 # Change Request Log
 An AMIGO change request refers to the documentation by which a user requests a change to the scope of the program. Traditionally speaking a lot of money flows through change requests. Therefore, we built a very robust change control process within the AMIGO platform. Change control is a common process for resolving the requested changes to a program. It's the process whereby documents, deliverables, or baselines associated with a program are identified, documented, approved, or rejected. So there are a few relationships that are associated with an AMIGO change request.
-
-
-
-
-
-
-
-
+![Schema relationship](https://user-images.githubusercontent.com/85743317/166226319-666ce3ce-6a07-46f3-8d1a-e2c23e9701e1.jpeg)
