@@ -1,13 +1,12 @@
 # Deliverable Types
-## A mechanism to categorize the types of deliverables you want to create for your projects and programs
 A deliverable type is a mechanism to categorize the types of deliverables you want to create for your projects and programs.Typical deliverable types include reports. Interfaces. Conversions. Enhancements. Workflows. Test program documents. Project documents. You can do this in a variety of different ways. It's just how you want to categorize. These are some examples that I'm giving you right now. But basically, however, you want to classify types of deliverables that you're going to be executing for your programs, your AMIGO administrator will work through program leadership to define the deliverable types for your program and they will maintain those.
 
 # Work Package Types
-## A way of categorizing the standard types of work packages that are typically going to be needed to complete 
 A work package type is a way of categorizing the standard types of work packages that are typically going to be needed to complete one of its corresponding deliverable types. So the example I want to give you if you are creating a report deliverable type as an example, then at a minimum, you're probably going to want to create three separate work package types. You're going to have a report functional design work package. You're gonna have to report the technical design work package and then you're going to have the report development and the corresponding unit test results work package.
+
 # CFG Approvals
-## Behind the scenes configuration on the approval rules for every piece of functionality that requires a RACI chart approval
 CFG approvals are the behind the scenes configuration on the approval rules for every piece of functionality that requires a RACI chart approval. AMIGO applies all the standard configurations that were responsible, accountable, consulted, and informed parties are approvals for the documents using the approval functionality. However, you can change this based on your own custom configurations to either more tightly or more loosely govern each piece of functionality requiring our RACI chart approval. Now your AMIGO administrator will work with your program leadership to define their approval requirements for each one of these approval components within the AMIGO platform. 
+
 # Insights and Accelerators
 
 What is an insight or an accelerator? Are those key pieces of information that you or your systems integrator bring to the table to help provide deeper insights into what you're trying to accomplish or accelerate to help accomplish it faster?
