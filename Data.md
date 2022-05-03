@@ -38,6 +38,8 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 # Data Domains
 
+![Blank diagram - Page 1](https://user-images.githubusercontent.com/85743317/166438665-773343b1-eb91-4854-aae0-b425a9684479.jpeg)
+
 # Data Quality Rules
 
 # Strategic Datum
