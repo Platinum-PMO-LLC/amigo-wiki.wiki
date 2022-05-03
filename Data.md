@@ -33,7 +33,7 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 # Data Migration Execution Statistics
 
-![Copy of Schema relationship1 - Page 1 (4)](https://user-images.githubusercontent.com/85743317/166437927-786f9884-b724-4ba1-bbbf-fc98f182509f.jpeg)
+![Copy of Schema relationship1 - Page 1 (5)](https://user-images.githubusercontent.com/85743317/166438055-73458807-a5a1-432c-b6ea-e932f0589272.jpeg)
 
 
 # Data Domains
