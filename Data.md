@@ -31,12 +31,12 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 ![Copy of Schema relationship1 - Page 1 (3)](https://user-images.githubusercontent.com/85743317/166436050-0b045f79-ce8f-4009-bf08-a47065ba89ee.jpeg)
 
-# Data Migration Execution Statistics
+# [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics)
 
 ![Copy of Schema relationship1 - Page 1 (5)](https://user-images.githubusercontent.com/85743317/166438055-73458807-a5a1-432c-b6ea-e932f0589272.jpeg)
 
 
-# Data Domains
+# [Data Domains](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Domains)
 
 ![Blank diagram - Page 1](https://user-images.githubusercontent.com/85743317/166438665-773343b1-eb91-4854-aae0-b425a9684479.jpeg)
 
