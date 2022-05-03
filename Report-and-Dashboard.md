@@ -1,5 +1,4 @@
-# Report
-## Note
+# [Reports](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Reports)
 A report is a list of records that meet the criteria you define. It’s displayed in Salesforce in rows and columns, and can be filtered, grouped, or displayed in a graphical chart.Every report is stored in a folder. Folders can be public, hidden, or shared, and can be set to read-only or read/write. You control who has access to the contents of the folder based on roles, permissions, public groups, and license types. You can make a folder available to your entire organization, or make it private so that only the owner has access.
 # Dashboard
 
