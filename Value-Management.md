@@ -1,6 +1,6 @@
 # [Benifit Tracking](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Benifit-Tracking)
 
-# Benefits Tracking Details
+# [Benefit Tracking Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Benefit-Tracking-Details)
 
 # Costs
 
