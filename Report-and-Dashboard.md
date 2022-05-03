@@ -3,6 +3,6 @@ A report is a list of records that meet the criteria you define. It’s displaye
 # [Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Dashboard)
 
 A dashboard is a visual display of key metrics and trends for records in your org. The relationship between a dashboard component and report is 1:1; for each dashboard component, there is a single underlying report. However, you can use the same report in multiple dashboard components on a single dashboard (e.g., use the same report in both a bar chart and pie chart). Multiple dashboard components can be shown together on a single dashboard page layout, creating a powerful visual display and a way to consume multiple reports that often have a common theme, like sales performance, customer support, etc.
-# My Massages
+# [My Messages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Messages)
 
 In Experience Builder, click the Profile Header component on the Home page and select Include My Messages. The My Messages link appears in the user profile dropdown menu. Optionally, add other components to your pages to facilitate easy access to direct messages.
