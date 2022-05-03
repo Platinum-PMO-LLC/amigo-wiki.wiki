@@ -24,5 +24,7 @@ The user timeline or My Message impacts everything that's going on. It's really 
 # Workstreams
 In terms of AMIGO, a workstream is a group of individuals who work on assigned tasks to complete either a work package, a deliverable, and/or a project. Now, in complex projects, programs, and processes, work is performed by people in several areas of an organization that has different specialties or different skills. We use workstream functionality to define those functional and technical teams that are collectively contributing to our business processes, our technologies, our data, our projects, and our programs.So in terms of relationships within AMIGO coming to the workstream level, a workstream will have something called workstream roles and this will be represented as individual specialties or these specialized roles that one has within a given workstream. It works when you can have many of these types of specialty roles. However, a workstream role can only be associated with one workstream. Then we have our insights and accelerators, which are those custom defined resources in leading practices and how to best use the workstream capabilities for your organization. And then last but not least, our historical comments and this is the updates that we're going to make to the workstream information any time something changes.
 
+![Copy of Schema relationship1 - Page 1 (4)](https://user-images.githubusercontent.com/85743317/166458823-191626df-3b4b-496b-85ad-92a9d924e867.jpeg)
+
 # Users
 Note:
