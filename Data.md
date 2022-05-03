@@ -3,7 +3,7 @@ Systems are something that's fairly technical, so they fall under the technology
 
 ![Copy of Schema relationship1 (2)](https://user-images.githubusercontent.com/85743317/166417549-0e3b205f-21ac-4424-8b10-dd511946abba.jpeg)
 
-# Data Tables
+# [Data Tables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Tables)
 Data tables is probably a technical thing, but also has the word data in it. So from an integrated core perspective, it touches on data and it touches on the technology, the actual technical aspects of storing that data, and something called the data table. So a data table is a display of information traditionally in a tabular form that has rows and columns. So if you think of an Excel spreadsheet, that is a data table, information is stored and then some kind of logical grouping and then you can also take a bunch of these tables and integrate them into something that is called a database. So we use AMIGO to define all the different data tables that are associated with a current state or future state system that is going to be in scope or is gonna be impacted by the scope of our program and or our overall portfolio.
 
 ![Copy of Schema relationship1 (3)](https://user-images.githubusercontent.com/85743317/166423822-ff91d73e-d402-4f95-9c15-d3f55e1ad03e.jpeg)
