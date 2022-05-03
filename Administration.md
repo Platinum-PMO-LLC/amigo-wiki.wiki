@@ -6,7 +6,7 @@ A deliverable type is a mechanism to categorize the types of deliverables you wa
 A work package type is a way of categorizing the standard types of work packages that are typically going to be needed to complete one of its corresponding deliverable types. So the example I want to give you if you are creating a report deliverable type as an example, then at a minimum, you're probably going to want to create three separate work package types. You're going to have a report functional design work package. You're gonna have to report the technical design work package and then you're going to have the report development and the corresponding unit test results work package.
 ![Copy of Schema relationship1 (1)](https://user-images.githubusercontent.com/85743317/166417026-5bce7a13-d64c-4137-80ca-4045b24e1829.jpeg)
 
-# CFG Approvals
+# [CFG Approval](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/CFG-Approval)
 CFG approvals are the behind the scenes configuration on the approval rules for every piece of functionality that requires a RACI chart approval. AMIGO applies all the standard configurations that were responsible, accountable, consulted, and informed parties are approvals for the documents using the approval functionality. However, you can change this based on your own custom configurations to either more tightly or more loosely govern each piece of functionality requiring our RACI chart approval. Now your AMIGO administrator will work with your program leadership to define their approval requirements for each one of these approval components within the AMIGO platform. 
 
 # Insights and Accelerators
