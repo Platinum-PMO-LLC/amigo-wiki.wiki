@@ -33,6 +33,9 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 # Data Migration Execution Statistics
 
+![Copy of Schema relationship1 - Page 1 (4)](https://user-images.githubusercontent.com/85743317/166437927-786f9884-b724-4ba1-bbbf-fc98f182509f.jpeg)
+
+
 # Data Domains
 
 # Data Quality Rules
