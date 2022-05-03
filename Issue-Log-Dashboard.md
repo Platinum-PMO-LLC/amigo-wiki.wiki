@@ -1,3 +1,7 @@
+# Introduction
+
+## Schema (If Applicable)
+## Issue Log Dashboard
 ### Open By Organization
 ### Open By Portfolio
 ### Open By Program
