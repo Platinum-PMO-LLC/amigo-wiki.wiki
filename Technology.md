@@ -1,4 +1,4 @@
-# Systems
+# [Systems](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Systems)
 Systems are something that's fairly technical, so they fall under the technology components of our integrated core. And a system is traditionally comprised of some kind of user interface, some business logic, some kind of database. And they're all designed together to connect an organization's parts and steps, all working together to achieve some sort of business strategy. And within AMIGO, what we're trying to do is define all the current state systems and all the future state systems that are going to be in scope, or are going to be impacted by the scope of our programs and or our portfolios within a given organization.
 
 # Environments
