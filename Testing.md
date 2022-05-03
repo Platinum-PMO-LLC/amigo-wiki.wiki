@@ -1,4 +1,4 @@
-# Test Plan
+# [Test Plan](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Plan)
 
 # Test Plan Details
 
