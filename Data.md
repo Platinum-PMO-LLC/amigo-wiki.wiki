@@ -14,7 +14,7 @@ Data fields fall under technology. And as you can imagine, data, since it is dat
 ![Copy of Schema relationship1 (4)](https://user-images.githubusercontent.com/85743317/166424167-9e8b673b-89ec-47a9-8eaa-1235211d8620.jpeg)
 
 
-# Data Cleansing Tracker
+# [Data Cleansing Tracker](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Cleansing-Tracker)
 The data cleansing tracker represents, it's a project tracking tool that allows you to look at all your different current legacy data that cannot be corrected through a data migration transformation, and subsequently has to be manually corrected in the legacy environment, or through a temporary staging environment. So what this functionality allows you to do is track that progress, set up a data cleansing plan, and track the progress of all that data cleansing activities to ensure that all cleansing will be completed prior to the start of your production cutover activities.
 
 ![Copy of Schema relationship1 - Page 1](https://user-images.githubusercontent.com/85743317/166425064-c32789cb-75b4-41cc-ac04-50d5e332b191.jpeg)
