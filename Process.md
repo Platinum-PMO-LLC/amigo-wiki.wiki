@@ -1,4 +1,4 @@
-# Business Process
+#[Business Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Business-Process)
 A business process is part of a business process hierarchy, which is a representation of the course of decomposition of complex processes into their lower-level processes. Basically taking those big rock processes and breaking them down into smaller rocks. Now, AMIGO supports unlimited decomposition. However, we do recommend that your hierarchies have no more than five levels. Were they a fourth or fifth level of your business process, decomposition is getting down to the lowest level, which we refer to as the elementary procedure AMIGO. Business processes can also be part of a business process flow, which is a representation of the sub-processes required to complete a defined process. And this is usually done at a level 3 or level 4 getting down into how processes secrets with one another.
 
 # Business Transaction Library
