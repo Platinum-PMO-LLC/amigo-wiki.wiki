@@ -1,4 +1,4 @@
-# Deliverable Types
+# [Deliverable Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverable-Types)
 A deliverable type is a mechanism to categorize the types of deliverables you want to create for your projects and programs. Typical deliverable types include reports. Interfaces. Conversions. Enhancements. Workflows. Test program documents. Project documents. You can do this in a variety of different ways. It's just how you want to categorize. These are some examples that I'm giving you right now. But basically, however, you want to classify types of deliverables that you're going to be executing for your programs, your AMIGO administrator will work through program leadership to define the deliverable types for your program and they will maintain those.
 ![Copy of Schema relationship1](https://user-images.githubusercontent.com/85743317/166416638-6b3b49a2-abd5-422d-bef9-9eb6ef8b0b22.jpeg)
 
