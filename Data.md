@@ -26,7 +26,7 @@ A data mapping register is some special functionality that is used to create a w
 ![Copy of Schema relationship1 - Page 1 (2)](https://user-images.githubusercontent.com/85743317/166435221-e9481b40-1fc2-4253-9859-eef9245a01c0.jpeg)
 
 
-# Data Mapping Rules
+# [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules)
 Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.
 
 ![Copy of Schema relationship1 - Page 1 (3)](https://user-images.githubusercontent.com/85743317/166436050-0b045f79-ce8f-4009-bf08-a47065ba89ee.jpeg)
