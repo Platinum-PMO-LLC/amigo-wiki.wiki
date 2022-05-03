@@ -1,0 +1,1 @@
+###  To create approval processes, Go to Setup -> type approval process and select it from the Quick Find box -> Select the object for which you want to create approval process from the ‘Manage Approval Processes For’ dropdown bar -> Create New Approval Process - > select Use Jump Start Wizard. 
