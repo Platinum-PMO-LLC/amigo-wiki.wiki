@@ -1,5 +1,4 @@
-# Time Reports
-## Time reports start every Monday and on every Sunday following the ISO eighty-six
+# [Time Reports](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-Reports)
 Time reports start every Monday and on every Sunday following the ISO eighty-six. So one standard. However, there are a couple of things that are a little bit different for the end of the month and the beginning of the month's time. Reports can be partial weeks at the end of the month to allow for a month in accounting and billing. And then a start date of the first week of each month can be any day of the week and their first week will end on the first Sunday of that month.So here are some of the relationships associated with an AMIGO Time report. First, we're going to have the time tracking details. And these are generally the detailed records that show how much time was spent each day working on the work packages that were efforts for that day. Then we have our insights and accelerators and also there custom defined resources and how to best use the AMIGO capabilities for time reporting in your organization. And then we have our historical comments. And this is documenting each time report record and any changes to the time report record that happen over time.
 
 # Time Tracking Details
