@@ -10,4 +10,4 @@ In Experience Builder, click the Profile Header component on the Home page and s
 # [Issue Log Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Issue-Log-Dashboard)
 # [Key Decision Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Key-Decision-Dashboard)
 # [Lesson Learned Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Lesson-Learned-Dashboard)
-# Risk Register Dashboard
+# [Risk Register Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Risk-Register-Dashboard)
