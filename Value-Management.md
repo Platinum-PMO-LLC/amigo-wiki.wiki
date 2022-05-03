@@ -4,6 +4,6 @@
 
 # [costs Tracking](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Costs)
 
-# Cost Tracking Details
+# [Costs Tracking Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Costs-Tracking-Details)
 
 # Program Financials
