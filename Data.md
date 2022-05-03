@@ -23,7 +23,7 @@ The data cleansing tracker represents, it's a project tracking tool that allows 
 # Data Mapping Register
 A data mapping register is some special functionality that is used to create a work package where the user needs to document the transformation of data from one system to another. The data mapping registers are typically created when documenting a deliverable that has a deliverable type. That is if a data migration or an interface because those are the two primary types of deliverables that require moving data from one place to another. This functionality allows the user to create multiple data mapping register records, to move field-level data from one place to another. It also allows the user to create transformation rules associated with each one of these data mapping register records to instruct the developer on just how to transform that field-level data from one system to another.
 
-![Copy of Schema relationship1 - Page 1 (1)](https://user-images.githubusercontent.com/85743317/166434932-76ddb8b4-b09b-4175-8dfc-4e22d2bc9fb2.jpeg)
+![Copy of Schema relationship1 - Page 1 (2)](https://user-images.githubusercontent.com/85743317/166435221-e9481b40-1fc2-4253-9859-eef9245a01c0.jpeg)
 
 
 # Data Mapping Rules
