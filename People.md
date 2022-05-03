@@ -7,6 +7,8 @@ An AMIGO security profile is to find that the collection of those application sy
 # Stakeholder Groups
 An AMIGO stakeholder group is a group of individuals or organizations whose decisions or actions can affect the actions of an organization. For our programs and our projects, stakeholders and stakeholder groups are typically members of project teams or project managers: Executives, project sponsors, customers, suppliers, and users. Anyone basically can become part of a stake as a stakeholder or can be part of a stakeholder group. And stakeholders are those individuals who are somehow either directly or indirectly invested in the project and who can affect your project at any point along the way. Given the type of influence and impact, they may have on a project or a program and your overall program's outcome. Now there are a couple of key relationships associated with the AMIGO stakeholder group level. The first and foremost is the RACI chart because we actually use the RACI chart functionality to define members of a given stakeholder group. Now a stakeholder group is usually a group, and there's no leader. But if you do have some type of leadership or hierarchy, you can use the RACI chart functionality to define that. You could set up the person who's going to be responsible for that stakeholder group and the person who's going to be accountable for that stakeholder group. Otherwise, you can just set everyone up equally and put them as consultants in your stakeholder group, and they're all treated equally.
 
+![Copy of Schema relationship1 - Page 1 (6)](https://user-images.githubusercontent.com/85743317/166459831-5064075e-70db-45b8-9f6c-14bd7bc95ee6.jpeg)
+
 # Roles
 Note:
 
