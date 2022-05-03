@@ -1,3 +1,7 @@
+# Introduction
+
+## Schema (If Applicable)
+## Change Request Log Dashboard
 ### Change Request Exposure
 ### Changes Approved
 ### Change Request By Portfolio
