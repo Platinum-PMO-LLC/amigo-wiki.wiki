@@ -6,3 +6,8 @@ A dashboard is a visual display of key metrics and trends for records in your or
 # [My Messages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Messages)
 
 In Experience Builder, click the Profile Header component on the Home page and select Include My Messages. The My Messages link appears in the user profile dropdown menu. Optionally, add other components to your pages to facilitate easy access to direct messages.
+# Change Request Log Dashboard
+# Issue Log Dashboard
+# Key Decision Dashboard
+# Lesson Learned Dashboard
+# Risk Register Dashboard
