@@ -8,7 +8,7 @@ Data tables is probably a technical thing, but also has the word data in it. So 
 
 ![Copy of Schema relationship1 (3)](https://user-images.githubusercontent.com/85743317/166423822-ff91d73e-d402-4f95-9c15-d3f55e1ad03e.jpeg)
 
-# Data Fields
+# [Data Fields](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Fields)
 Data fields fall under technology. And as you can imagine, data, since it is data related that we're talking about. The actual data fields of information that we're going to be storing within a data table, which is stored within a system. So that's how all these things work together. So a data field is an individual type of data that you want to store into a data table, which if you have a spreadsheet, think about your columns. That column header is the data field itself. And this information stored together and you put all these data fields together within a table and your group does those tables together. This is what's forming something that's called a database.
 
 ![Copy of Schema relationship1 (4)](https://user-images.githubusercontent.com/85743317/166424167-9e8b673b-89ec-47a9-8eaa-1235211d8620.jpeg)
