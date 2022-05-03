@@ -42,4 +42,6 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 # Data Quality Rules
 
+![Blank diagram - Page 1 (1)](https://user-images.githubusercontent.com/85743317/166449505-72fee413-fb7a-4384-8000-d81579f8cafc.jpeg)
+
 # Strategic Datum
