@@ -19,7 +19,7 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 # AMIGO Utility Bar
 
 
-//Note: Use cases for the Global Actions on the Utility Bar
+
 
 ## Road Map
 It's the platform that allows the Salesforce community to directly upvote which features they want to see as part of the Salesforce product.
