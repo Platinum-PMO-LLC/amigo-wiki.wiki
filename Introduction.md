@@ -42,8 +42,15 @@ By this an user can configure if he/she will be responsible/informed then he or 
 
 
 # Navigating within AMIGO Application
-
-//Note: get points from the Teams Recording: Time stamp: 23 Minutes
+Road Map is not only the navigation process there are many other option like Tab selection,kanban view,Table view,Lists and Details view are used for the navigation purpose.
+* Tab
+Tab in Salesforce is a User Interface to build records for objects and view records in objects. Objects are the database tables that permit us to store data specific to the organization.
+* Kanban View
+Kanban views show records in a graphical way that helps you monitor your work and keep deals moving ahead. Kanban views are available for most objects, with exceptions such as tasks.
+* Table View
+Table View display will allow you to easily view your data in rows, wrap text, and resize or sort by any column.
+* Lists and details View
+With List Views you can quickly see particular segments of your data. Instead of spending the time to build a report when you just need to sort by one field (such a state or lead source), you can create a List View.
 
 
 
