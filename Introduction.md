@@ -24,6 +24,7 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 
 ## Road Map
 ![road map](https://user-images.githubusercontent.com/104622593/166637157-973f3047-33b0-4432-afb4-c62dd0ed1185.png)
+## My Favorites
 ![My favourite](https://user-images.githubusercontent.com/104622593/166636638-51fbe48c-a3a6-47d6-9966-950460f0c3c6.png)
 
 
