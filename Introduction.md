@@ -30,7 +30,7 @@ Road Map is needed for the navigation purpose.
 ## My Favorites
 My Favorites let you quickly access frequently used object in Salesforce. They're similar to bookmarks in a web browser but better because your favorites are available no matter which device or browser you use to log into Lightning Experience.
 Objects which are used by an user on a random basis from Road Map can be kept in My favorite for regular uses.
-![My favourite](https://user-images.githubusercontent.com/104622593/166636638-51fbe48c-a3a6-47d6-9966-950460f0c3c6.png)
+![My favourite](resources/introduction/My favourite.png)
 
 
 ## Custom User Notification
