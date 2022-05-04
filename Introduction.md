@@ -22,6 +22,8 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 //Note: Use cases for the Global Actions on the Utility Bar
 
 ## Road Map
+It's the platform that allows the Salesforce community to directly upvote which features they want to see as part of the Salesforce product.
+Road Map is needed for the navigation purpose.
 ![road map](https://user-images.githubusercontent.com/104622593/166637157-973f3047-33b0-4432-afb4-c62dd0ed1185.png)
 ## My Favorites
 ![My favourite](https://user-images.githubusercontent.com/104622593/166636638-51fbe48c-a3a6-47d6-9966-950460f0c3c6.png)
