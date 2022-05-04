@@ -36,6 +36,7 @@ Objects which are used by an user on a random basis from Road Map can be kept in
 ## Custom User Notification
 How do I create a custom notification in Salesforce?
 Enter Notification Builder in the Quick Find box in Setup, then select Custom Notifications. Click New and add your Custom Notification Name and API Name, and supported channels. Sends a notification to the desktop notification tray. Sends an in-app and push notification to enabled supported apps.
+By this an user can configure if he/she will be responsible then he or she will get the Mail or not.
 
 ![notifi](https://user-images.githubusercontent.com/104622593/166637816-e1b7ab55-3dd7-42a1-9343-6f9a0d4ef821.png)
 
