@@ -16,12 +16,14 @@ This User manual is the guide for Admins, and other licensed users of the AMIGO 
 # Getting Started
 
 # AMIGO Utility Bar
+
+
 //Note: Use cases for the Global Actions on the Utility Bar
 
 ## Road Map
 ![ba2057db-6d9f-47ef-b483-101b4afa142f](https://user-images.githubusercontent.com/104622593/166630435-dc77d25d-6da3-442b-8602-38ca41756dba.jpg)
 ## My Favorites
-
+![My favourite](https://user-images.githubusercontent.com/104622593/166636638-51fbe48c-a3a6-47d6-9966-950460f0c3c6.png)
 
 
 ## Custom User Notification
