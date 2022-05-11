@@ -13,9 +13,8 @@ A work package type is a way of categorizing the standard types of work packages
 # [CFG Approval](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/CFG-Approval)
 CFG approvals are the behind the scenes configuration on the approval rules for every piece of functionality that requires a RACI chart approval. AMIGO applies all the standard configurations that were responsible, accountable, consulted, and informed parties are approvals for the documents using the approval functionality. However, you can change this based on your own custom configurations to either more tightly or more loosely govern each piece of functionality requiring our RACI chart approval. Now your AMIGO administrator will work with your program leadership to define their approval requirements for each one of these approval components within the AMIGO platform. 
 
-# [Insights and Accelerators](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators)
-
 # Reference - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
 
+# [Insights and Accelerators](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators)
 What is an insight or an accelerator? Are those key pieces of information that you or your systems integrator bring to the table to help provide deeper insights into what you're trying to accomplish or accelerate to help accomplish it faster?
 As part of the AMIGO installation package, we provide you some program, leadership insights and accelerators, program management inside accelerators, and some how-to-use AMIGO accelerators as part of the standard package. And if these do not work for your organization, you're more than welcome to remove them if you choose to. Your AMIGO administrator will work with your program leaders and your solution integrators to update these insights and accelerators on a case by case basis. So if your solutions integrators have some standard insights and accelerators, they would like to add as part of the AMIGO package. They're more than welcome to do that as well. And we'll show you how to do that.
