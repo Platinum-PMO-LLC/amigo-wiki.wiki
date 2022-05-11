@@ -3,7 +3,6 @@ Time reports start every Monday and on every Sunday following the ISO eighty-six
 
 # [Time Tracking Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-Tracking-Details)
  Time tracking details are the detailed records with any time report that show how much time was spent each day working on the work packages that were an effort. Now, as a user, you can have as much time tracking details assigned to any day of the week and a day of that time reporting period. It all depends on the number of work packages that you worked on during a given day as needed.Here are some of the relationships associated with a time tracking detail record within Armijo. Well, first you have the time tracking report itself. And this is the report that the detailed record is associated with. A detailed record can only be associated with a one-time tracking report and a time track and report can have many detailed records. Then you have the time approver. Now, the time approver is actually associated with the detailed record of the time tracking detailed record within the TIME report.
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
 
 
 # [Expense Report](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Expense-Report)
@@ -12,4 +11,5 @@ When looking at our AMIGO platform diagram, expense reports are a people-based a
 # [Expanse Tracking](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Expanse-Traching) 
 Expense tracking details are those detailed records or think of your detailed receipts that show just how much an expense was and how it should be categorized and tracked to our projects within our programs.Within AMIGO we have the expense track and report and all our tracking details are going to be associated with a given expense report. Now, especially poor can have many expenses tracking details, but that expense tracking detail can only be associated with one and only one expense report
 
+## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
 
