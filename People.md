@@ -29,4 +29,4 @@ In terms of AMIGO, a workstream is a group of individuals who work on assigned t
 ![Copy of Schema relationship1 - Page 1 (4)](https://user-images.githubusercontent.com/85743317/166458823-191626df-3b4b-496b-85ad-92a9d924e867.jpeg)
 
 # [Users](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Users)
-Note:
+## Reference: [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
