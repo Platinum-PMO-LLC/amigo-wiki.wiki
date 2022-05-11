@@ -5,7 +5,7 @@
 * [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
 * [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
 * [Technology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Technology)
-* [[Data]](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data)
+* [Data](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data)
 * [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance)
 * [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
 * [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management)
