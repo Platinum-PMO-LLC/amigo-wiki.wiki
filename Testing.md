@@ -15,3 +15,4 @@ As per our AMIGO platform diagram, you can imagine, very similar to our test com
 
 # [Defect Log](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Defect-Log)
 In our AMIGO platform diagram, you can see that defects are part of the governance modules and it ties a lot back to our testing and all the stuff that we were talking about as part of the testing lessons. So what is a defect? Well, a defect is an error, a bug, or a misunderstanding in the design and development of the functionality that you laid out within the design of your program's product. And we used the AMIGO defect log as the functionality to document defects and govern them through the resolution process. So there are a few relationships at the AMIGO defect level.
+## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
