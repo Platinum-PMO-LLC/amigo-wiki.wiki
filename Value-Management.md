@@ -7,3 +7,4 @@
 # [Costs Tracking Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Costs-Tracking-Details)
 
 # [Program Financial](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-Financial)
+## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
