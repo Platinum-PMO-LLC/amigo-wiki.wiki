@@ -2,7 +2,7 @@
 
 ## Schema (If Applicable)
 
-## Available Operations
+## Available Actions
 
 ### Add Template 
 
