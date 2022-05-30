@@ -4,6 +4,13 @@
 
 ## Important Field Dependencies
 
+Object | Usage Notes | Visibility | Filter & Search Criteria
+-- | -- | -- | --
+Hyperlink to Portfolio | Parent |   |  
+Hyperlink to Project | Child |   |  
+  |   |   |  
+
+
 ## Available features
 
 ### Invite User/s
