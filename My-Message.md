@@ -1,9 +1,0 @@
-# Introduction
-
-## Schema (If Applicable)
-
-
-
-
-
-
