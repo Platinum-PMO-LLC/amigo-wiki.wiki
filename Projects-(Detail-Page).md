@@ -66,4 +66,4 @@ Hyperlink to Project | Child |   |  
 
 ### Business Usage
 
-### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map)), [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)), [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
