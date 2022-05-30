@@ -46,6 +46,6 @@ Hyperlink to Project  | Child |   |  
 
 ### Cost Analysis
 
-## Business Usage
+### Business Usage
 
-## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
