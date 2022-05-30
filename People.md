@@ -9,8 +9,7 @@ An AMIGO stakeholder group is a group of individuals or organizations whose deci
 
 ![Copy of Schema relationship1 - Page 1 (6)](https://user-images.githubusercontent.com/85743317/166459831-5064075e-70db-45b8-9f6c-14bd7bc95ee6.jpeg)
 
-# [Roles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Roles)
-Note:
+# [Roles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Roles-(Detail-Page))
 
 # [Resources](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Resources)
 An AMIGO role resource is that individual resource who is assigned to a given workstream role because of their specialized skills, as well as the need for those skills for a given program. Now we assign these role resources to a thing called the worst dream roles, which we've talked about in our previous lesson. Now how do you do your initial capacity planning at the program level to determine the number of resources that are required for each workstream role, the project managers will then go ahead and start assigning actual work packages to the actual role resources via the RACI assignment functionality that is in each one of those sections and perform their individual resource capacity constraint planning to make sure that the work within their projects will be completed in the time allowed by the high-level program plan.
