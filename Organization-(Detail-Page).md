@@ -1,6 +1,6 @@
 # Introduction
 
-## Key Relationship (If Applicable)
+## Key Relationship
 
 ## Important Field Dependencies
 
