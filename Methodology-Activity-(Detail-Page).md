@@ -30,15 +30,15 @@ Hyperlink to Project | Child |   |  
 
 ### Organization Portfolios (Tabular Report)
 
-### POrtfolio Budget Allocation
+### Portfolio Budget Allocation
 
-### Projected Benefits accross Organization
+### Projected Benefits across Organization
 
 ### Realized Benefit Across Organization
 
-### Allocated Budget Accross Portfolio
+### Allocated Budget Across Portfolio
 
-### Used Budget Accross Portfolio
+### Used Budget Across Portfolio
 
 ### Total Budget Already Used
 
