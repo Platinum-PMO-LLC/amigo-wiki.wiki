@@ -1,6 +1,24 @@
 # Introduction
 
-## Schema (If Applicable)
+## Key Relationship
+
+![BusinessTransactionLibrary](https://user-images.githubusercontent.com/85743317/171099286-2806e352-45d0-4075-a4dc-d191ca1f3dea.jpeg)
+
+## Important Field Dependencies
+
+<html>
+<body>
+<!--StartFragment-->
+
+Object | Usage Notes | Visibility | Filter & Search Criteria
+-- | -- | -- | --
+Hyperlink to Portfolio | Parent |   |  
+Hyperlink to Project | Child |   |  
+  |   |   |  
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## Available features
 
@@ -14,15 +32,15 @@
 
 ### Organization Portfolios (Tabular Report)
 
-### POrtfolio Budget Allocation
+### Portfolio Budget Allocation
 
-### Projected Benefits accross Organization
+### Projected Benefits across Organization
 
 ### Realized Benefit Across Organization
 
-### Allocated Budget Accross Portfolio
+### Allocated Budget Across Portfolio
 
-### Used Budget Accross Portfolio
+### Used Budget Across Portfolio
 
 ### Total Budget Already Used
 
@@ -31,3 +49,7 @@
 ### Benefit Analysis
 
 ### Cost Analysis
+
+## Business Usage
+
+## References - [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
