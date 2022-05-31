@@ -13,10 +13,8 @@ The data cleansing tracker represents, it's a project tracking tool that allows 
 # [Data Mapping Register](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Register-(Detail-Page))
 A data mapping register is some special functionality that is used to create a work package where the user needs to document the transformation of data from one system to another. The data mapping registers are typically created when documenting a deliverable that has a deliverable type. That is if a data migration or an interface because those are the two primary types of deliverables that require moving data from one place to another. This functionality allows the user to create multiple data mapping register records, to move field-level data from one place to another. It also allows the user to create transformation rules associated with each one of these data mapping register records to instruct the developer on just how to transform that field-level data from one system to another.
 
-# [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules)
+# [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules-(Detail-Page))
 Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.
-
-![Copy of Schema relationship1 - Page 1 (3)](https://user-images.githubusercontent.com/85743317/166436050-0b045f79-ce8f-4009-bf08-a47065ba89ee.jpeg)
 
 # [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics)
 
