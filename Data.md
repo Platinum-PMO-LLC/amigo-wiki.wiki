@@ -10,11 +10,8 @@ Data fields fall under technology. And as you can imagine, data, since it is dat
 # [Data Cleansing Tracker](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Cleansing-Tracker-(Detail-Page))
 The data cleansing tracker represents, it's a project tracking tool that allows you to look at all your different current legacy data that cannot be corrected through a data migration transformation, and subsequently has to be manually corrected in the legacy environment, or through a temporary staging environment. So what this functionality allows you to do is track that progress, set up a data cleansing plan, and track the progress of all that data cleansing activities to ensure that all cleansing will be completed prior to the start of your production cutover activities.
 
-# [Data Mapping Register](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Register)
+# [Data Mapping Register](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Register-(Detail-Page))
 A data mapping register is some special functionality that is used to create a work package where the user needs to document the transformation of data from one system to another. The data mapping registers are typically created when documenting a deliverable that has a deliverable type. That is if a data migration or an interface because those are the two primary types of deliverables that require moving data from one place to another. This functionality allows the user to create multiple data mapping register records, to move field-level data from one place to another. It also allows the user to create transformation rules associated with each one of these data mapping register records to instruct the developer on just how to transform that field-level data from one system to another.
-
-![Copy of Schema relationship1 - Page 1 (2)](https://user-images.githubusercontent.com/85743317/166435221-e9481b40-1fc2-4253-9859-eef9245a01c0.jpeg)
-
 
 # [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules)
 Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.
