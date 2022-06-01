@@ -16,10 +16,7 @@ A data mapping register is some special functionality that is used to create a w
 # [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules-(Detail-Page))
 Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.
 
-# [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics)
-
-![Copy of Schema relationship1 - Page 1 (5)](https://user-images.githubusercontent.com/85743317/166438055-73458807-a5a1-432c-b6ea-e932f0589272.jpeg)
-
+# [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics-(Detail-Page))
 
 # [Data Domains](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Domains)
 
