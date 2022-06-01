@@ -27,10 +27,8 @@ In AMIGO, we want to define how we're going to measure the results of those obje
 
 ![Copy of Schema relationship (6)](https://user-images.githubusercontent.com/85743317/166229225-a5c376e9-4aa3-4eb4-b020-96287d355693.jpeg)
 
-# Meeting Minutes
+# [Measures and Metrics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Measures-and-Metrics-(Detail-Page))
 Meeting minutes are part of our governing processes and we do this as part of our integrated care because this gives us allows us to document and govern all the different meetings that are going on and all the content that's being shared from those meeting minutes and kind of knowing exactly what's coming out of those meetings that everyone is having. So meeting minutes are written or recorded documentation that is used to inform attendees and non-attendees about what was discussed or what happened during a meeting. And we use the AMIGO meeting minutes functionality to capture all that meeting documentation, key decisions, action items, risks, and everything else that is collected and maintained.
-
-![Copy of Schema relationship1 - Page 1 (12)](https://user-images.githubusercontent.com/85743317/166475884-15c97741-c833-4ce1-ae4d-ee953c6b437d.jpeg)
 
 # [Methodology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Methodology-(Detail-Page))
 A methodology is defined as a system of practices, techniques, procedures, and rules used by those who work in a particular discipline. 
