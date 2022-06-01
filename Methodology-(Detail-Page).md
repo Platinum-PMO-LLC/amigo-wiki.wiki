@@ -2,6 +2,8 @@
 
 ## Key Relationship
 
+![Methodology](https://user-images.githubusercontent.com/85743317/171377301-b1652058-26a2-407f-9a2b-b6ea2cfca8ba.jpeg)
+
 ## Important Field Dependencies
 
 <html>
@@ -50,4 +52,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Proccess](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Proccess](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
