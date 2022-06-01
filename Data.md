@@ -18,9 +18,7 @@ Data mapping rule is special functionality that allows a user to create logic ru
 
 # [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics-(Detail-Page))
 
-# [Data Domains](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Domains)
-
-![Blank diagram - Page 1](https://user-images.githubusercontent.com/85743317/166438665-773343b1-eb91-4854-aae0-b425a9684479.jpeg)
+# [Data Domains](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Domains-(Detail-Page))
 
 # [Data Quality Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Quality-Rules)
 
