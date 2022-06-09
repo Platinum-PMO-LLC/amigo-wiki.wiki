@@ -22,7 +22,7 @@ Other than this, using this action button System Admins can also map Organizatio
 
 To Invite a Portfolio Level User to Portfolio records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-of-initiatives-tabular-report)
 
-To Invite a Portfolio Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-of-initiatives-tabular-report)
+To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
 ### Add Portfolio
 
