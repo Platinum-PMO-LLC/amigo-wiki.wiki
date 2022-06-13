@@ -9,6 +9,6 @@ An AMIGO cut overplaying change requests special functionality that allows a cut
 # [Cutover Tasks](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Cutover-Tasks-(Detail-Page))
 An AMIGO cutover task is a single step or a task within an AMIGO cut over project plan. Each individual cutover project plan will be set up as an independent project within your program. Now, as the cutover manager, you will build a cutover task to a given cutover project plan. Now, what're all the tasks that are built into your kind of project plan? The cutover manager will then submit the project for approval. So let's discuss the relationships associated with an AMIGO cutover task. First, we have the project that we've just been talking about where a project can have multiple cutover tasks. However, a cutover task is associated with one and only one project.
 
-# [Gate](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate)
+# [Gate](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate-(Detail-Page))
 
 # [Gate Metrics and Results](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate-Metrics-and-Results)
