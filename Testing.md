@@ -2,7 +2,7 @@
 
 # [Test Plan Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Plan-Details-(Details-Page))
 
-# [Test Scenarios](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Scenario)
+# [Test Scenarios](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Scenario-(Detail-Page))
 A test scenario is a logical grouping of test cases. A test scenario may test the integration across all functional process teams or a subset of process teams within a given program's scope. We use the AMIGO test scenario functionality as the highest level note of the AMIGO Test Library to document all those unique test scenarios that can impact your business and test fail, therefore impacting your program delivery. The AMIGO Test Library is a reusable repository of testing content that can be leveraged over and over again to create an infinite variety of test plans that will be used during your program lifecycle as well beyond your program lifecycle as you're evolving your program and in sustaining your program. And coming up with those regression tests, you can continue to use this library repeatedly. So let's discuss the relationships associated with an AMIGO test scenario at the test scenario level. There is a direct relationship to test scenarios associated with the organization portfolio program and project relationship and test scenarios tied back to a combination of projects within a given program below the test scenario.
 
 # [Test Cases](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Case)
