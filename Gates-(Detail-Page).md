@@ -30,4 +30,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness)
+## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
