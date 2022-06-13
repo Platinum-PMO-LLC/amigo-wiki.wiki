@@ -11,4 +11,4 @@ An AMIGO cutover task is a single step or a task within an AMIGO cut over projec
 
 # [Gates](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gates-(Detail-Page))
 
-# [Gate Metrics and Results](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate-Metrics-and-Results)
+# [Gate Metrics and Results](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate-Metrics-and-Results-(Detail-Page))
