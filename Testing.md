@@ -8,7 +8,7 @@ A test scenario is a logical grouping of test cases. A test scenario may test th
 # [Test Cases](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Case-(Detail-Page))
 A test case, therefore, can have multiple test components. And a test component is a logical grouping of the steps that are used to test the transaction. And that transaction actually being the business process procedure or a component of a business process procedure that could be part of a given work package. What we're trying to do at the test component level is a test to validate that the system functions according to the business requirements and or the converted data.
 
-# [Test Components](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Components)
+# [Test Components](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Components-(Detail-Page))
 A test component is a logical grouping of the steps that are used to test a transaction that is associated with a business process procedure or a component of a business process, a procedure, or a work package. So as I was just saying, a test component is a logical grouping of steps that are used to test a business transaction, which we define as a business process procedure or a component of a business process procedure from our business transaction library, or it could be testing and overall work package. What we're doing here is testing to validate that the system functions according to the business requirements and or if it's a work package. The converted data. Now we use our AMIGO Tess Library as a reusable repository of all this testing content that can be leveraged to create an infinite variety of test plants.
 
 # [Test Steps](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Steps)
