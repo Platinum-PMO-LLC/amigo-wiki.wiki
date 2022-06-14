@@ -2,6 +2,8 @@
 
 ## Key Relationship
 
+![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
+
 ## Important Field Dependencies
 <html>
 <body>
