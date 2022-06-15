@@ -26,7 +26,7 @@ To Invite a Portfolio Level User to Portfolio records please refer to this ref: 
 To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
 ### Add Portfolio
-
+In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated to the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added in the Portfolio tab related list.
 ### Map Resources
 
 ## Organization Dashboard
