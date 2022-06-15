@@ -16,7 +16,7 @@ Hyperlink to Project | Child |   |  
 
 Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And, the invited users will have access to the Organization Level Records. 
 
-Note: Action Button Reference image from AMIGO App
+![Org_InviteUser](https://user-images.githubusercontent.com/85743317/173758067-42293943-010c-413f-8797-2c6e4ba02b81.png)
 
 Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them on Portfolio or, Program Level Records in order to give access. 
 
