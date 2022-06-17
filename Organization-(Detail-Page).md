@@ -39,7 +39,7 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Projected Benefits across Organization
 
-The dashboard named 'Projected Benefit Across Organization' in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit o(field of the Benefit record), in a tabular form (Ref: Below Image)
+The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit o(field of the Benefit record), in a tabular form (Ref: Below Image)
 
 ![OrgDash(PrjBen)](https://user-images.githubusercontent.com/85743317/174241855-89bee3cf-0989-4c90-ab88-a5888cfb32a5.png)
 
