@@ -35,17 +35,21 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Portfolio Budget Allocation
 
-The dashboard named `Portfolio Budget Allocation` in Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated to this particular Organization. The chart is divided in different colours which  depends on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated to the Portfolio of this Organization record, then the chart will have three part with different colours.              (Reference: Below Image)
+The dashboard named `Portfolio Budget Allocation` in Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated to this particular Organization. The chart is divided in different colours which  depends on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated to the Portfolio of this Organization record, then the chart will have three part with different colours.
+
+(Reference: Below Image)
 
 ![OrgDash(PortBudget)](https://user-images.githubusercontent.com/85743317/174259208-264fc379-d030-412f-8b9a-b7eb6e439c31.png)
 
 ### Projected Benefits across Organization
 
-The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization. (Reference: Below Image)
+The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization.
+(Reference: Below Image)
 
 ![OrgDashPrjBen1](https://user-images.githubusercontent.com/85743317/174275540-337bcbc6-4016-4f6a-b81e-fc4f077d085b.png)
 
 If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit o(field of the Benefit record), in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+
 (Reference: Below Image)
 
 ![OrgDash(PrjBen)](https://user-images.githubusercontent.com/85743317/174241855-89bee3cf-0989-4c90-ab88-a5888cfb32a5.png)
@@ -53,11 +57,13 @@ If we click on the dashboard a modal appears, that contains - Name (name of the 
 ### Realized Benefit Across Organization
 
 The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from Sum of Measurement Value(Currency) of the related Benefit record/s of the Organization.
+
 (Reference: Below Image)
 
 ![OrgDashRealBen1](https://user-images.githubusercontent.com/85743317/174276900-e8a5305e-9f8d-4a73-8a47-bb027b82f76a.png)
 
 This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization) and Measurement Value(Currency) field of the Benefit record, in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+
 (Reference: Below Image)
 
 ![OrgDashRealizedBen](https://user-images.githubusercontent.com/85743317/174244836-5dbf15fa-11df-42ec-a7b2-22808b4afded.png)
@@ -66,9 +72,12 @@ This dashboard contains modal functionality. If we click on the dashboard a moda
 
 The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization. 
 
+(Reference: Below Image)
+
 ![OrgDashAllBud11](https://user-images.githubusercontent.com/85743317/174287261-7fd66357-8c1b-47d1-bc99-9faed5c8283e.png)
 
 This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated to the Organization) and Estimated Budget(field in Program record), in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+
 (Reference: Below Image)
 
 ![OrgDashAllBud](https://user-images.githubusercontent.com/85743317/174245916-84ee9783-dbc6-4d46-80a9-db83a6f69a01.png)
@@ -78,7 +87,7 @@ This dashboard contains modal functionality. If we click on the dashboard a moda
 The dashboard named `Used Budget Across Organization` in Organization object populates according to the below calculation: 
 Used Budget Across Organization = Non Labor Cost + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
 
-_**Note -**_:
+**Note:**
 Non Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated to the organization.
 Time Tracking Hours - It is filled by users under the work package/s associated to this Organization following its hierarchy.
 User Billing Rate - Billing Rate of the current user
@@ -91,6 +100,7 @@ Expense Amount of Expense Tracking object - The value of expense amount field of
 ### Total Budget Already Used
 
 The dashboard named `Total Budget Already Used` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization.
+
 (Reference: Below Image)
 
 ![OrgDashTotBud](https://user-images.githubusercontent.com/85743317/174292074-0bb9af49-f364-40ea-9099-d7feea5bf87a.png)
@@ -98,12 +108,17 @@ The dashboard named `Total Budget Already Used` in Organization object populates
 The dashboard populates according to the below calculation:
 Total Budget already Used Percent: ((Used Budget/Estimated Budget)*100)
 
-Note:
+**Note:**
 Used Budget : Non Labor Cost(Cost Type pick-list field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
+
 Estimated Budget : Total Sum of the Estimated Budget Field of the associated Program of the Organization
+
 [Non Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated to the organization.
+
 Time Tracking Hours - It is filled by users under the work package/s associated to this Organization following its hierarchy.
+
 User Billing Rate - Billing Rate of the current user
+
 Expense Amount of Expense Tracking object - The value of expense amount field of expense tracking object associated to this Organization]
 
 ### Projected Cost Across Organization
@@ -111,12 +126,14 @@ Expense Amount of Expense Tracking object - The value of expense amount field of
 The dashboard named `Projected Cost Across Organization` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization.
 
 (Reference: Below Image)
+
 ![OrgDashPrjCost](https://user-images.githubusercontent.com/85743317/174293761-098b8d3e-8d62-4a4f-b850-81b94dbf69f8.png)
 
 The data that is populated in the dashboard is according to this calculation: 
 Projected Cost Across Organization = Sum of Total Cost 
 
-Note:
+**Note:**
+
 Total Cost value comes from the sum of the Quarter fields values of the related Cost object record/s of the Organization. 
 
 ### Benefit Analysis
