@@ -44,6 +44,7 @@ The dashboard named `Portfolio Budget Allocation` in Organization object contain
 ### Projected Benefits across Organization
 
 The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization.
+
 (Reference: Below Image)
 
 ![OrgDashPrjBen1](https://user-images.githubusercontent.com/85743317/174275540-337bcbc6-4016-4f6a-b81e-fc4f077d085b.png)
