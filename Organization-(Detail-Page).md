@@ -141,6 +141,30 @@ Total Cost value comes from the sum of the Quarter fields values of the related 
 
 ### Cost Analysis
 
+The dashboard named `Cost Analysis` in Organization object is a visualization of data through a Graph chart.
+
+(Reference: Below Image)
+
+![CostAnalysis_OrgDash](https://user-images.githubusercontent.com/85743317/174536004-15bff09d-900e-4803-806e-9391242d5329.png)
+
+Below is the demonstration of the data that populates in this graph chart:
+
+* To get data populated in the `Cost Analysis graph`-
+* The **Program Financial** (associated to the Program of this Organization) needs to be edited for which Program your are creating a **Cost Tracking** & **Cost Tracking Details**, the fields - **Starting Year** & **Starting Quarter** needs to be filled.
+* Create new records of **Cost Tracking** & **Cost Tracking Details** associated to the Program of this particular Organization.
+* The **Starting Year** is reflected in **X-axis** & the Cost for that Program Financial is reflected in the **Y-axis**.
+* Sum of quarters Cost amount in **Cost Tracking** for all the quarters in a year for that particular Organization is reflected as **Projected Cost** in **Blue Blocks**.
+* Sum of Measurement Value in **Cost Tracking Details** of that particular Organization is reflected as **Realized Cost** in **Orange Block**.
+* Cumulative Sum of **Projected Cost** in **Cost Tracking** of that particular Organization is reflected as **Projected cost-cum** in **Blue Line**.
+* Cumulative Sum of **Realized Cost** in **Cost Tracking Details** for that particular Organization is reflected as **Realized cost-cum** in **Orange 
+  Line**.
+
+**Note:**
+
+* While creating a **Cost Tracking** record- Cost type should be Labor Cost (Cost Type pick-list field in the Cost Tracking Details object).
+* While creating a **Cost Tracking details** record - Cost Type should be **Labor Cost**.
+* To analyze the **Projected Cost** Block, we need to add Cost Amount in the **Financial Cost** information quarter cost.
+
 ## Business Usage
 
 ## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
