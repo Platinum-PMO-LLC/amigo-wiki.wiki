@@ -35,7 +35,7 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Portfolio Budget Allocation
 
-The dashboard named `Portfolio Budget Allocation` in Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated to this particular Organization. The chart is divided in different colours which  depends on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated to the Portfolio of this Organization record, then the chart will have three part with different colours.
+The dashboard named `Portfolio Budget Allocation` in Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated to this particular Organization. The chart is divided in different colours which  depends on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated to the Portfolio of this Organization record, then the chart will have three part with different colors.
 
 (Reference: Below Image)
 
