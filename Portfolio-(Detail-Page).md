@@ -41,13 +41,30 @@ In the Portfolio page layout, there is an action button - **'Add Program'**. To 
 ## Portfolio Dashboard
 
 ### Projected Benefit Across Portfolio
-The dashboard component named `Projected Benefit Across Portfolio` in Portfolio object displays the data which is determined from the below calculation:
-(Projected Benefit Across Portfolio = Sum of Total Benefit of the related Benefit record/s of the Portfolio)
-Benefit is a custom object which has a field named Total Benefit that contains some amount in some specific currencies. A benefit object record is created associated to the organizational hierarchy in which Portfolio is also present. The dashboard component also contains modal functionality, if you click on the dashboard component, a modal will popup which displays-  Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit, in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+The dashboard component named `Projected Benefit Across Portfolio` in Portfolio object displays the data which is determined from the `Sum of Total Benefit of the related Benefit record/s of the Portfolio`. Benefit is a custom object which has a field named Total Benefit that contains some amount in some specific currency. A benefit object record is created associated to the organizational hierarchy in which Portfolio is also present. 
 
-![image](https://user-images.githubusercontent.com/85743317/184008494-9cbfe9d3-4e3b-430e-8863-4b0fae6d8ee2.png)
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184076573-0524dce4-97ea-4711-a594-c2d027b92a72.png)
+
+The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit, in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184076421-5a93cce2-4ca9-4c30-ab2e-6736dfc28cc5.png)
 
 ### Realized Benefit Across Portfolio
+The dashboard component named `Realized Benefit Across Portfolio` in Portfolio object displays the data which is determined from `Sum of Measurement Value(Currency) of the related Benefit Tracking Details record/s of the Portfolio`. Benefit Tracking Details is a custom object which is a child object of Benefit object and it contains a field named Measurement Value(Currency) in some specific currencies.
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184076241-731d146b-adee-49cd-ae53-e45a61b4331c.png)
+
+The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Benefit record), Organization, Portfolio, Program Financial (child object of Program Financial) and Measurement Value(Currency), in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184083180-5ba4edd1-8647-4b3f-bb54-2e8cc7575a2d.png)
 
 ### Allocated Budget Across Program
 
