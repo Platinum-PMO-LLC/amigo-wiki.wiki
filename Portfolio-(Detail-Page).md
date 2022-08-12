@@ -66,9 +66,18 @@ The dashboard component also contains modal functionality, if you click on it, a
 
 ![image](https://user-images.githubusercontent.com/85743317/184083180-5ba4edd1-8647-4b3f-bb54-2e8cc7575a2d.png)
 
-### Allocated Budget Across Program
+### Allocated Budget across Programs
+The dashboard component named `Allocated Budget across Programs` in Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated to this particular Portfolio.
 
-### Allocated Budget Across Portfolio
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184298946-2899acc2-5855-4c4f-8011-c9489f11231b.png)
+
+The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Program), Organization, Portfolio and Estimated Budget, in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page. The modal shows the number of Program record/s that depends on the related Program/s present.
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/184299227-06a811bc-ec73-4282-a800-3ad9cfa9537c.png)
 
 ### Used Budget Across Portfolio
 
