@@ -23,6 +23,9 @@ Hyperlink to Project | Child |   |  
 ## Available features
 
 ### Add Data Field
+We have this System relationship because a System is going to be associated with one or many Data Tables and that Data Table is going to be associated with only one System. Within the Data Table itself, you're going to have data fields and these are the individual types of data that you/the user want to store in your data table. Think about the columns in your spreadsheet. Those are our data fields. So, by using the `Add Data Field` button, Data Table can be associated with Data Fields.
+
+![image](https://user-images.githubusercontent.com/85743317/184694634-d2b2ced0-ad07-4d80-8f2b-c3e789211fbc.png)
 
 ## Business Usage
 
