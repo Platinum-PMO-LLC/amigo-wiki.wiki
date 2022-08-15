@@ -24,6 +24,7 @@ Hyperlink to Project | Child |   |  
 The features are implemented for associating the relationships of AMIGO Risk Register functionality. 
 
 Refer to the below image:
+
 ![image](https://user-images.githubusercontent.com/85743317/184673276-b86f9910-94cb-4a9b-b499-56b01324078f.png)
 
 ### Add Project
