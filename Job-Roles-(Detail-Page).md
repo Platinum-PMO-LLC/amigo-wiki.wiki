@@ -13,11 +13,13 @@ Hyperlink to Project | Child |   |  
   |   |   |  
 
 ## Available features
+
 In AMIGO Job Role functionality, some available features allow users to perform using the Action buttons - Security Profile, Add License User and Add Non-License User, clarified in the page layout of Job Role. Refer to the below image:
 
 ![image](https://user-images.githubusercontent.com/85743317/184648417-d2a96f50-e93d-4554-9643-23d196254380.png)
 
-### Security Profile - When setting up a job role the security profiles to all the different applications that that job role needs to perform and fulfill what they need to do for the organization. A Job Role can have many Security Profiles and Security Profiles could be assigned to many different job roles. So, to associate Security Profiles with Job Roles, the Security Profile button is used. When a user clicks on it, a form layout will open, which has some details which are needed to fill in and click Save. Thus Security Profile gets associated with the Job Role.
+### Security Profile 
+When setting up a job role the security profiles to all the different applications that that job role needs to perform and fulfill what they need to do for the organization. A Job Role can have many Security Profiles and Security Profiles could be assigned to many different job roles. So, to associate Security Profiles with Job Roles, the Security Profile button is used. When a user clicks on it, a form layout will open, which has some details which are needed to fill in and click Save. Thus Security Profile gets associated with the Job Role.
 
 ### Add License User
 
