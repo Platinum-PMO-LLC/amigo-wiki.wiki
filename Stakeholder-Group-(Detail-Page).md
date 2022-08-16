@@ -15,6 +15,9 @@ Hyperlink to Project | Child |   |  
 ## Available features
 
 ### RACI Chart
+The RACI Chart is the key relationships associated with the AMIGO Stakeholder Group level. The first and foremost is the RACI chart because we actually use the RACI chart functionality to define members of a given stakeholder group. Now a stakeholder group is usually a group, and there's no leader. But if you do have some type of leadership or hierarchy, you can use the RACI chart functionality to define that. You could set up the person who's going to be responsible for that stakeholder group and the person who's going to be accountable for that stakeholder group. Otherwise, you can just set everyone up equally and put them as consultants in your stakeholder group, and they're all treated equally. A user can add RACI Chart using this `RACI Chart` button.
+
+![image](https://user-images.githubusercontent.com/85743317/184856339-2cd16ecc-27f9-498e-a768-ccfadb174447.png)
 
 ## Business Usage
 
