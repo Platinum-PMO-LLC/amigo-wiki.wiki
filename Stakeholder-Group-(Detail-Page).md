@@ -1,4 +1,5 @@
 # Introduction
+An AMIGO Stakeholder Group is a group of individuals or Organizations whose decisions or actions can affect the actions of an Organization. If we wanted to go through and create a Stakeholder Group, simply go back here to Stakeholder Groups. Click on New, and we put in the Organization, the Portfolio, the Program, the group name, and the type of group. Is it a project team or an internal stakeholder group? Your power indicator and your interest indicator group did group description and overall historical comments.
 
 ## Key Relationship
 
@@ -22,5 +23,3 @@ The RACI Chart is the key relationships associated with the AMIGO Stakeholder Gr
 ## Business Usage
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
-
-
