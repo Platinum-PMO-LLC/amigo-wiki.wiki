@@ -16,7 +16,8 @@ Hyperlink to Project | Child |   |  
 ## Available features
 
 ### Add Objective
-This feature in Goal object allow users to create a record of its child object `'Objectives'` by hitting on the Action button `'Add Objectives'` in the page layout of Goals record page. If we click on this action button, a form will popup, containing some fields. We have to fill those fields with relevant information and save it to create the object associated to this Goal.
+Objectives are tied to our goals, which are tied to our program. And we have indirect relationships with Portfolios and Organizations. Still, mostly we tie our Objectives to our Goals, and we can drive that from our Program functions within the AMIGO platform.
+By using the `Add Objective` button, Objectives are tied to Goals. Most importantly, an Objective can be tied to one and only one Goal.
 
 (Reference Image below)
 
