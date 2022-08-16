@@ -24,6 +24,10 @@ Hyperlink to Project | Child |   |  
 
 ### Clone
 
+The Clone feature allows user/s to copy a sObject record. Here a record of the Data Fields can be cloned by using the action button `Clone`.
+
+![image](https://user-images.githubusercontent.com/85743317/184808899-d89308bf-1e1d-4853-bfaf-fe8843aa2483.png)
+
 ## Business Usage
 
 ## References - [Data](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data)
