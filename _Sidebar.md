@@ -4,7 +4,7 @@ AMIGO WIKI
 
 AMIGO Road Map 
 
-* [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+* [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page) )
 * [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
 * [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
 * [Technology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Technology)
