@@ -3,8 +3,7 @@
 ## Key Relationship
 
 ## Important Field Dependencies
-<html>
-<body>
+
 <!--StartFragment-->
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
@@ -14,8 +13,7 @@ Hyperlink to Project | Child |   |  
   |   |   |  
 
 <!--EndFragment-->
-</body>
-</html>
+
 
 ## Business Usage
 
