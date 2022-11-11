@@ -54,16 +54,21 @@ Simplification of the design of the user timeline to incorporate fewer data attr
 * Item Priority: This is pulled from the record. I the record does not have a priority, then put "N/A".
 * Current Status: The current status of the record.
 * Date & Time Stamp
-* NOTE: All of the fields above are "display only"
+* NOTE: All of the fields above are "display only".
 * My Priority- This is the only field where the user can edit. This field allows the user to prioritize his/her work.
 
-Usage:
-When a user opens My Messages, he/she can get at a glance view of the User Timelines that belong to them, and they can also perform meaningful actions by using the following Quick Actions:
-* 
+**Usage:**
+When a user opens My Messages, he/she can get at a glance view of the User Timelines that belong to them, and they can recognize some important information along with performing meaningful actions by using the Quick Actions to complete their tasks.
+Following are the Fields(Columns) with data and Quick Actions in the My Message function:
+* Who Triggered this Message - The person responsible for assigning some specific Role to the User.
+* What's My Role - The Role of the User for performing in a particular object record.
+* Which Object got Changed - Name of the Object for which the User Timeline is created and role assigned to the current user.
+* Changes URL - This displays the name of the record with a hyperlink that will redirect the User to the record page.
+* Mark as Read - The User can use this functionality to filter the User timeline list so that it will be easy to differentiate the records in which the user needs to perform any action and not. This action can be performed by selecting True or False from the dropdown beside Mark as Read column heading. (True = Read, False = Unread).
+* I'm Done - This field allows the user to mark his/her User Timeline records as Done that is completed all possible actions.
+* My Priority - This field allows the User to prioritize his/her work.
+* Mass Update - This feature can be used by the User to update the User Timeline records all at once.
 
-
-
-
-
+## Last Modified Date: 11th Nov. 2022
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
