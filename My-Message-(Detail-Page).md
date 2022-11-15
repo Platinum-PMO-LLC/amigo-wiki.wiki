@@ -112,7 +112,7 @@ Users will be able to visualize their User Timeline records by filtering this fi
 ![Screenshot from 2022-11-11 17-49-05](https://user-images.githubusercontent.com/85743317/201339177-8bf154ee-05c4-43f0-abeb-fecf984bcda2.png)
 
 
-> My Priority - 
+> My Priority - This field is not populated dynamically, Users can edit it manually to set the value as per their priority level. 
 
 ![Screenshot from 2022-11-11 17-53-22](https://user-images.githubusercontent.com/85743317/201339941-4b49bfd1-6481-4850-9111-cff09dffc0e3.png)
 
@@ -126,6 +126,6 @@ A modal will display showing the fields - User Timeline Name, Mark as Read, I'm 
 
 ![Screenshot from 2022-11-11 18-11-33](https://user-images.githubusercontent.com/85743317/201345444-969d6520-4001-46f5-9c11-5d3754ddda6a.png)
 
-## Last Modified Date: 11th Nov. 2022
+## Last Modified Date: 15th Nov. 2022
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
