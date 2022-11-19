@@ -9,9 +9,11 @@ Every change that is made to this software impacts someone in some way, shape, o
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
+Business Process | Any changes in the Business Process record will be updated in My Messages | The users assigned to RACI Chart in the Business Process record will have the access to the particular My Message | [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-%28Detail-Page%29/_edit#usage) 
+System | Any changes in the System record will be updated in My Messages | The users assigned to RACI Chart in the System record will have the access to the particular My Message | [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-%28Detail-Page%29/_edit#usage)
+Data Table | Any changes in the Data Table record will be updated in My Messages | The users assigned to RACI Chart in the System record associated to the Data Table will have the access to the particular My Message | [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-%28Detail-Page%29/_edit#usage)  
+Object | Any changes in the Object record will be updated in My Messages | The users assigned to RACI Chart in the Object record will have the access to the particular My Message | [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-%28Detail-Page%29/_edit#usage)
+Project | Any changes in the Project record will be updated in My Messages | The users assigned to RACI Chart in the Project record will have the access to the particular My Message | [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-%28Detail-Page%29/_edit#usage)
 
 ## Business Usage
 
@@ -91,6 +93,6 @@ A modal will display showing the fields - User Timeline Name, Mark as Read, I'm 
 
 ![Screenshot from 2022-11-11 18-11-33](https://user-images.githubusercontent.com/85743317/201345444-969d6520-4001-46f5-9c11-5d3754ddda6a.png)
 
-## Last Modified Date: 17th Nov. 2022
+## Last Modified Date: 19th Nov. 2022
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
