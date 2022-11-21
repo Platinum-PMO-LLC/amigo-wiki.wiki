@@ -1,7 +1,7 @@
 # Introduction
 
 ## Key Relationship
-The Benefit has a key lookup relationship with Organization, Portfolio, and Program Financial objects, since without these three objects users will not be able to create a Benefit record in AMIGO. Benefit has also lookup relationships with two other objects - Measures & Metrics, and Job Roles, but these are not mandatory. After a Benefit record gets created, the users will be able to link this Benefit with other objects using some quick actions. To know in detail please refer to the: [Available Features Section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Benefit-Tracking-%28Detail-Page%29/_edit#available-features)
+The Benefit has a key lookup relationship with Organization, Portfolio, and Program Financial objects, since without these three objects users will not be able to create a Benefit record in AMIGO. Benefit has also lookup relationships with two other objects - Measures & Metrics, and Job Roles, but these are not mandatory. After a Benefit record gets created, the users will be able to link this Benefit with other objects using some quick actions. To know in detail please refer to the: [Available Features Section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Benefit-Tracking-(Detail-Page)#available-features)
 
 ## Important Field Dependencies
 <html>
