@@ -35,7 +35,7 @@ The user can link the Strategic Datum record with this Benefit with the help of 
 ### Add Business Process
 Using this action button present in the Benefit record page layout, users can link a Business Process record with the Benefit. When a User clicks this button, a form opens up that auto-fillup the parent record fields and allows users to select the Business Process from the lookup (Note: If any Business Process record is already created using the same hierarchy as the particular Benefit).
 
-### Clear Quarters - 
+### Clear Quarters - This action button clears all the data of the Quarter fields in Benefit all at a time. The quarter field appears depending on the Financial Benefit Type (Financial Benefit (Hard) and Non-Financial Benefit (Soft)). The Quarter fields appear when the Benefit Type is selected as Financial Benefit (Hard). After that, some values can be assigned to those fields as per requirement. If the user wants to clear those data, then he/she can use Clear Quarter quick action to reduce the effort.
 
 
 ## Business Usage
