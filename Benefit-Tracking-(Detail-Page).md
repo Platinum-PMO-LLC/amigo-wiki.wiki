@@ -24,6 +24,7 @@ Benefit Tracking Details | Child Object of Benefit Tracking | Any changes made i
 ## Available Features
 In the available features of Benefit, there are some quick actions implemented using which the users will be able to perform some beneficial actions that will improve their work in AMIGO.
 
+
 ### Add Benefit Tracking Details
 Using this action button present in the Benefit record page layout, users can create a Benefit Tracking Details record which is a child object of the Benefit Tracking. By filling in the mandatory fields present in the form the users can create the record.
 
@@ -39,7 +40,8 @@ Using this action button present in the Benefit record page layout, users can li
 ### Clear Quarters
 This action button clears all the data of the Quarter fields in Benefit all at a time. The quarter field appears depending on the Financial Benefit Type (Financial Benefit (Hard) and Non-Financial Benefit (Soft)). The Quarter fields appear when the Benefit Type is selected as Financial Benefit (Hard). After that, some values can be assigned to those fields as per requirement. If the user wants to clear those data, then he/she can use Clear Quarter quick action to reduce the effort.
 
+## Data Sensitivity
 
 ## Business Usage
 
-## References - [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map)), [Program Financial](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-Financial-(Detail-Page))
