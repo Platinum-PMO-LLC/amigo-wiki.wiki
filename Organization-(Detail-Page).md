@@ -165,6 +165,18 @@ Below is the demonstration of the data that populates in this graph chart:
 * While creating a **Cost Tracking details** record - Cost Type should be **Labor Cost**.
 * To analyze the **Projected Cost** Block, we need to add Cost Amount in the **Financial Cost** information quarter cost.
 
+## Details
+
+## Portfolio
+
+## Organization Level Users
+
+## Other Organization Users
+
+## Insights & Accelerators
+
+## Other Related
+
 ## Business Usage
 
 ## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
