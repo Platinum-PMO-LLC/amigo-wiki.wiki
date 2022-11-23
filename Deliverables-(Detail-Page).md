@@ -40,8 +40,6 @@ Click on the Add Work package Tab in the right most corner to add new work packa
 ![Screenshot from 2022-11-23 16-29-19](https://user-images.githubusercontent.com/104622593/203530386-07179e6b-8daa-4a78-aa8d-8f086b9f6d6f.png)
 
 
-![Screenshot from 2022-11-23 16-03-33](https://user-images.githubusercontent.com/104622593/203525216-1a98706e-0b2c-45c9-8bf6-48435985b531.png)
-
 ### Add Action
 
 ### Add Template
