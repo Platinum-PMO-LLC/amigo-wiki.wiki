@@ -10,28 +10,7 @@ Hyperlink to Portfolio | Parent |   |  
 Hyperlink to Project | Child |   |  
   |   |   |  
 
-## Available features
-
-### Invite User/s
-
-Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And, the invited users will have access to the Organization Level Records. 
-
-![Org_InviteUser](https://user-images.githubusercontent.com/85743317/173758067-42293943-010c-413f-8797-2c6e4ba02b81.png)
-
-Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them on Portfolio or, Program Level Records in order to give access. 
-
-### Other user cases for Invite User Feature
-To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#invite-users)
-
-To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
-
-### Add Portfolio
-In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated to the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added in the Portfolio tab related list.
-### Map Resources
-
-## Organization Dashboard
-
-### Table of Contents:
+## Table Of Contents:
 
 | Topic  | Reference |
 | ------------- | ------------- |
@@ -46,6 +25,29 @@ Projected Cost Across Organization | [Click Here](https://github.com/Platinum-PM
 Benefit Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#benefit-analysis)
 Cost Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#cost-analysis)
 
+## Available features
+
+### Invite User/s
+
+Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And, the invited users will have access to the Organization Level Records. 
+
+![Org_InviteUser](https://user-images.githubusercontent.com/85743317/173758067-42293943-010c-413f-8797-2c6e4ba02b81.png)
+
+Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access. 
+
+### Other user cases for Invite User Feature
+To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#invite-users)
+
+To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
+
+### Add Portfolio
+In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
+### Map Resources
+
+## Organization Dashboard
+
+### Table of Contents:
+
 ### Organization Portfolios (Tabular Report)
 
 ### Portfolio Budget Allocation
@@ -58,7 +60,7 @@ The dashboard named `Portfolio Budget Allocation` in the Organization object con
 
 ### Projected Benefits across Organization
 
-The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from Sum of Total Benefit of the related Benefit record/s of the Organization.
+The dashboard named `Projected Benefit Across Organization` in Organization object populates the value which comes from the Sum of the Total Benefit of the related Benefit record/s of the Organization.
 
 (Reference: Below Image)
 
@@ -72,7 +74,7 @@ If we click on the dashboard a modal appears, that contains - Name (name of the 
 
 ### Realized Benefit Across Organization
 
-The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from Sum of Measurement Value(Currency) of the related Benefit record/s of the Organization.
+The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from the Sum of Measurement Value(Currency) of the related Benefit record/s of the Organization.
 
 (Reference: Below Image)
 
@@ -181,6 +183,8 @@ Below is the demonstration of the data that populates this graph chart:
 * To analyze the **Projected Cost** Block, we need to add Cost Amount in the **Financial Cost** information quarter cost.
 
 ## Details
+
+![Screenshot from 2022-11-23 17-12-58](https://user-images.githubusercontent.com/85743317/203539035-3430435a-6c97-493c-bb3a-1638d8ee5a27.png)
 
 ## Portfolio
 
