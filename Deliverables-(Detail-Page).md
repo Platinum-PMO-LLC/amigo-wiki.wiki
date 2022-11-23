@@ -1,6 +1,6 @@
 # Introduction
 ## Create Deliverable:
-Deliverable can be created in two ways.Select any of the following Procedure to create new Deliverable
+Deliverable can be created in two ways.Select any of the following Procedure to create new Deliverable.
 
 * Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
