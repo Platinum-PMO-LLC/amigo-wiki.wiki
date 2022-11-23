@@ -47,6 +47,8 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record .Click on the Add Action Tab in the right most corner to add new work package namely “Test Action”
 
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534623-0319b538-895a-40ed-9aa4-392c0197b05a.png)
+![Deliverable](https://user-images.githubusercontent.com/104622593/203538082-6805d36f-dc9c-4513-8a80-5698d8564963.jpeg)
+
 
 
 ### Add Template
