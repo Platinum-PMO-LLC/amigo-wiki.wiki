@@ -37,6 +37,8 @@ Hyperlink to Project | Child |   |  
 ### Add Work Package
 Click on the Add Work package Tab in the right most corner to add new work package namely “Test Workpackage”. 
 
+![Screenshot from 2022-11-23 16-22-54](https://user-images.githubusercontent.com/104622593/203529054-cb34aebe-9fee-4b50-bcae-1db5e1ae9e32.png)
+
 ![Screenshot from 2022-11-23 16-03-33](https://user-images.githubusercontent.com/104622593/203525216-1a98706e-0b2c-45c9-8bf6-48435985b531.png)
 
 ### Add Action
