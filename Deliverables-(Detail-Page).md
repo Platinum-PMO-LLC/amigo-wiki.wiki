@@ -11,6 +11,8 @@ Deliverable can be created in two ways.Select any of the following Procedure to 
 ![Screenshot from 2022-11-23 16-16-30](https://user-images.githubusercontent.com/104622593/203527688-1ac6b27e-2c13-4696-9fd0-eea057f3ad73.png)
 
 
+![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
+
 ## Key Relationship
 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
