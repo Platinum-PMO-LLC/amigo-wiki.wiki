@@ -31,11 +31,25 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ## Organization Dashboard
 
+### Table of Contents:
+
+| ------------- | ------------- |
+| Organization Portfolios (Tabular Report)  |   |
+| Portfolio Budget Allocation  |   |
+| Projected Benefits across Organization  |   |
+| Realized Benefit Across Organization  |   |
+| Allocated Budget Across Portfolio  |   |
+| Used Budget Across Portfolio  |   |
+| Total Budget Already Used  |   |
+| Projected Cost Across Organization |   |
+| Benefit Analysis  |   |
+| Cost Analysis  |   |
+
 ### Organization Portfolios (Tabular Report)
 
 ### Portfolio Budget Allocation
 
-The dashboard named `Portfolio Budget Allocation` in Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated to this particular Organization. The chart is divided in different colours which  depends on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated to the Portfolio of this Organization record, then the chart will have three part with different colors.
+The dashboard named `Portfolio Budget Allocation` in the Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated with this particular Organization. The chart is divided into different colors which depend on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated with the Portfolio of this Organization record, then the chart will have three-part with different colors.
 
 (Reference: Below Image)
 
@@ -49,7 +63,7 @@ The dashboard named `Projected Benefit Across Organization` in Organization obje
 
 ![OrgDashPrjBen1](https://user-images.githubusercontent.com/85743317/174275540-337bcbc6-4016-4f6a-b81e-fc4f077d085b.png)
 
-If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit o(field of the Benefit record), in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated with the Organization), and Total Benefit o(field of the Benefit record), in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -63,7 +77,7 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 
 ![OrgDashRealBen1](https://user-images.githubusercontent.com/85743317/174276900-e8a5305e-9f8d-4a73-8a47-bb027b82f76a.png)
 
-This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization) and Measurement Value(Currency) field of the Benefit record, in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization), and Measurement Value(Currency) field of the Benefit record, in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -71,13 +85,13 @@ This dashboard contains modal functionality. If we click on the dashboard a moda
 
 ### Allocated Budget Across Portfolio
 
-The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization. 
+The dashboard named `Realized Benefit Across Organization` in Organization object populates the value which comes from the Sum of the Estimated Budget of the related Program record/s of the Organization. 
 
 (Reference: Below Image)
 
 ![OrgDashAllBud11](https://user-images.githubusercontent.com/85743317/174287261-7fd66357-8c1b-47d1-bc99-9faed5c8283e.png)
 
-This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated to the Organization) and Estimated Budget(field in Program record), in a tabular form. The above mentioned object record/s names are hyperlinks which will navigate us to the record/s page.
+This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated with the Organization), and Estimated Budget(field in Program record), in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -85,14 +99,14 @@ This dashboard contains modal functionality. If we click on the dashboard a moda
 
 ### Used Budget Across Portfolio
 
-The dashboard named `Used Budget Across Organization` in Organization object populates according to the below calculation: 
-Used Budget Across Organization = Non Labor Cost + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
+The dashboard named `Used Budget Across Organization` in the Organization object populates according to the below calculation: 
+Used Budget Across Organization = Non-Labor Cost + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
 
 **Note:**
-Non Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated to the organization.
-Time Tracking Hours - It is filled by users under the work package/s associated to this Organization following its hierarchy.
+Non-Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
+Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.
 User Billing Rate - Billing Rate of the current user
-Expense Amount of Expense Tracking object - The value of expense amount field of expense tracking object associated to this Organization
+Expense Amount of Expense Tracking object - The value of the expense amount field of the expense tracking object associated with this Organization
 
 (Reference: Below Image)
 
@@ -100,7 +114,7 @@ Expense Amount of Expense Tracking object - The value of expense amount field of
 
 ### Total Budget Already Used
 
-The dashboard named `Total Budget Already Used` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization.
+The dashboard named `Total Budget Already Used` in the Organization object populates the value which comes from the Sum of the Estimated Budget of the related Program record/s of the Organization.
 
 (Reference: Below Image)
 
@@ -110,21 +124,21 @@ The dashboard populates according to the below calculation:
 Total Budget already Used Percent: ((Used Budget/Estimated Budget)*100)
 
 **Note:**
-Used Budget : Non Labor Cost(Cost Type pick-list field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
+Used Budget: Non-Labor Cost(Cost Type pick-list field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
 
-Estimated Budget : Total Sum of the Estimated Budget Field of the associated Program of the Organization
+Estimated Budget: Total Sum of the Estimated Budget Field of the associated Program of the Organization
 
-[Non Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated to the organization.
+[Non-Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
 
-Time Tracking Hours - It is filled by users under the work package/s associated to this Organization following its hierarchy.
+Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.
 
 User Billing Rate - Billing Rate of the current user
 
-Expense Amount of Expense Tracking object - The value of expense amount field of expense tracking object associated to this Organization]
+Expense Amount of Expense Tracking object - The value of the expense amount field of the expense tracking object associated with this Organization]
 
 ### Projected Cost Across Organization
 
-The dashboard named `Projected Cost Across Organization` in Organization object populates the value which comes from Sum of Estimated Budget of the related Program record/s of the Organization.
+The dashboard named `Projected Cost Across Organization` in Organization object populates the value which comes from the Sum of the Estimated Budget of the related Program record/s of the Organization.
 
 (Reference: Below Image)
 
@@ -141,17 +155,17 @@ Total Cost value comes from the sum of the Quarter fields values of the related 
 
 ### Cost Analysis
 
-The dashboard named `Cost Analysis` in Organization object is a visualization of data through a Graph chart.
+The dashboard named `Cost Analysis` in the Organization object is a visualization of data through a Graph chart.
 
 (Reference: Below Image)
 
 ![CostAnalysis_OrgDash](https://user-images.githubusercontent.com/85743317/174536004-15bff09d-900e-4803-806e-9391242d5329.png)
 
-Below is the demonstration of the data that populates in this graph chart:
+Below is the demonstration of the data that populates this graph chart:
 
 * To get data populated in the `Cost Analysis graph`-
-* The **Program Financial** (associated to the Program of this Organization) needs to be edited for which Program your are creating a **Cost Tracking** & **Cost Tracking Details**, the fields - **Starting Year** & **Starting Quarter** needs to be filled.
-* Create new records of **Cost Tracking** & **Cost Tracking Details** associated to the Program of this particular Organization.
+* The **Program Financial** (associated with the Program of this Organization) needs to be edited for which Program you are creating a **Cost Tracking** & **Cost Tracking Details**, the fields - **Starting Year** & **Starting Quarter** need to be filled.
+* Create new records of **Cost Tracking** & **Cost Tracking Details** associated with the Program of this particular Organization.
 * The **Starting Year** is reflected in **X-axis** & the Cost for that Program Financial is reflected in the **Y-axis**.
 * Sum of quarters Cost amount in **Cost Tracking** for all the quarters in a year for that particular Organization is reflected as **Projected Cost** in **Blue Blocks**.
 * Sum of Measurement Value in **Cost Tracking Details** of that particular Organization is reflected as **Realized Cost** in **Orange Block**.
@@ -161,7 +175,7 @@ Below is the demonstration of the data that populates in this graph chart:
 
 **Note:**
 
-* While creating a **Cost Tracking** record- Cost type should be Labor Cost (Cost Type pick-list field in the Cost Tracking Details object).
+* While creating a **Cost Tracking** record- The cost type should be Labor Cost (Cost Type pick-list field in the Cost Tracking Details object).
 * While creating a **Cost Tracking details** record - Cost Type should be **Labor Cost**.
 * To analyze the **Projected Cost** Block, we need to add Cost Amount in the **Financial Cost** information quarter cost.
 
