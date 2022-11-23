@@ -36,7 +36,7 @@ Hyperlink to Project | Child |   |  
 ## Available features
 
 ### Add Work Package
-Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of project record Click on the Add Work package Tab in the right most corner to add new work package namely “Test Workpackage”.
+Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record. Click on the Add Work package Tab in the right most corner to add new work package namely “Test Workpackage”.
  
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534320-81527e52-ef62-49fa-8447-fbf4309b2cac.png)
 
@@ -44,16 +44,34 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 
 ### Add Action
+Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record .Click on the Add Action Tab in the right most corner to add new work package namely “Test Action”
+
+![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534623-0319b538-895a-40ed-9aa4-392c0197b05a.png)
+
 
 ### Add Template
+![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534671-80236606-ee7c-4957-a1ff-4fbc713676c0.png)
+
 
 ### RACI Chart
+![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534747-1058a7f7-cd07-47cd-896f-d624a9021ef3.png)
 
-### Take Action
+
+### Approvals
+![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534827-9788677c-9605-4321-bd68-74c5b6d10abe.png)
+
 
 ### Generate pdf
+Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record .Click on the Generate pdf Tab in the right most corner to add Generate pdf namely “Test Generate pdf”
+
+![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534892-8f65c259-c39e-48ee-a80d-5e44b8dfdc09.png)
+
 
 ### Add Mass Work Package
+Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record .Click on the Add Mass Work Package Tab in the right most corner to add Add Mass Work Package namely “Test Mass Work Package”
+
+![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534966-1e04bd7b-9326-4fd6-815a-c2086aea3aa2.png)
+
 
 ## Deliverable Dashboard
 
