@@ -33,17 +33,18 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Table of Contents:
 
+| Topic  | Reference |
 | ------------- | ------------- |
-| Organization Portfolios (Tabular Report)  |   |
-| Portfolio Budget Allocation  |   |
-| Projected Benefits across Organization  |   |
-| Realized Benefit Across Organization  |   |
-| Allocated Budget Across Portfolio  |   |
-| Used Budget Across Portfolio  |   |
-| Total Budget Already Used  |   |
-| Projected Cost Across Organization |   |
-| Benefit Analysis  |   |
-| Cost Analysis  |   |
+Organization Portfolios (Tabular Report)  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#organization-portfolios-tabular-report)
+Portfolio Budget Allocation  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#portfolio-budget-allocation)
+Projected Benefits across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#projected-benefits-across-organization)
+Realized Benefit Across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#realized-benefit-across-organization)
+Allocated Budget Across Portfolio  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#allocated-budget-across-portfolio)
+Used Budget Across Portfolio  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#used-budget-across-portfolio)
+Total Budget Already Used  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#total-budget-already-used)
+Projected Cost Across Organization | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#projected-cost-across-organization)
+Benefit Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#benefit-analysis)
+Cost Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#cost-analysis)
 
 ### Organization Portfolios (Tabular Report)
 
