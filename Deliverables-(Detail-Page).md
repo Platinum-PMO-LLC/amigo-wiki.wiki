@@ -9,7 +9,8 @@ Deliverable can be created in two ways.Select any of the following Procedure to 
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
-* Click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
+* Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
+
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
 
 
