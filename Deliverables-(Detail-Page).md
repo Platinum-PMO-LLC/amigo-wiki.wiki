@@ -38,7 +38,7 @@ Hyperlink to Project | Child |   |  
 ### Add Work Package
 Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of project record Click on the Add Work package Tab in the right most corner to add new work package namely “Test Workpackage”.
  
-![Screenshot from 2022-11-23 16-47-33](https://user-images.githubusercontent.com/104622593/203533777-903a54f4-2291-4c71-b9f4-2415a6762766.png)
+![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534164-59207e5a-ebdf-42ab-a2d1-3daaf0ba78af.png)
 
 
 ![Screenshot from 2022-11-23 16-29-19](https://user-images.githubusercontent.com/104622593/203530386-07179e6b-8daa-4a78-aa8d-8f086b9f6d6f.png)
