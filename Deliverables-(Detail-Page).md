@@ -2,16 +2,16 @@
 ## Create Deliverable:
 Deliverable can be created in two ways.Select any of the following Procedure to create new Deliverable
 
- * Click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
-
-![Screenshot from 2022-11-23 16-03-01](https://user-images.githubusercontent.com/104622593/203525134-5aeefd8c-f728-42f3-82d5-28c8fd5ef6e7.png)
-
 * Click on the Road Map and search Deliverable in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
 ![Screenshot from 2022-11-23 16-16-30](https://user-images.githubusercontent.com/104622593/203527688-1ac6b27e-2c13-4696-9fd0-eea057f3ad73.png)
 
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
+
+* Click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
+![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
+
 
 ## Key Relationship
 
