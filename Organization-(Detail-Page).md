@@ -14,7 +14,6 @@ Hyperlink to Project | Child |   |  
 
 | Topic  | Reference |
 | ------------- | ------------- |
-Organization Portfolios (Tabular Report)  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#organization-portfolios-tabular-report)
 Portfolio Budget Allocation  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#portfolio-budget-allocation)
 Projected Benefits across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#projected-benefits-across-organization)
 Realized Benefit Across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#realized-benefit-across-organization)
@@ -43,8 +42,6 @@ To Invite a Program Level User to Program records please refer to this reference
 ### Add Portfolio
 In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
 ### Map Resources
-
-## Organization Dashboard
 
 ### Table of Contents:
 
