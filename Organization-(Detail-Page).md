@@ -45,7 +45,7 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Table of Contents:
 
-### Organization Portfolios (Tabular Report)
+## Organization Dashboard
 
 ### Portfolio Budget Allocation
 
