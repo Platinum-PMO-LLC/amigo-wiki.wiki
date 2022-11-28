@@ -77,6 +77,9 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 ## Deliverable Dashboard
 
+![Screenshot from 2022-11-28 16-29-29](https://user-images.githubusercontent.com/104622593/204261702-02726848-fa47-4283-b6d4-1523dcb8786a.png)
+
+
 ### Total Planned Hours
 
 ### Actual Hours to Date
