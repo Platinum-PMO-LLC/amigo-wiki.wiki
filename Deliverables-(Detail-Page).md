@@ -4,9 +4,6 @@ Deliverable can be created in two ways.Select any of the following Procedure to 
 
 * Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
-![Screenshot from 2022-11-23 16-16-30](https://user-images.githubusercontent.com/104622593/203527688-1ac6b27e-2c13-4696-9fd0-eea057f3ad73.png)
-
-
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
 * Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
@@ -77,8 +74,7 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 ## Deliverable Dashboard
 
-![Screenshot from 2022-11-28 16-29-29](https://user-images.githubusercontent.com/104622593/204261702-02726848-fa47-4283-b6d4-1523dcb8786a.png)
-
+![Screenshot from 2022-11-28 16-34-03](https://user-images.githubusercontent.com/104622593/204262399-2fabebfd-a286-4f2b-ac78-94da7e42e9ec.png)
 
 ### Total Planned Hours
 
