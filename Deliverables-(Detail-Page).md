@@ -1,17 +1,21 @@
 # Introduction
 
 A deliverable is a unique or verifiable product result or capability to perform a service that is required to be produced to complete a process, a phase, or a project—a lot of words basically saying we're going to go and deliver something for your project.In AMIGO platform hierarchy when we're talking about deliverables, and deliverables are lower in the hierarchy itself. As you can see, deliverables are tied to projects. A deliverable is tied to one and only one project, and a deliverable can have multiple work packages.We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorize the types of deliverables that we want to create for our projects or our programs. 
-### Create Deliverable:
+
+#Create Deliverable:
 Deliverable can be created in two ways.Select any of the following Procedure to create new Deliverable.
 
-* Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
+* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.
+
+And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
 * Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
-
+#Path
+![Screenshot from 2022-12-01 15-53-12](https://user-images.githubusercontent.com/104622593/205028692-510f6f0f-3368-4214-8b8f-77ae6c1aca26.png)
 
 ## Key Relationship
 
@@ -35,6 +39,8 @@ Hyperlink to Project | Child |   |  
 ## Available features
 
 ### Add Work Package
+A deliverable can have one or many work packages. However, a work package can only be associated with one deliverable.
+
 Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record. Click on the Add Work package Tab in the right most corner to add new work package namely “Test Workpackage”.
  
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534320-81527e52-ef62-49fa-8447-fbf4309b2cac.png)
@@ -50,15 +56,21 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 
 
-### Add Template
+### Add Template:
+As we talked about with the programs and projects, we can add templates here. If we had some standard deliverable templates for a data migration conversion, we would put that here, and it would automatically pop up in the deliverable narrative section. 
+
 ![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534671-80236606-ee7c-4957-a1ff-4fbc713676c0.png)
 
 
-### RACI Chart
+### RACI Chart:
+The RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your given deliverable.
+
 ![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534747-1058a7f7-cd07-47cd-896f-d624a9021ef3.png)
 
 
-### Approvals
+### Approvals:
+we have approvals, and are these are the individuals who will be signing off on these deliverables. The work package is associated with those deliverables, which is typically going to be your responsible, your accountable, and your consulted parties, all depending on how you configure the RACI for a deliverable.
+
 ![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534827-9788677c-9605-4321-bd68-74c5b6d10abe.png)
 
 
@@ -111,5 +123,22 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 ### Deliverable Risk Profile
 
 ## Business Usage
+
+##Details:
+
+###General Information
+###Deliverables Details
+
+###Record Administration
+
+###Historical comments
+
+In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our deliverable and documenting those changes from a business perspective. Each and every time a deliverable is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
+
+###Approvals
+Once we had our RACI chart going and we had submitted it for approval, we'd see the tracking of the approval history here.
+
+##Insights and accelerators:
+ Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO deliverable capabilities for your organization.
 
 ## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
