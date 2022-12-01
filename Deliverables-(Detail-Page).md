@@ -4,9 +4,7 @@ A deliverable is a unique or verifiable product result or capability to perform 
 
 ## Create Deliverable
 
-* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.
-
-* And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
+* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
