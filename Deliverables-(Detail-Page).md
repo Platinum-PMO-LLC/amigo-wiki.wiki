@@ -11,7 +11,7 @@ A deliverable is a unique or verifiable product result or capability to perform 
 * Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
-## Progress of A Deliverable Through different stages of Path or Rejection
+## Progress of A Deliverable Through different stages of Path to Approval Or Rejection
 
 * Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
 
