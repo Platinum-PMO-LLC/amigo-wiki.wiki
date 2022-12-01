@@ -153,8 +153,9 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our deliverable and documenting those changes from a business perspective. Each and every time a deliverable is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
 
-###Approvals
+### Approvals
 Once we had our RACI chart going and we had submitted it for approval, we'd see the tracking of the approval history here.
+### To View Risk Register From Deliverable
 
 ##Insights and accelerators:
  Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO deliverable capabilities for your organization.
