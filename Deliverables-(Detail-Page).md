@@ -14,7 +14,16 @@ A deliverable is a unique or verifiable product result or capability to perform 
 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
 ## Path
-![Screenshot from 2022-12-01 15-53-12](https://user-images.githubusercontent.com/104622593/205028692-510f6f0f-3368-4214-8b8f-77ae6c1aca26.png)
+![Screenshot from 2022-12-01 16-08-17](https://user-images.githubusercontent.com/104622593/205031523-9b09cffa-94b8-43d0-8fb6-065ca46533e0.png)
+
+Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
+
+![Screenshot from 2022-12-01 16-04-02](https://user-images.githubusercontent.com/104622593/205030727-9ec9c697-8864-4a3a-8414-980b042de9f6.png)
+Deliverable In Approval:At first create a Deliverable then add the RACI members and send it for approval by useing Approval Action buttun in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliveravle in Approval.
+
+![Screenshot from 2022-12-01 16-11-37](https://user-images.githubusercontent.com/104622593/205032244-7a0795f2-86b0-40bd-9f7b-ebcb023e139a.png)
+
+
 
 ## Key Relationship
 
@@ -51,8 +60,6 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 Open any of the existed Deliverable Record or create a new Deliverable record and then click on the drop down menu in the right most corner of Deliverable record .Click on the Add Action Tab in the right most corner to add new work package namely “Test Action”
 
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534623-0319b538-895a-40ed-9aa4-392c0197b05a.png)
-
-
 
 
 ### Add Template:
