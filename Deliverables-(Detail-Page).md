@@ -27,6 +27,8 @@ A deliverable is a unique or verifiable product result or capability to perform 
 * Deliverable Approved for Work: At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
 
 * Deliverable Final Results Auto Approved: I f any of the RACI members didn't approve or reject this deliverable then it will automatically approved by system and the status is changed into Deliverable Final Results Auto Approved.
+![Screenshot from 2022-12-01 16-54-12](https://user-images.githubusercontent.com/104622593/205040731-1c783c61-4c05-4c6a-8f40-039207492cb3.png)
+
 ## Key Relationship
 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
