@@ -14,10 +14,13 @@ A deliverable is a unique or verifiable product result or capability to perform 
 ## Path
 ![Screenshot from 2022-12-01 16-08-17](https://user-images.githubusercontent.com/104622593/205031523-9b09cffa-94b8-43d0-8fb6-065ca46533e0.png)
 
-Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
+* Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
+***
+
 
 ![Screenshot from 2022-12-01 16-04-02](https://user-images.githubusercontent.com/104622593/205030727-9ec9c697-8864-4a3a-8414-980b042de9f6.png)
-Deliverable In Approval:At first create a Deliverable then add the RACI members and send it for approval by useing Approval Action buttun in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliveravle in Approval.
+
+* Deliverable In Approval:At first create a Deliverable then add the RACI members and send it for approval by useing Approval Action buttun in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliveravle in Approval.
 
 ![Screenshot from 2022-12-01 16-11-37](https://user-images.githubusercontent.com/104622593/205032244-7a0795f2-86b0-40bd-9f7b-ebcb023e139a.png)
 
