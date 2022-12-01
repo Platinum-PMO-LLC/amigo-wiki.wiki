@@ -69,7 +69,8 @@ As we talked about with the programs and projects, we can add templates here. If
 
 
 ### RACI Chart:
-The RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your given deliverable.
+A RACI chart is a simple matrix used to assign roles and responsibilities for each task, milestone, or decision on a project. By clearly mapping out which roles are involved in each project task and at which level, you can eliminate confusion and answer the age-old project question.
+The RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your given deliverable. After A deliverable record is created. Add RACI members from RACI chart for approval process.  
 
 ![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534747-1058a7f7-cd07-47cd-896f-d624a9021ef3.png)
 
