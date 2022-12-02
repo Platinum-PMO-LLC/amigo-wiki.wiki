@@ -45,7 +45,7 @@
 
 Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And the invited users will have access to the Organization Level Records. 
 
-Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access. 
+Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records to give access. 
 
 ### Other user cases for Invite User Feature
 To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#invite-users)
@@ -70,7 +70,7 @@ In the Organization page layout, there is an action button - 'Add Portfolio'. To
 
 ### Portfolio Budget Allocation
 
-The dashboard named `Portfolio Budget Allocation` in the Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated with this particular Organization. The chart is divided into different colors which depend on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated with the Portfolio of this Organization record, then the chart will have three-part with different colors.
+The dashboard named `Portfolio Budget Allocation` in the Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated with this particular Organization. The chart is divided into different colours which depend on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated with the Portfolio of this Organization record, then the chart will have three-part with different colours.
 
 (Reference: Below Image)
 
@@ -84,7 +84,7 @@ The dashboard named `Projected Benefit Across Organization` in Organization obje
 
 ![OrgDashPrjBen1](https://user-images.githubusercontent.com/85743317/174275540-337bcbc6-4016-4f6a-b81e-fc4f077d085b.png)
 
-If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated with the Organization), and Total Benefit o(field of the Benefit record), in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
+Suppose we click on the dashboard a modal appears. In that case, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated with the Organization), and Total Benefit o(field of the Benefit record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -98,7 +98,7 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 
 ![OrgDashRealBen1](https://user-images.githubusercontent.com/85743317/174276900-e8a5305e-9f8d-4a73-8a47-bb027b82f76a.png)
 
-This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization), and Measurement Value(Currency) field of the Benefit record, in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
+This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains - The name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization), and Measurement Value(Currency) field of the Benefit record, in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -112,7 +112,7 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 
 ![OrgDashAllBud11](https://user-images.githubusercontent.com/85743317/174287261-7fd66357-8c1b-47d1-bc99-9faed5c8283e.png)
 
-This dashboard contains modal functionality. If we click on the dashboard a modal appears, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated with the Organization), and Estimated Budget(field in Program record), in a tabular form. The above-mentioned object record/s names are hyperlinks that will navigate us to the record/s page.
+This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated with the Organization), and Estimated Budget(field in Program record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
 
 (Reference: Below Image)
 
@@ -124,7 +124,7 @@ The dashboard named `Used Budget Across Organization` in the Organization object
 Used Budget Across Organization = Non-Labor Cost + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
 
 **Note:**
-Non-Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
+Non-Labour Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
 Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.
 User Billing Rate - Billing Rate of the current user
 Expense Amount of Expense Tracking object - The value of the expense amount field of the expense tracking object associated with this Organization
@@ -151,7 +151,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 [Non-Labor Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
 
-Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.
+Time Tracking Hours - Users fill it under the work package/s associated with this Organization following its hierarchy.
 
 User Billing Rate - Billing Rate of the current user
 
@@ -174,7 +174,7 @@ Total Cost value comes from the sum of the Quarter fields values of the related 
 
 ### Benefit Analysis
 
-The dashboard named `Benefit Analysis` in the Organization object is a visualization of data through a Graph chart.
+The dashboard named `Benefit Analysis` in the Organization object is a data visualisation through a Graph chart.
 
 (Reference: Below Image)
 
@@ -183,7 +183,7 @@ The dashboard named `Benefit Analysis` in the Organization object is a visualiza
 Below is the demonstration of the data that populates this graph chart:
 
 * To get data populated in the `Benefit Analysis Graph`-
-* The **Program Financial** (associated with the Program of this Organization) needs to be edited of the associated Program for which you are creating a **Benefit Tracking** & **Benefit Tracking Details**. The fields - **Starting Year** & **Starting Quarter** needs to be filled.
+* The **Program Financial** (associated with the Program of this Organization) needs to be edited of the related Program for which you are creating a **Benefit Tracking** & **Benefit Tracking Details**. The fields - **Starting Year** & **Starting Quarter** need to be filled in.
 * Create new records of **Benefit Tracking** & **Benefit Tracking Details** associated with the Program of this particular Organization.
 * The **Starting Year** is reflected in **X-axis** & The cost for that Program Financial is reflected in the **Y-axis**.
 * Sum of Quarters Cost Amount in **Benefit Tracking** for all the Quarters in a year for that particular Organization is reflected as **Projected Benefits** in **Blue Blocks**.
@@ -199,7 +199,7 @@ Below is the demonstration of the data that populates this graph chart:
 
 ### Cost Analysis
 
-The dashboard named `Cost Analysis` in the Organization object is a visualization of data through a Graph chart.
+The dashboard named `Cost Analysis` in the Organization object is a data visualisation through a Graph chart.
 
 (Reference: Below Image)
 
@@ -209,7 +209,7 @@ Below is the demonstration of the data that populates this graph chart:
 
 * To get data populated in the `Cost Analysis Graph`-
 * The **Program Financial** (associated with the Program of this Organization) needs to be edited for which Program you are creating a **Cost Tracking** & **Cost Tracking Details**, the fields - **Starting Year** & **Starting Quarter** need to be filled.
-* Create new records of **Cost Tracking** & **Cost Tracking Details** associated with the Program of this particular Organization.
+* Create new records of **Cost Tracking** & **Cost Tracking Details** associated with this particular Organization's program.
 * The **Starting Year** is reflected in **X-axis** & the Cost for that Program Financial is reflected in the **Y-axis**.
 * Sum of quarters Cost amount in **Cost Tracking** for all the quarters in a year for that particular Organization is reflected as **Projected Cost** in **Blue Blocks**.
 * Sum of Measurement Value in **Cost Tracking Details** of that particular Organization is reflected as **Realized Cost** in **Orange Block**.
