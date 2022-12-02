@@ -135,10 +135,24 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 ![Screenshot from 2022-11-28 16-34-03](https://user-images.githubusercontent.com/104622593/204262399-2fabebfd-a286-4f2b-ac78-94da7e42e9ec.png)
 
 ### Total Planned Hours
+From Admin User follow the following steps:
+    1. Login to Salesforce (ensure that the current user is system admin)
+    2.Open Road Map and Click on the Deliverable object
+    3.Create or Open an existing Deliverable record.
+    4.Click on Total Planned Hours Block.
+    5.Total Planned Hours = Sum of all the Estimated Effort (in Hours) in Work packages. 
+    6.View each Work Package Name by their Current Status in Modal view are redirecting link properly
 
 ### Actual Hours to Date
 
 ### Estimated Hours to complete
+For Admin User follow the following steps
+    1.Login to Salesforce (ensure that the current user is system admin)
+    2.Open Road Map and Click on the Deliverable object
+    3.Create or Open an existing Deliverable record.
+    4.Click on Estimated Hours To Complete Block.
+    5.Estimated Hours To Complete = Sum of all the Estimated Effort (in Hours) in Work packages Subtracted By Sum of all the Actual Effort (In Hours) in Work packages. 
+    6.View each Work Package Name by their Organization,Portfolio,Program,Project and Estimated Hours To complete in Modal view are redirecting link properly
 
 ### Total Work Package
 
