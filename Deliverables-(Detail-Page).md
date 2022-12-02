@@ -181,6 +181,18 @@ After sending it to submit for Approval,when record will be In pending stage(In 
     
 
 ### Deliverable Risk Profile
+At first login to Salesforce (ensure that the current user is system admin) and open Road Map and click on the Deliverable object or open an existing Deliverable record. Check  Deliverable Risk Profile Table where Columns indicate Quality Impact Values & rows indicate Probability of Occurence. Click on a particular cell in the table where the Risk number is greater than 0.The cell will indicate Risk number greater then zero when the Risk number is obtained from both the Probability of Occurenece & Quality Impact Values.(Eg-If Probability of Occurenece=56% & Quality Impact Values=7(Picklist field) Then That will be indicated in 3by3 cell of Table). 
+Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical Path?,Impact Values,Quality Impact Values,Schedule Impact Values,Cost Impact Values in Modal view are showing proper data as per the data in the details tab of Risk Register.
+    
+* Risk Score -Sum Of (Scope Impact+ Quality Impact + Schedule Impact + Cost Impact) Divided By 4. 
+* Probability of Occurence - The Probability of Risk Occurence should be in between 10%-80% Range(Percentage field).
+* Critical Path -Checklist(If it is checked, risk score value increases by 0.5). 
+* Scope Impact Values -Picklist Value. </li>
+* Quality Impact Values - Picklist Value.</li>
+* Schedule Impact Values - Picklist Value.</li>
+* Cost Impact Values - Picklist Value.</li>
+* Colour Code in the Table indicates Risk Stage, Where Green Indicates Low Risk, Yellow indicates Medium Risk & Red indicates High Risk.
+    
 
 ## Business Usage
 
