@@ -39,6 +39,10 @@ After creating a Deliverable within a project if a Deliverable is not required b
 ### Deliverable Deferred
 After creating a Deliverable within a project if a Deliverable has it's dependency with other object then we use Deferred scope to postponed the deliverable from it's use and may be use later for different project .In that case edit the deliverable and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Deferred'.
 
+![Screenshot from 2022-12-02 14-07-52](https://user-images.githubusercontent.com/104622593/205251230-860c659a-7694-44e3-b77a-5e653bb36640.png)
+
+![Screenshot from 2022-12-02 14-06-55](https://user-images.githubusercontent.com/104622593/205251074-89f97673-5ea5-4a11-a053-307ba548047a.png)
+
 ### Deliverable Auto Approved Out of Scope
 ### Deliverable Auto Approved Deferred
 
