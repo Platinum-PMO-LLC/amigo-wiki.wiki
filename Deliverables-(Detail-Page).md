@@ -11,20 +11,23 @@ A deliverable is a unique or verifiable product result or capability to perform 
 * Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
-## Highlight panel
+## Highlight Panel
 
 ![Screenshot from 2022-12-02 13-13-27](https://user-images.githubusercontent.com/104622593/205241589-26e37e2d-12b1-4100-b8c4-14024825f10f.png)
 
 
 ## Progress of A Deliverable Through different stages of Path to Approval Or Rejection
 
-### Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
+### Deliverable in process
+ When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
 
 ![Screenshot from 2022-12-01 16-08-17](https://user-images.githubusercontent.com/104622593/205031523-9b09cffa-94b8-43d0-8fb6-065ca46533e0.png)
 
 ![Screenshot from 2022-12-01 16-04-02](https://user-images.githubusercontent.com/104622593/205030727-9ec9c697-8864-4a3a-8414-980b042de9f6.png)
 
-###  Deliverable In Approval: At first create a Deliverable then add the RACI members and send it for approval by using Approval Action button in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliverable in Approval.
+###  Deliverable In Approval
+
+ At first create a Deliverable then add the RACI members and send it for approval by using Approval Action button in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliverable in Approval.
 
 ![Screenshot from 2022-12-01 16-11-37](https://user-images.githubusercontent.com/104622593/205032244-7a0795f2-86b0-40bd-9f7b-ebcb023e139a.png)
 ![Screenshot from 2022-12-02 13-54-46](https://user-images.githubusercontent.com/104622593/205248976-ef3563b6-626b-4fd5-b7b6-50b9ab4b4ebe.png)
