@@ -29,7 +29,21 @@ A deliverable is a unique or verifiable product result or capability to perform 
 ![Screenshot from 2022-12-01 16-11-37](https://user-images.githubusercontent.com/104622593/205032244-7a0795f2-86b0-40bd-9f7b-ebcb023e139a.png)
 ![Screenshot from 2022-12-01 16-34-23](https://user-images.githubusercontent.com/104622593/205036967-7cbb97b5-a0f5-4eef-a1b3-9303dd2595b0.png)
 
-* Deliverable Approved for Work: At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
+### Deliverable Out of Scope
+After creating a Deliverable if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Out of Scope'.
+
+![Screenshot from 2022-12-02 13-48-01](https://user-images.githubusercontent.com/104622593/205247693-bd047ec0-8e67-46b6-b268-0e3fbb9367db.png)
+![Screenshot from 2022-12-02 13-48-41](https://user-images.githubusercontent.com/104622593/205247879-55fd807b-3ebd-41de-be13-77ee8debf237.png)
+
+
+
+### Deliverable Deferred
+### Deliverable Auto Approved Out of Scope
+### Deliverable Auto Approved Deferred
+
+### Deliverable Approved for Work
+ At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
+
 ![Screenshot from 2022-12-01 16-59-11](https://user-images.githubusercontent.com/104622593/205041639-40b2ef39-45b7-4a5d-9513-dadc33b95626.png)
 
 ![Screenshot from 2022-12-01 16-59-38](https://user-images.githubusercontent.com/104622593/205041719-e28871c3-c8af-49a9-b788-e7ff24cf8792.png)
