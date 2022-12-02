@@ -136,12 +136,12 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 ### Total Planned Hours
 From Admin User follow the following steps:
-    1. Login to Salesforce (ensure that the current user is system admin)
-    2.Open Road Map and Click on the Deliverable object
-    3.Create or Open an existing Deliverable record.
-    4.Click on Total Planned Hours Block.
-    5.Total Planned Hours = Sum of all the Estimated Effort (in Hours) in Work packages. 
-    6.View each Work Package Name by their Current Status in Modal view are redirecting link properly
+    * 1. Login to Salesforce (ensure that the current user is system admin)
+    * 2.Open Road Map and Click on the Deliverable object
+    * 3.Create or Open an existing Deliverable record.
+    * 4.Click on Total Planned Hours Block.
+    * 5.Total Planned Hours = Sum of all the Estimated Effort (in Hours) in Work packages. 
+    * 6.View each Work Package Name by their Current Status in Modal view are redirecting link properly
 
 ### Actual Hours to Date
 
