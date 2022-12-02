@@ -59,6 +59,11 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-01 16-59-11](https://user-images.githubusercontent.com/104622593/205041639-40b2ef39-45b7-4a5d-9513-dadc33b95626.png)
 
 ![Screenshot from 2022-12-01 16-59-38](https://user-images.githubusercontent.com/104622593/205041719-e28871c3-c8af-49a9-b788-e7ff24cf8792.png)
+###  Deliverable Approved for Work
+
+![Screenshot from 2022-12-02 15-18-25](https://user-images.githubusercontent.com/104622593/205264795-629c88af-704d-454f-b955-25915bb22076.png)
+
+![Screenshot from 2022-12-02 15-17-26](https://user-images.githubusercontent.com/104622593/205264680-9e578d8a-167c-4034-84e9-b73669fe2ad4.png)
 
 
 * Deliverable Final Results Auto Approved: I f any of the RACI members didn't approve or reject this deliverable then it will automatically approved by system and the status is changed into Deliverable Final Results Auto Approved.
