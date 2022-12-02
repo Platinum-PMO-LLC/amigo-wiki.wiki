@@ -150,13 +150,7 @@ To see the Estimated Hours to complete on the deliverable you have to follow ste
 To see the Total Work Package on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the Deliverable object or open an existing Deliverable record.Click on Total Work Package Block. Check Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status.View each Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status  in Modal view are redirecting link properly.
 
 ### Work Package Complete
-<li>Login to Salesforce (ensure that the current user is system admin)</li>
-    <li>Open Road Map and Click on the Deliverable object</li>
-    <li>Create or Open an existing Deliverable record.</li>
-    <li>Click on Work Package Complete Block.</li>
-    <li>Check Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status. </li>
-    <li>View each Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status in Modal view are redirecting link properly</li>
-    <li><b>Actual End Date</B> = Work Package Actual End Date (field). </li>
+Login to Salesforce (ensure that the current user is system admin) and Open Road Map and click on the Deliverable object or open an existing Deliverable record then click on Work Package Complete Block.Check Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status.View each Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status in Modal view are redirecting link properly. Actual End Date= Work Package Actual End Date (field). 
 
 ### Changes Approved
 
@@ -177,34 +171,9 @@ To see the Total Work Package on the deliverable you have to follow steps.At fir
 ### Issue Log By Priority
 
 ### Approval Decision Pending
-At first login to Salesforce (ensure that the current user is system admin) and open the Road Map and click on the Deliverable object or open an existing Deliverable record.</li>
-    <li>Click on Approval Decision Chart Block.</li>
-    <p>
-    <b>Key Decision</b>
-     <li>Open or Create a New record of Key Decision.</li>
-    <li>Add RACI members.</li>
-     <li>Click on Take Action then Send the record to Submit for Approval.</li>
-     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
-     <li>Check the Bar Chart For Decision Pending (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
-    
-</p>
-    
-    <p>
-    <b>Change Request Log</b>
-     <li>Open or Create a New record of Change Request.</li>
-    <li>Add RACI members.</li>
-     <li>Click on Take Action then Send the record to Submit for Approval.</li>
-     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
-     <li>Check the Bar Chart For Change Request (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
-    
-</p>
-<p>
-    <b>Action Item</b>
-     <li>Open or Create a New record of Action Item.</li>
-    <li>Add RACI members.</li>
-     <li>Click on Take Action then Send the record to Submit for Approval.</li>
-     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
-     <li>Check the Bar Chart For Action Item (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
+At first login to Salesforce (ensure that the current user is system admin) and open the Road Map and click on the Deliverable object or open an existing Deliverable record.Then Open or Create a New record of Key Decision and add RACI members.Then click on Approvals then Send the record to Submit for Approvals. After sending it to submit for Approval,when record will be In pending stage(In Approval).
+Check the Bar Chart For Decision Pending (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly.Then open or create a New record of Change Request using the same hierarchy and add RACI members.Click on Approvals then Send the record to Submit for Approval.After sending it to submit for Approval,when record will be In pending stage(In Approval). Check the Bar Chart For Change Request (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .Then open or Create a New record of Action Item using the same hierarchy and add RACI members.Click on Take Action then Send the record to Submit for Approval.<
+After sending it to submit for Approval,when record will be In pending stage(In Approval). Check the Bar Chart For Action Item (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .
     
 
 ### Deliverable Risk Profile
