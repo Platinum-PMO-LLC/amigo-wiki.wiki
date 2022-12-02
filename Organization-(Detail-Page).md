@@ -174,6 +174,29 @@ Total Cost value comes from the sum of the Quarter fields values of the related 
 
 ### Benefit Analysis
 
+The dashboard named `Benefit Analysis` in the Organization object is a visualization of data through a Graph chart.
+
+(Reference: Below Image)
+
+![image](https://user-images.githubusercontent.com/85743317/205275780-63e943ba-85bf-4ec5-928e-4aa4849465cc.png)
+
+Below is the demonstration of the data that populates this graph chart:
+
+* To get data populated in the `Benefit Analysis Graph`-
+* The **Program Financial** (associated with the Program of this Organization) needs to be edited of the associated Program for which you are creating a **Benefit Tracking** & **Benefit Tracking Details**. The fields - **Starting Year** & **Starting Quarter** needs to be filled.
+* Create new records of **Benefit Tracking** & **Benefit Tracking Details** associated with the Program of this particular Organization.
+* The **Starting Year** is reflected in **X-axis** & The cost for that Program Financial is reflected in the **Y-axis**.
+* Sum of Quarters Cost Amount in **Benefit Tracking** for all the Quarters in a year for that particular Organization is reflected as **Projected Benefits** in **Blue Blocks**.
+* Sum of Measurement Value (Currency) in **Benefit Tracking Details** for that particular Organization is reflected as **Realized Benefits** in **Orange Block**.
+* Cumulative Sum of **Projected Benefits** in **Benefit Tracking** for that particular Organization is reflected as **Projected Benefits-cum** in **Blue Line**.
+* Cumulative Sum of **Realized Benefits** in **Benefit Tracking Details** for that particular Organization is reflected as **Realized Benefits-cum** in **Orange Line**.
+
+**Note:**
+
+* While creating a **Benefit Tracking** record- the Benefit Type should be **Financial Benefit (Hard)** (Benefit Type is a pick-list field in the Benefit Tracking Details object).
+* While creating a **Benefit Tracking Details** record- Benefit Type should be **Financial Benefit (Hard)**.
+* To analyze the **Projected Benefits** Block, you need to add Cost Amount in the **Financial Benefit** information Quarter Costs.
+
 ### Cost Analysis
 
 The dashboard named `Cost Analysis` in the Organization object is a visualization of data through a Graph chart.
@@ -184,7 +207,7 @@ The dashboard named `Cost Analysis` in the Organization object is a visualizatio
 
 Below is the demonstration of the data that populates this graph chart:
 
-* To get data populated in the `Cost Analysis graph`-
+* To get data populated in the `Cost Analysis Graph`-
 * The **Program Financial** (associated with the Program of this Organization) needs to be edited for which Program you are creating a **Cost Tracking** & **Cost Tracking Details**, the fields - **Starting Year** & **Starting Quarter** need to be filled.
 * Create new records of **Cost Tracking** & **Cost Tracking Details** associated with the Program of this particular Organization.
 * The **Starting Year** is reflected in **X-axis** & the Cost for that Program Financial is reflected in the **Y-axis**.
