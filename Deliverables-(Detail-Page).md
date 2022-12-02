@@ -18,26 +18,27 @@ A deliverable is a unique or verifiable product result or capability to perform 
 
 ## Progress of A Deliverable Through different stages of Path to Approval Or Rejection
 
-* Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
+### Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
 
 ![Screenshot from 2022-12-01 16-08-17](https://user-images.githubusercontent.com/104622593/205031523-9b09cffa-94b8-43d0-8fb6-065ca46533e0.png)
 
 ![Screenshot from 2022-12-01 16-04-02](https://user-images.githubusercontent.com/104622593/205030727-9ec9c697-8864-4a3a-8414-980b042de9f6.png)
 
-* Deliverable In Approval: At first create a Deliverable then add the RACI members and send it for approval by using Approval Action button in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliverable in Approval.
+###  Deliverable In Approval: At first create a Deliverable then add the RACI members and send it for approval by using Approval Action button in the right side of this page.The current status of Deliverable is changes from Deliverable in Process to Deliverable in Approval.
 
 ![Screenshot from 2022-12-01 16-11-37](https://user-images.githubusercontent.com/104622593/205032244-7a0795f2-86b0-40bd-9f7b-ebcb023e139a.png)
-![Screenshot from 2022-12-01 16-34-23](https://user-images.githubusercontent.com/104622593/205036967-7cbb97b5-a0f5-4eef-a1b3-9303dd2595b0.png)
+![Screenshot from 2022-12-02 13-54-46](https://user-images.githubusercontent.com/104622593/205248976-ef3563b6-626b-4fd5-b7b6-50b9ab4b4ebe.png)
 
 ### Deliverable Out of Scope
-After creating a Deliverable if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Out of Scope'.
+After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Out of Scope'.
 
 ![Screenshot from 2022-12-02 13-48-01](https://user-images.githubusercontent.com/104622593/205247693-bd047ec0-8e67-46b6-b268-0e3fbb9367db.png)
-![Screenshot from 2022-12-02 13-48-41](https://user-images.githubusercontent.com/104622593/205247879-55fd807b-3ebd-41de-be13-77ee8debf237.png)
-
+![Screenshot from 2022-12-02 13-56-13](https://user-images.githubusercontent.com/104622593/205249175-1f7a76ef-fcd5-44c5-8d02-bd534d7de28b.png)
 
 
 ### Deliverable Deferred
+After creating a Deliverable within a project if a Deliverable has it's dependency with other object then we use Deferred scope to postponed the deliverable from it's use and may be use later for different project .In that case edit the deliverable and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Deferred'.
+
 ### Deliverable Auto Approved Out of Scope
 ### Deliverable Auto Approved Deferred
 
