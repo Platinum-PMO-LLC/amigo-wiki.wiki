@@ -177,6 +177,35 @@ To see the Total Work Package on the deliverable you have to follow steps.At fir
 ### Issue Log By Priority
 
 ### Approval Decision Pending
+At first login to Salesforce (ensure that the current user is system admin) and open the Road Map and click on the Deliverable object or open an existing Deliverable record.</li>
+    <li>Click on Approval Decision Chart Block.</li>
+    <p>
+    <b>Key Decision</b>
+     <li>Open or Create a New record of Key Decision.</li>
+    <li>Add RACI members.</li>
+     <li>Click on Take Action then Send the record to Submit for Approval.</li>
+     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
+     <li>Check the Bar Chart For Decision Pending (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
+    
+</p>
+    
+    <p>
+    <b>Change Request Log</b>
+     <li>Open or Create a New record of Change Request.</li>
+    <li>Add RACI members.</li>
+     <li>Click on Take Action then Send the record to Submit for Approval.</li>
+     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
+     <li>Check the Bar Chart For Change Request (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
+    
+</p>
+<p>
+    <b>Action Item</b>
+     <li>Open or Create a New record of Action Item.</li>
+    <li>Add RACI members.</li>
+     <li>Click on Take Action then Send the record to Submit for Approval.</li>
+     <li>After sending it to submit for Approval,when record will be In pending stage(In Approval)</li>
+     <li>Check the Bar Chart For Action Item (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .</li>
+    
 
 ### Deliverable Risk Profile
 
