@@ -44,6 +44,10 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 14-06-55](https://user-images.githubusercontent.com/104622593/205251074-89f97673-5ea5-4a11-a053-307ba548047a.png)
 
 ### Deliverable Auto Approved Out of Scope
+![Screenshot from 2022-12-02 14-19-24](https://user-images.githubusercontent.com/104622593/205253407-9d34cfff-00e3-49f2-802e-920ef5e9e128.png)
+
+![Screenshot from 2022-12-02 14-20-22](https://user-images.githubusercontent.com/104622593/205253535-53057960-c265-4db8-9581-4af81224d1ab.png)
+
 ### Deliverable Auto Approved Deferred
 
 ### Deliverable Approved for Work
