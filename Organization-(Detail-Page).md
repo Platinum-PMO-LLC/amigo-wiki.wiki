@@ -231,10 +231,15 @@ Below is the demonstration of the data that populates this graph chart:
 
 ## Organization Level Users
 
-In the Organization Level Users Tab, users can view the Users those are invited in the Organization. The Users only having a System Administrator and Organization Level User profile are listed under this Tab when invited using the Quick Action - Invite Users.
+In the `Organization Level Users` Tab, users can view the Users who are invited to the Organization. The Users only having a System Administrator and Organization Level User profile are added under this Tab when invited using the Quick Action - **Invite User**.
+
 ![image](https://user-images.githubusercontent.com/85743317/205295732-2ff06788-d343-49c0-9df9-1fb886d8dc13.png)
 
 ## Other Organization Users
+
+In the `Other Organization Users` Tab, users can view the Users who are invited to the Organization. The Users only having **Portfolio Level Users** & **Program Level Users** profiles are added under this Tab when invited using the Quick Action - **Invite User**.
+
+![image](https://user-images.githubusercontent.com/85743317/205298901-48f88989-58ad-44b0-9645-9a066abf91e1.png)
 
 ## Insights & Accelerators
 
