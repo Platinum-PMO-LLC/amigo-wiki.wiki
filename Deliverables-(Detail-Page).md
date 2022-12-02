@@ -41,19 +41,7 @@ A deliverable is a unique or verifiable product result or capability to perform 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
 
 ## Important Field Dependencies
-<html>
-<body>
-<!--StartFragment-->
 
-Object | Usage Notes | Visibility | Filter & Search Criteria
--- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
-
-<!--EndFragment-->
-</body>
-</html>
 
 ## Available features
 
