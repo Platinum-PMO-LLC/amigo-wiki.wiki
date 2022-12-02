@@ -1,3 +1,34 @@
+## Table Of Contents:
+
+- [Introduction](#introduction)
+  * [Key Relationship](#key-relationship)
+  * [Important Field Dependencies](#important-field-dependencies)
+  * [Available features](#available-features)
+    + [Highlights Panel](#highlights-panel)
+    + [Invite User/s](#invite-user-s)
+    + [Other user cases for Invite User Feature](#other-user-cases-for-invite-user-feature)
+    + [Add Portfolio](#add-portfolio)
+    + [Map Resources](#map-resources)
+  * [Organization Dashboard](#organization-dashboard)
+    + [Portfolio Budget Allocation](#portfolio-budget-allocation)
+    + [Projected Benefits across Organization](#projected-benefits-across-organization)
+    + [Realized Benefit Across Organization](#realized-benefit-across-organization)
+    + [Allocated Budget Across Portfolio](#allocated-budget-across-portfolio)
+    + [Used Budget Across Portfolio](#used-budget-across-portfolio)
+    + [Total Budget Already Used](#total-budget-already-used)
+    + [Projected Cost Across Organization](#projected-cost-across-organization)
+    + [Benefit Analysis](#benefit-analysis)
+    + [Cost Analysis](#cost-analysis)
+  * [Details](#details)
+  * [Portfolio](#portfolio)
+  * [Organization Level Users](#organization-level-users)
+  * [Other Organization Users](#other-organization-users)
+  * [Insights & Accelerators](#insights---accelerators)
+  * [Other Related](#other-related)
+  * [Business Usage](#business-usage)
+  * [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
+
+
 # Introduction
 
 ## Key Relationship
@@ -10,27 +41,16 @@ Hyperlink to Portfolio | Parent |   |  
 Hyperlink to Project | Child |   |  
   |   |   |  
 
-## Table Of Contents:
-
-| Topic  | Reference |
-| ------------- | ------------- |
-Portfolio Budget Allocation  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#portfolio-budget-allocation)
-Projected Benefits across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#projected-benefits-across-organization)
-Realized Benefit Across Organization  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#realized-benefit-across-organization)
-Allocated Budget Across Portfolio  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#allocated-budget-across-portfolio)
-Used Budget Across Portfolio  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#used-budget-across-portfolio)
-Total Budget Already Used  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#total-budget-already-used)
-Projected Cost Across Organization | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#projected-cost-across-organization)
-Benefit Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#benefit-analysis)
-Cost Analysis  | [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)#cost-analysis)
 
 ## Available features
+ 
+### Highlights Panel
+
+![Org_InviteUser](https://user-images.githubusercontent.com/85743317/173758067-42293943-010c-413f-8797-2c6e4ba02b81.png)
 
 ### Invite User/s
 
-Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And, the invited users will have access to the Organization Level Records. 
-
-![Org_InviteUser](https://user-images.githubusercontent.com/85743317/173758067-42293943-010c-413f-8797-2c6e4ba02b81.png)
+Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And the invited users will have access to the Organization Level Records. 
 
 Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access. 
 
@@ -43,9 +63,9 @@ To Invite a Program Level User to Program records please refer to this reference
 In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
 ### Map Resources
 
-### Table of Contents:
-
 ## Organization Dashboard
+
+![image](https://user-images.githubusercontent.com/85743317/205226086-cd8381dc-9133-4124-be34-b705a6815b84.png)
 
 ### Portfolio Budget Allocation
 
