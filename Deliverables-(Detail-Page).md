@@ -66,7 +66,8 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 15-17-26](https://user-images.githubusercontent.com/104622593/205264680-9e578d8a-167c-4034-84e9-b73669fe2ad4.png)
 
 
-* Deliverable Final Results Auto Approved: I f any of the RACI members didn't approve or reject this deliverable then it will automatically approved by system and the status is changed into Deliverable Final Results Auto Approved.
+* Deliverable Final Results Auto Approved
+ If any of the RACI members didn't approve or reject this deliverable then it will automatically approved by system and the status is changed into Deliverable Final Results Auto Approved.
 
 ![Screenshot from 2022-12-01 16-58-42](https://user-images.githubusercontent.com/104622593/205041542-9b8656fe-367d-41c3-9858-1240b2c895aa.png)
 
@@ -180,22 +181,23 @@ After sending it to submit for Approval,when record will be In pending stage(In 
 
 ## Business Usage
 
-##Details:
+## Details:
 
-###General Information
-###Deliverables Details
+### General Information
+### Deliverables Details
 
-###Record Administration
+### Record Administration
 
-###Historical comments
+### Historical comments
 
 In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our deliverable and documenting those changes from a business perspective. Each and every time a deliverable is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
 
 ### Approvals
 Once we had our RACI chart going and we had submitted it for approval, we'd see the tracking of the approval history here.
+
 ### To View Risk Register From Deliverable
 
-##Insights and accelerators:
+### Insights and accelerators
  Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO deliverable capabilities for your organization.
 
 ## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
