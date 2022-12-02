@@ -35,13 +35,6 @@
 
 ## Important Field Dependencies
 
-Object | Usage Notes | Visibility | Filter & Search Criteria
--- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
-
-
 ## Available features
  
 ### Highlights Panel
@@ -61,11 +54,19 @@ To Invite a Program Level User to Program records please refer to this reference
 
 ### Add Portfolio
 In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
+
 ### Map Resources
 
-## Organization Dashboard
+## Organization Tabs
 
-![image](https://user-images.githubusercontent.com/85743317/205226086-cd8381dc-9133-4124-be34-b705a6815b84.png)
+![image](https://user-images.githubusercontent.com/85743317/205271983-b36ae28c-8dbe-44a4-9267-d734c2b8f35a.png)
+
+
+## Dashboard
+
+![image](https://user-images.githubusercontent.com/85743317/205269328-c4949c44-45ee-4819-9e11-67d427787341.png)
+
+![image](https://user-images.githubusercontent.com/85743317/205269424-62dadb53-0c59-4e57-9f0a-af74a53521f7.png)
 
 ### Portfolio Budget Allocation
 
