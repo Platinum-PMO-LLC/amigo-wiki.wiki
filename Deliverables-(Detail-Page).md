@@ -13,6 +13,9 @@ A deliverable is a unique or verifiable product result or capability to perform 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
 ## Highlight panel
 
+![Screenshot from 2022-12-02 13-13-27](https://user-images.githubusercontent.com/104622593/205241589-26e37e2d-12b1-4100-b8c4-14024825f10f.png)
+
+
 ## Progress of A Deliverable Through different stages of Path to Approval Or Rejection
 
 * Deliverable in process: When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
