@@ -150,6 +150,13 @@ To see the Estimated Hours to complete on the deliverable you have to follow ste
 To see the Total Work Package on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the Deliverable object or open an existing Deliverable record.Click on Total Work Package Block. Check Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status.View each Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status  in Modal view are redirecting link properly.
 
 ### Work Package Complete
+<li>Login to Salesforce (ensure that the current user is system admin)</li>
+    <li>Open Road Map and Click on the Deliverable object</li>
+    <li>Create or Open an existing Deliverable record.</li>
+    <li>Click on Work Package Complete Block.</li>
+    <li>Check Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status. </li>
+    <li>View each Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status in Modal view are redirecting link properly</li>
+    <li><b>Actual End Date</B> = Work Package Actual End Date (field). </li>
 
 ### Changes Approved
 
