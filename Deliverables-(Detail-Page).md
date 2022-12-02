@@ -49,6 +49,9 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 14-20-22](https://user-images.githubusercontent.com/104622593/205253535-53057960-c265-4db8-9581-4af81224d1ab.png)
 
 ### Deliverable Auto Approved Deferred
+![Screenshot from 2022-12-02 15-05-22](https://user-images.githubusercontent.com/104622593/205262176-0635b3dd-ceaf-4b49-b70e-7f53de5a00e1.png)
+
+![Screenshot from 2022-12-02 15-07-31](https://user-images.githubusercontent.com/104622593/205262658-480f9831-675f-4ed7-be80-7c1a6129f7bc.png)
 
 ### Deliverable Approved for Work
  At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
