@@ -75,11 +75,11 @@ Project | Any changes in the Project record will be updated in Deliverable | The
 
 # How to Create A Deliverable
 
-* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.Deliverable type is one of the required field to create Deliverable.So create a Deliverable Type before creating any record of Deliverable.
+* At first login to the salesforce (ensure that the current user is system admin).Open the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.Deliverable type is one of the required field to create Deliverable.So create a Deliverable Type before creating any record of Deliverable.
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
-* Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
+* Deliverable can also be created from Project object.Open any of the existed Project Record or create a new project record and then click on the drop down menu in the right most corner of project record and then click on Add Deliverable Action Button to add new Deliverable namely “Test Deliverable”. 
 
 ![Screenshot from 2022-11-23 16-35-06](https://user-images.githubusercontent.com/104622593/203531389-f201bb41-a65e-45ae-8874-837747953e36.png)
 ## Highlight Panel
