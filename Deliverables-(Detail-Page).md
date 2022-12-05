@@ -277,6 +277,8 @@ Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical
 * Colour Code in the Table indicates Risk Stage, Where Green Indicates Low Risk, Yellow indicates Medium Risk & Red indicates High Risk.
    
 ## Details
+![Screenshot from 2022-12-05 14-51-01](https://user-images.githubusercontent.com/104622593/205600632-6577ce4c-7aa8-42ea-9156-8da685c906dc.png)
+
 
 ### General Information
 In this section all the related field dependencies like Associated Organization,Associated portfolio,program ,Associated Project and the respective links are mentioned.
