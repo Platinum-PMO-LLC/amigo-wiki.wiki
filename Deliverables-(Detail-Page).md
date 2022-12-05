@@ -172,13 +172,13 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534623-0319b538-895a-40ed-9aa4-392c0197b05a.png)
 
 
-### Add Template:
+### Add Template
 As we talked about with the programs and projects, we can add templates here. If we had some standard deliverable templates for a data migration conversion, we would put that here, and it would automatically pop up in the deliverable narrative section. 
 
 ![Screenshot from 2022-11-23 16-49-58](https://user-images.githubusercontent.com/104622593/203534671-80236606-ee7c-4957-a1ff-4fbc713676c0.png)
 
 
-### RACI Chart:
+### RACI Chart
 A RACI chart is a simple matrix used to assign roles and responsibilities for each task, milestone, or decision on a project. By clearly mapping out which roles are involved in each project task and at which level, you can eliminate confusion and answer the age-old project question.
 The RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your given deliverable. After A deliverable record is created. Add RACI members from RACI chart for approval process.  
 
@@ -217,6 +217,8 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 To see the total planned hours block on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin) then Open Road Map and Click on the Deliverable object and Create or Open an existing Deliverable record..Then Click on Total Planned Hours Block.
 * Total Planned Hours = Sum of all the Estimated Effort (in Hours) in Work packages. 
 * View each Work Package Name by their Current Status in Modal view are redirecting link properly
+
+
 
 ### Actual Hours to Date
 At first Login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
