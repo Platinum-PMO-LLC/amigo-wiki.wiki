@@ -163,6 +163,7 @@ The total number of change requests approved and their estimated cost and curren
 The total number of change requests and their estimated cost and current status will be populated properly. On clicking the block , all the records of change requests will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Communication Register
+The total number of communication registers will be populated properly. On clicking the block all the records of communication registers will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Work Package Completion
 
@@ -173,6 +174,7 @@ The total number of change requests and their estimated cost and current status 
 The total number of change requests will be populated properly. On clicking the pie chart all the  records of change request will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Defect by Priority
+The total number of defects by priority will be populated properly. On clicking the pie chart all the  records of defects categorised by their priorities will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Action Item By Priority
 
