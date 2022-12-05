@@ -24,7 +24,7 @@
   * [Portfolio](#portfolio)
   * [Organization Level Users](#organization-level-users)
   * [Other Organization Users](#other-organization-users)
-  * [Insights & Accelerators](#insights---accelerators)
+  * [Insights & Accelerators](#insights--accelerators)
   * [Other Related](#other-related)
   * [Business Usage](#business-usage)
   * [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
