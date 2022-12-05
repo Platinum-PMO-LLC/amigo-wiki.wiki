@@ -309,27 +309,43 @@ In historical comments we are going to be documenting all the different changes 
 Once we had our RACI chart going and we had submitted it for approval, we'd see the tracking of the approval history here.
 ## Workpackage
 To see the total no of Associated workpackage name and its Current status.
+![Screenshot from 2022-12-05 15-35-10](https://user-images.githubusercontent.com/104622593/205610074-8ecfb674-d5ac-4e0f-8b2b-1c3d29401e27.png)
+
 ## Risk register
 To View total no of Risk Register Name,Id,Current status added on Deliverable object in tabular format.
+![Screenshot from 2022-12-05 15-36-31](https://user-images.githubusercontent.com/104622593/205610209-1a2ee3e1-12a6-45da-a96b-f257adfeb02b.png)
+
 ## Actions
 To View total no of Action Item Name,Id,Current status added on Deliverable object in tabular format.
+![Screenshot from 2022-12-05 15-37-12](https://user-images.githubusercontent.com/104622593/205610328-2eddac96-31c7-4f05-8eb7-e814fb08835d.png)
+
 ## Issues
 To View total no of Issue Logs Name,Id,Current status added on Deliverable object in tabular format.
+![Screenshot from 2022-12-05 15-37-53](https://user-images.githubusercontent.com/104622593/205610481-3b3a6f06-f795-4507-8b6b-6e0a64c89743.png)
+
 ## Decisions
 To View total no of Key Decisions Name,Id,Current status added on Deliverable object in tabular format.
+![Screenshot from 2022-12-05 15-38-23](https://user-images.githubusercontent.com/104622593/205610575-aa22479e-c10d-4d73-9f71-97d8b903342e.png)
+
 ## Change Request
 To View total no of Change Request Logs Name,Id,Current status added on Deliverable object in tabular format
+![Screenshot from 2022-12-05 15-38-48](https://user-images.githubusercontent.com/104622593/205610695-f5029924-aa42-4606-8cc3-5e4cc670676b.png)
+
 ## Communications
 To View total no of Communication Register Name,Id,Current status added on Deliverable object in tabular format.
+![Screenshot from 2022-12-05 15-39-27](https://user-images.githubusercontent.com/104622593/205610774-87a86834-85b5-4aa4-a2f7-622d6ee38519.png)
+
 ## Benefit
 To View total no of Risk Register Name,Id,Current status added on Deliverable object in tabular format.
-## Other Related
-In this section all the object which are associated with this Deliverable records are shown here.
-
-
 
 
 ### Insights and accelerators
  Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO deliverable capabilities for your organization.
+![Screenshot from 2022-12-05 15-39-59](https://user-images.githubusercontent.com/104622593/205610875-9877f84e-89f2-4fe8-bb14-c9a782a4c7cd.png)
+
+## Other Related
+In this section all the object which are associated with this Deliverable records are shown here.
+
+
 
 ## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), 
