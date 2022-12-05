@@ -178,7 +178,8 @@ The total number of communication registers will be populated properly. On click
 The total number of change requests will be populated properly. On clicking the pie chart all the  records of change request will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Defect by Priority
-The total number of defects by priority will be populated properly. On clicking the pie chart all the  records of defects categorised by their priorities will be displayed in modal view. The links in the modal is redirected properly. 
+At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Defect By Priority Block.Check Total number of Defects in the pie chart.Defects in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular defect. Check if all the links in the modal view are redirected properly.
+
 
 ### Action Item By Priority
 
