@@ -75,7 +75,7 @@ Project | Any changes in the Project record will be updated in Deliverable | The
 
 # How to Create A Deliverable
 
-* At first login to the salesforce (ensure that the current user is system admin).Open the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.Deliverable type is one of the required field to create Deliverable.So create a Deliverable Type before creating any record of Deliverable.
+* At first login to the Salesforce (ensure that the current user is system admin).Open the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.Deliverable type is one of the required field to create Deliverable.So create a Deliverable Type before creating any record of Deliverable.
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
@@ -104,7 +104,7 @@ Project | Any changes in the Project record will be updated in Deliverable | The
 ![Screenshot from 2022-12-02 13-54-46](https://user-images.githubusercontent.com/104622593/205248976-ef3563b6-626b-4fd5-b7b6-50b9ab4b4ebe.png)
 
 ### Deliverable Out of Scope
-After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Out of Scope'.
+After creating a Deliverable within a project if a Deliverable is not required by the Client then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the Deliverable by the RACI Members then the status will changes into 'Deliverable Out of Scope'.
 ![Screenshot from 2022-12-02 14-22-22](https://user-images.githubusercontent.com/104622593/205253891-76c04452-b208-4eff-abf4-c73a6ce596d4.png)
 
 ![Screenshot from 2022-12-02 13-56-13](https://user-images.githubusercontent.com/104622593/205249175-1f7a76ef-fcd5-44c5-8d02-bd534d7de28b.png)
@@ -118,7 +118,7 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 14-06-55](https://user-images.githubusercontent.com/104622593/205251074-89f97673-5ea5-4a11-a053-307ba548047a.png)
 
 ### Deliverable Auto Approved Out of Scope
-After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by any one or all of the the RACI Members then the status will changes into 'Deliverable Auto Approved Out of Scope'and it will automatically approved by RACI members when the remaining days become 0.
+After creating a Deliverable within a project if a Deliverable is not required by the Client then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by any one or all of the the RACI Members then the status will changes into 'Deliverable Auto Approved Out of Scope'and it will automatically approved by RACI members when the remaining days become 0.
 
 ![Screenshot from 2022-12-02 14-19-24](https://user-images.githubusercontent.com/104622593/205253407-9d34cfff-00e3-49f2-802e-920ef5e9e128.png)
 
@@ -132,7 +132,7 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 15-07-31](https://user-images.githubusercontent.com/104622593/205262658-480f9831-675f-4ed7-be80-7c1a6129f7bc.png)
 
 ### Deliverable Approved for Work
- At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
+ At first Add RACI members from Deliverable then from Approvals button Send For Approvals.It the deliverable is Approved by all RACI Members then the status changes to Deliverable Approved for work.
 
 ![Screenshot from 2022-12-01 16-59-11](https://user-images.githubusercontent.com/104622593/205041639-40b2ef39-45b7-4a5d-9513-dadc33b95626.png)
 
