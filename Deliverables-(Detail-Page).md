@@ -60,7 +60,7 @@
 
 # Introduction
 
-A deliverable is a unique or verifiable product result or capability to perform a service that is required to be produced to complete a process, a phase, or a project—a lot of words basically saying we're going to go and deliver something for your project.In AMIGO platform hierarchy when we're talking about deliverables, and deliverables are lower in the hierarchy itself. As you can see, deliverables are tied to projects. A deliverable is tied to one and only one project, and a deliverable can have multiple work packages.We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorize the types of deliverables that we want to create for our projects or our programs. 
+A deliverable is a unique or verifiable product result or capability to perform a service that is required to be produced to complete a process, a phase, or a project—a lot of words basically saying we're going to go and deliver something for your project.In AMIGO platform hierarchy when we're talking about deliverables, and deliverables are lower in the hierarchy itself. As you can see, deliverables are tied to projects. A deliverable is tied to one and only one project, and a deliverable can have multiple work packages.We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorise the types of deliverables that we want to create for our projects or our programs. 
 # Key Relationship
 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
@@ -389,4 +389,4 @@ In this section all the object which are associated with this Deliverable record
 
 
 
-## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), 
+## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
