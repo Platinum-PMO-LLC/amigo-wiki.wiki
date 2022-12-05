@@ -12,6 +12,7 @@
     + [Deliverable Auto Approved Deferred](#deliverable-auto-approved-deferred)
     + [Deliverable Approved for Work](#deliverable-approved-for-work)
     + [Deliverable Auto Approved for Work](#deliverable-auto-approved-for-work)
+    + [Deliverable Final Results Auto Approved](#deliverable-final-results-auto-approved)
 - [Available features](#available-features)
     + [Add Work Package](#add-work-package)
     + [Add Action](#add-action)
@@ -145,7 +146,7 @@ At first Add RACI members from Deliverable then from Appprovals button Send For 
 ![Screenshot from 2022-12-02 15-17-26](https://user-images.githubusercontent.com/104622593/205264680-9e578d8a-167c-4034-84e9-b73669fe2ad4.png)
 
 
-* Deliverable Final Results Auto Approved
+### Deliverable Final Results Auto Approved
  If any of the RACI members didn't approve or reject this deliverable then it will automatically approved by system and the status is changed into Deliverable Final Results Auto Approved.
 
 ![Screenshot from 2022-12-01 16-58-42](https://user-images.githubusercontent.com/104622593/205041542-9b8656fe-367d-41c3-9858-1240b2c895aa.png)
