@@ -226,12 +226,15 @@ Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical
 
 ## Business Usage
 
-## Details:
+## Details
 
 ### General Information
+In this section all the related field dependencies like Associated Organization,Associated portfolio,program ,Associated Project and the respective links are mentioned.
 ### Deliverables Details
+In this section all the related fields associated with deliverable object which are added to the page layout are mentions here.
 
 ### Record Administration
+In this section Record Administration,who created this record 
 
 ### Historical comments
 
