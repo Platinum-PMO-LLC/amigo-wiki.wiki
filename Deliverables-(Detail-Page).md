@@ -198,6 +198,8 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 ## Deliverable Dashboard
 
 ![Screenshot from 2022-11-28 16-34-03](https://user-images.githubusercontent.com/104622593/204262399-2fabebfd-a286-4f2b-ac78-94da7e42e9ec.png)
+![Screenshot from 2022-12-05 14-57-59](https://user-images.githubusercontent.com/104622593/205602128-a278320a-15e9-477b-91ef-2f84c687349e.png)
+
 
 ### Total Planned Hours
 To see the total planned hours block on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin) then Open Road Map and Click on the Deliverable object and Create or Open an existing Deliverable record..Then Click on Total Planned Hours Block.
