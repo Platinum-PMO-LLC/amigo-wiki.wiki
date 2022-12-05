@@ -83,10 +83,10 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ## Important Field Dependencies
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Refer to this section]([Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Refer to this section]
-Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Refer to this section] 
-Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Refer to this section]
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable |[Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page)
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 
 
 
