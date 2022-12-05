@@ -43,9 +43,17 @@
     + [Deliverables Details](#deliverables-details)
     + [Record Administration](#record-administration)
     + [Historical comments](#historical-comments)
-    + [Approvals](#approvals)
-    + [To View Risk Register From Deliverable](#to-view-risk-register-from-deliverable)
-    + [Insights and accelerators](#insights-and-accelerators)
+    * [Approvals](#approvals)
+  * [Workpackage](#workpackage)
+  * [Risk register](#risk-register)
+  * [Actions](#actions)
+  * [Issues](#issues)
+  * [Decisions](#decisions)
+  * [Change Request](#change-request)
+  * [Communications](#communications)
+  * [Benefit](#benefit)
+  * [Insights and accelerators](#insights-and-accelerators)
+  * [Other Related](#other-related)
   * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
 
 
