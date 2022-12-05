@@ -168,6 +168,8 @@ Login to Salesforce (ensure that the current user is system admin) and Open Road
 
 ### Change Request Log by status
 
+The total number of change requests will be populated properly. On clicking the pie chart all the  records of change request will be displayed in modal view. The links in the modal is redirected properly. 
+
 ### Defect by Priority
 
 ### Action Item By Priority
