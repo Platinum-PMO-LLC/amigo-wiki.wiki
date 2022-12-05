@@ -177,6 +177,8 @@ At first login to Salesforce (ensure that the current user is system admin). Ope
      
 
 ### Work Package by status
+At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object then Create or Open an existing Deliverable record.Click on Work Package By Current Status Block.Check Total number of Work Packages By their current Status with respective to their Organization, Portfolio, Program and Project name.View each Work Package Name by their Organization, Portfolio, Program and Project name in Modal view are redirecting link properly
+
 
 ### Change Request Log by status
 
