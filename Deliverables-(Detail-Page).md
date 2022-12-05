@@ -157,8 +157,10 @@ To see the Total Work Package on the deliverable you have to follow steps.At fir
 Login to Salesforce (ensure that the current user is system admin) and Open Road Map and click on the Deliverable object or open an existing Deliverable record then click on Work Package Complete Block.Check Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status.View each Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status in Modal view are redirecting link properly. Actual End Date= Work Package Actual End Date (field). 
 
 ### Changes Approved
+The total number of change requests approved and their estimated cost and current status will be populated properly. On clicking the block , all the records of change requests will be displayed in modal view. The links in the modal is redirected properly.
 
 ### Change Request Exposure
+The total number of change requests and their estimated cost and current status will be populated properly. On clicking the block , all the records of change requests will be displayed in modal view. The links in the modal is redirected properly. 
 
 ### Communication Register
 
