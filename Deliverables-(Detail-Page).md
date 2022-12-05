@@ -199,6 +199,8 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 
 ![Screenshot from 2022-11-28 16-34-03](https://user-images.githubusercontent.com/104622593/204262399-2fabebfd-a286-4f2b-ac78-94da7e42e9ec.png)
 ![Screenshot from 2022-12-05 14-57-59](https://user-images.githubusercontent.com/104622593/205602128-a278320a-15e9-477b-91ef-2f84c687349e.png)
+![Screenshot from 2022-12-05 15-03-54](https://user-images.githubusercontent.com/104622593/205603280-2a08f7b5-b127-49ea-9a90-2f920b4a7a3f.png)
+
 
 
 ### Total Planned Hours
