@@ -137,6 +137,7 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 
 ![Screenshot from 2022-12-01 16-59-38](https://user-images.githubusercontent.com/104622593/205041719-e28871c3-c8af-49a9-b788-e7ff24cf8792.png)
 ###  Deliverable Auto Approved for Work
+
 At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is not approved by one one or all of the RACI Members then the status changes to 'Deliverable Auto Approved for Work' and Deliverable is automatically approved by the RACI members when the remaining days become 0.
 
 ![Screenshot from 2022-12-02 15-18-25](https://user-images.githubusercontent.com/104622593/205264795-629c88af-704d-454f-b955-25915bb22076.png)
