@@ -254,6 +254,10 @@ Reference image below:
 
 ## Other Related
 
+The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section.
+
+![image](https://user-images.githubusercontent.com/85743317/205721055-756d97ad-f757-4d16-b8ec-b7624cc700c4.png)
+
 ## Business Usage
 
 ## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
