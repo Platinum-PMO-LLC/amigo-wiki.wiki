@@ -297,10 +297,29 @@ In this section Record Administration,who created this record is mentioned here 
 
 In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our deliverable and documenting those changes from a business perspective. Each and every time a deliverable is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
 
-### Approvals
+## Approvals
 Once we had our RACI chart going and we had submitted it for approval, we'd see the tracking of the approval history here.
+## Workpackage
+To see the total no of Associated workpackage name and its Current status.
+## Risk register
+To View total no of Risk Register Name,Id,Current status added on Deliverable object in tabular format.
+## Actions
+To View total no of Action Item Name,Id,Current status added on Deliverable object in tabular format.
+## Issues
+To View total no of Issue Logs Name,Id,Current status added on Deliverable object in tabular format.
+## Decisions
+To View total no of Key Decisions Name,Id,Current status added on Deliverable object in tabular format.
+## Change Request
+To View total no of Change Request Logs Name,Id,Current status added on Deliverable object in tabular format
+## Communications
+To View total no of Communication Register Name,Id,Current status added on Deliverable object in tabular format.
+## Benefit
+To View total no of Risk Register Name,Id,Current status added on Deliverable object in tabular format.
+## Other Related
+In this section all the object which are associated with this Deliverable records are shown here.
 
-### To View Risk Register From Deliverable
+
+
 
 ### Insights and accelerators
  Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO deliverable capabilities for your organization.
