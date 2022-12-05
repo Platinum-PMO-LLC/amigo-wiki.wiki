@@ -144,6 +144,10 @@ To see the total planned hours block on the deliverable you have to follow steps
 * View each Work Package Name by their Current Status in Modal view are redirecting link properly
 
 ### Actual Hours to Date
+At first Login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
+Estimated Effort(in Hours)-Remain Effort(in Hours)= Actual Effort(in Hours)
+Check if all the links in the modal is redirecting properly.
+  
 
 ### Estimated Hours to complete
 To see the Estimated Hours to complete on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the Deliverable object and create or Open an existing Deliverable record.Click on Estimated Hours To Complete Block.
