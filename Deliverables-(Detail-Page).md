@@ -46,9 +46,7 @@
     + [Approvals](#approvals)
     + [To View Risk Register From Deliverable](#to-view-risk-register-from-deliverable)
     + [Insights and accelerators](#insights-and-accelerators)
-  * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management),](#references----scope-management--https---githubcom-platinum-pmo-llc-amigo-wiki-wiki-scope-management--)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+  * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
 
 # Introduction
 
