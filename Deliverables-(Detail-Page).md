@@ -1,9 +1,9 @@
-- [Introduction](#introduction)
-  * [Key Relationship](#key-relationship)
-  * [Important Field Dependencies](#important-field-dependencies)
-  * [How to Create A Deliverable](#how-to-create-a-deliverable)
+-- [Introduction](#introduction)
+- [Key Relationship](#key-relationship)
+- [Important Field Dependencies](#important-field-dependencies)
+- [How to Create A Deliverable](#how-to-create-a-deliverable)
   * [Highlight Panel](#highlight-panel)
-  * [Progress of A Deliverable Through different stages of Path to Approval Or Rejection](#progress-of-a-deliverable-through-different-stages-of-path-to-approval-or-rejection)
+- [Progress of A Deliverable Through different stages of Path to Approval Or Rejection](#progress-of-a-deliverable-through-different-stages-of-path-to-approval-or-rejection)
     + [Deliverable in process](#deliverable-in-process)
     + [Deliverable In Approval](#deliverable-in-approval)
     + [Deliverable Out of Scope](#deliverable-out-of-scope)
@@ -12,7 +12,7 @@
     + [Deliverable Auto Approved Deferred](#deliverable-auto-approved-deferred)
     + [Deliverable Approved for Work](#deliverable-approved-for-work)
     + [Deliverable Auto Approved for Work](#deliverable-auto-approved-for-work)
-  * [Available features](#available-features)
+- [Available features](#available-features)
     + [Add Work Package](#add-work-package)
     + [Add Action](#add-action)
     + [Add Template:](#add-template-)
@@ -20,7 +20,7 @@
     + [Approvals:](#approvals-)
     + [Generate pdf](#generate-pdf)
     + [Add Mass Work Package](#add-mass-work-package)
-  * [Deliverable Tabs](#deliverable-tabs)
+- [Deliverable Tabs](#deliverable-tabs)
   * [Deliverable Dashboard](#deliverable-dashboard)
     + [Total Planned Hours](#total-planned-hours)
     + [Actual Hours to Date](#actual-hours-to-date)
@@ -48,14 +48,15 @@
     + [Insights and accelerators](#insights-and-accelerators)
   * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
 
+
 # Introduction
 
 A deliverable is a unique or verifiable product result or capability to perform a service that is required to be produced to complete a process, a phase, or a project—a lot of words basically saying we're going to go and deliver something for your project.In AMIGO platform hierarchy when we're talking about deliverables, and deliverables are lower in the hierarchy itself. As you can see, deliverables are tied to projects. A deliverable is tied to one and only one project, and a deliverable can have multiple work packages.We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorize the types of deliverables that we want to create for our projects or our programs. 
-## Key Relationship
+# Key Relationship
 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
 
-## Important Field Dependencies
+# Important Field Dependencies
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
 Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
@@ -63,7 +64,7 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
 Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 
-## How to Create A Deliverable
+# How to Create A Deliverable
 
 * Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
 
@@ -77,7 +78,7 @@ Project | Any changes in the Project record will be updated in Deliverable | The
 ![Screenshot from 2022-12-02 13-13-27](https://user-images.githubusercontent.com/104622593/205241589-26e37e2d-12b1-4100-b8c4-14024825f10f.png)
 
 
-## Progress of A Deliverable Through different stages of Path to Approval Or Rejection
+# Progress of A Deliverable Through different stages of Path to Approval Or Rejection
 
 ### Deliverable in process
  When you create a Deliverable from Road Map or from project for the first time then the Deliverable status is always Deliverable in process. 
@@ -143,7 +144,7 @@ At first Add RACI members from Deliverable then from Appprovals button Send For 
 ![Screenshot from 2022-12-01 16-57-47](https://user-images.githubusercontent.com/104622593/205041361-459fb884-1339-4173-9d7c-32eb70b55819.png)
 
 
-## Available features
+# Available features
 
 ### Add Work Package
 A deliverable can have one or many work packages. However, a work package can only be associated with one deliverable.
@@ -192,7 +193,7 @@ Open any of the existed Deliverable Record or create a new Deliverable record an
 ![Screenshot from 2022-11-23 16-50-54](https://user-images.githubusercontent.com/104622593/203534966-1e04bd7b-9326-4fd6-815a-c2086aea3aa2.png)
 
 
-## Deliverable Tabs
+# Deliverable Tabs
 
 ## Deliverable Dashboard
 
