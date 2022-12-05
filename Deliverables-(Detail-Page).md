@@ -81,6 +81,13 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
 
 ## Important Field Dependencies
+Object | Usage Notes | Visibility | Filter & Search Criteria
+-- | -- | -- | --
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Refer to this section]
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Refer to this section](
+Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Refer to this section] 
+Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Refer to this section]
+
 
 
 ## Available features
