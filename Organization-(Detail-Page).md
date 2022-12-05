@@ -247,6 +247,11 @@ In the `Other Organization Users` Tab, users can view the Users invited to the O
 
 ## Insights & Accelerators
 
+If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Organization. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).
+
+Reference image below:
+![image](https://user-images.githubusercontent.com/85743317/205705512-42753752-2138-4dd5-9d6e-fa1cd16cb400.png)
+
 ## Other Related
 
 ## Business Usage
