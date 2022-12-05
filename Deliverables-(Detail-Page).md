@@ -1,4 +1,4 @@
--- [Introduction](#introduction)
+- [Introduction](#introduction)
 - [Key Relationship](#key-relationship)
 - [Important Field Dependencies](#important-field-dependencies)
 - [How to Create A Deliverable](#how-to-create-a-deliverable)
