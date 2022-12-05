@@ -10,8 +10,8 @@ Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
 Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
 Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
+Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 
 ## How to Create A Deliverable
 
@@ -58,11 +58,15 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 14-06-55](https://user-images.githubusercontent.com/104622593/205251074-89f97673-5ea5-4a11-a053-307ba548047a.png)
 
 ### Deliverable Auto Approved Out of Scope
+After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by any one or all of the the RACI Members then the status will changes into 'Deliverable Auto Approved Out of Scope'and it will automatically approved by RACI members.
+
 ![Screenshot from 2022-12-02 14-19-24](https://user-images.githubusercontent.com/104622593/205253407-9d34cfff-00e3-49f2-802e-920ef5e9e128.png)
 
 ![Screenshot from 2022-12-02 14-20-22](https://user-images.githubusercontent.com/104622593/205253535-53057960-c265-4db8-9581-4af81224d1ab.png)
 
 ### Deliverable Auto Approved Deferred
+After creating a Deliverable within a project if a Deliverable has it's dependency with other object then we use Deferred scope to postponed the deliverable from it's use and may be use later for different project .In that case edit the deliverable and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by one one or all of the by the RACI Members then the status will changes into 'Deliverable Auto Approved Deferred'and it will automatically approved by the RACI members.
+
 ![Screenshot from 2022-12-02 15-05-22](https://user-images.githubusercontent.com/104622593/205262176-0635b3dd-ceaf-4b49-b70e-7f53de5a00e1.png)
 
 ![Screenshot from 2022-12-02 15-07-31](https://user-images.githubusercontent.com/104622593/205262658-480f9831-675f-4ed7-be80-7c1a6129f7bc.png)
@@ -73,7 +77,8 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-01 16-59-11](https://user-images.githubusercontent.com/104622593/205041639-40b2ef39-45b7-4a5d-9513-dadc33b95626.png)
 
 ![Screenshot from 2022-12-01 16-59-38](https://user-images.githubusercontent.com/104622593/205041719-e28871c3-c8af-49a9-b788-e7ff24cf8792.png)
-###  Deliverable Approved for Work
+###  Deliverable Auto Approved for Work
+At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is not approved by one one or all of the RACI Members then the status changes to 'Deliverable Auto Approved for Work' and Deliverable is automatically approved by the RACI members.
 
 ![Screenshot from 2022-12-02 15-18-25](https://user-images.githubusercontent.com/104622593/205264795-629c88af-704d-454f-b955-25915bb22076.png)
 
