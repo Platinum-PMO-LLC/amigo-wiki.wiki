@@ -2,7 +2,7 @@
 - [Key Relationship](#key-relationship)
 - [Important Field Dependencies](#important-field-dependencies)
 - [How to Create A Deliverable](#how-to-create-a-deliverable)
-  * [Highlight Panel](#highlight-panel)
+- [Highlight Panel](#highlight-panel)
 - [Progress of A Deliverable Through different stages of Path to Approval Or Rejection](#progress-of-a-deliverable-through-different-stages-of-path-to-approval-or-rejection)
     + [Deliverable in process](#deliverable-in-process)
     + [Deliverable In Approval](#deliverable-in-approval)
