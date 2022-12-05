@@ -53,7 +53,7 @@ To Invite a Portfolio Level User to Portfolio records please refer to this refer
 To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
 ### Add Portfolio
-In the Organization page layout, there is an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
+The Organization page layout has an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
 
 ### Map Resources
 
@@ -195,7 +195,7 @@ Below is the demonstration of the data that populates this graph chart:
 
 * While creating a **Benefit Tracking** record- the Benefit Type should be **Financial Benefit (Hard)** (Benefit Type is a pick-list field in the Benefit Tracking Details object).
 * While creating a **Benefit Tracking Details** record- Benefit Type should be **Financial Benefit (Hard)**.
-* To analyze the **Projected Benefits** Block, you need to add Cost Amount in the **Financial Benefit** information Quarter Costs.
+* To analyze the **Projected Benefits** Block, you must add Cost Amount in the **Financial Benefit** information Quarter Costs.
 
 ### Cost Analysis
 
@@ -229,19 +229,19 @@ Below is the demonstration of the data that populates this graph chart:
 
 ## Portfolio
 
-In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. Portfolio is a Child Object of Organization and has a One-To-Many Relationship with it, that means the Users can create more than one Portfolio record associated to one Organization. The Portfolio Tab contains the Portfolio record names which are created associated the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)).
+In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. The Portfolio is a Child Object of an Organization and has a One-To-Many Relationship with it, which means the Users can create more than one Portfolio record associated with one Organization. The Portfolio Tab contains the Portfolio record names which are created and associated with the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)).
 
 ![image](https://user-images.githubusercontent.com/85743317/205685672-7ad5a6b4-5099-4127-81f8-5300ebf010df.png)
 
 ## Organization Level Users
 
-In the `Organization Level Users` Tab, users can view the Users who are invited to the Organization. The Users only having a System Administrator and Organization Level User profile are added under this Tab when invited using the Quick Action - **Invite User**.
+In the `Organization Level Users` Tab, users can view the Users invited to the Organization. The Users only having a System Administrator and Organization Level User profile are added under this Tab when invited using the Quick Action - **Invite User**.
 
 ![image](https://user-images.githubusercontent.com/85743317/205295732-2ff06788-d343-49c0-9df9-1fb886d8dc13.png)
 
 ## Other Organization Users
 
-In the `Other Organization Users` Tab, users can view the Users who are invited to the Organization. The Users only having **Portfolio Level Users** & **Program Level Users** profiles are added under this Tab when invited using the Quick Action - **Invite User**.
+In the `Other Organization Users` Tab, users can view the Users invited to the Organization. The Users only having **Portfolio Level Users** & **Program Level Users** profiles are added under this Tab when invited using the Quick Action - **Invite User**.
 
 ![image](https://user-images.githubusercontent.com/85743317/205298901-48f88989-58ad-44b0-9645-9a066abf91e1.png)
 
