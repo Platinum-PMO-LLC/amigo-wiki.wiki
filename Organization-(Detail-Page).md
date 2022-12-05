@@ -229,6 +229,10 @@ Below is the demonstration of the data that populates this graph chart:
 
 ## Portfolio
 
+In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. Portfolio is a Child Object of Organization and has a One-To-Many Relationship with it, that means the Users can create more than one Portfolio record associated to one Organization. The Portfolio Tab contains the Portfolio record names which are created associated the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)).
+
+![image](https://user-images.githubusercontent.com/85743317/205685672-7ad5a6b4-5099-4127-81f8-5300ebf010df.png)
+
 ## Organization Level Users
 
 In the `Organization Level Users` Tab, users can view the Users who are invited to the Organization. The Users only having a System Administrator and Organization Level User profile are added under this Tab when invited using the Quick Action - **Invite User**.
