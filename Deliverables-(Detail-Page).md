@@ -189,8 +189,10 @@ At first login to Salesforce (ensure that the current user is system admin).Open
 
 
 ### Action Item By Priority
+At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Action Item By Priority..Check Total number of Action Item in the pie chart.Action Item in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular Action Item. Check if all the links in the modal view are redirected properly.
 
 ### Issue Log By Priority
+At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Issue Log By Priority Block.Check Total number of Issue Log in the pie chart.Issue Log in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular Issue Log. Check if all the links in the modal view are redirected properly.
 
 ### Approval Decision Pending
 At first login to Salesforce (ensure that the current user is system admin) and open the Road Map and click on the Deliverable object or open an existing Deliverable record.Then Open or Create a New record of Key Decision and add RACI members.Then click on Approvals then Send the record to Submit for Approvals. After sending it to submit for Approval,when record will be In pending stage(In Approval).
