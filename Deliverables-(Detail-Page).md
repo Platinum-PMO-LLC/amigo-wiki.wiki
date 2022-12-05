@@ -171,9 +171,9 @@ The total number of communication registers will be populated properly. On click
 
 ### Work Package Completion By Percentage
 At first login to Salesforce (ensure that the current user is system admin). Open Road Map and Click on the Deliverable object. Create or Open an existing Deliverable record.Click on Work Package Completion Doughnut chart Block.
- Work Package Completion % = </B>(Sum of all the work packages in that project's<b> Actual Hours to date </b> divided by sum of all the work packages in that project's<b> Total Planned Hours</b>) Multiplied by 100. </li>
-    * Total planned Hours = Estimated Effort (in Hours) of Work Package</li>
-    * Actual Hours To Date = Sum of Hours under that Time Tracking of that Work Package</li>
+ Work Package Completion % = </B>(Sum of all the work packages in that project's<b> Actual Hours to date </b> divided by sum of all the work packages in that project's<b> Total Planned Hours</b>) Multiplied by 100. 
+    * Total planned Hours = Estimated Effort (in Hours) of Work Package
+    * Actual Hours To Date = Sum of Hours under that Time Tracking of that Work Package
      
 
 ### Work Package by status
