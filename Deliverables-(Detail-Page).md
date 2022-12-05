@@ -58,14 +58,14 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 ![Screenshot from 2022-12-02 14-06-55](https://user-images.githubusercontent.com/104622593/205251074-89f97673-5ea5-4a11-a053-307ba548047a.png)
 
 ### Deliverable Auto Approved Out of Scope
-After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by any one or all of the the RACI Members then the status will changes into 'Deliverable Auto Approved Out of Scope'and it will automatically approved by RACI members.
+After creating a Deliverable within a project if a Deliverable is not required by the Clint then edit the deliverable and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by any one or all of the the RACI Members then the status will changes into 'Deliverable Auto Approved Out of Scope'and it will automatically approved by RACI members when the remaining days become 0.
 
 ![Screenshot from 2022-12-02 14-19-24](https://user-images.githubusercontent.com/104622593/205253407-9d34cfff-00e3-49f2-802e-920ef5e9e128.png)
 
 ![Screenshot from 2022-12-02 14-20-22](https://user-images.githubusercontent.com/104622593/205253535-53057960-c265-4db8-9581-4af81224d1ab.png)
 
 ### Deliverable Auto Approved Deferred
-After creating a Deliverable within a project if a Deliverable has it's dependency with other object then we use Deferred scope to postponed the deliverable from it's use and may be use later for different project .In that case edit the deliverable and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by one one or all of the by the RACI Members then the status will changes into 'Deliverable Auto Approved Deferred'and it will automatically approved by the RACI members.
+After creating a Deliverable within a project if a Deliverable has it's dependency with other object then we use Deferred scope to postponed the deliverable from it's use and may be use later for different project .In that case edit the deliverable and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that if the Deliverable is not approved by one one or all of the by the RACI Members then the status will changes into 'Deliverable Auto Approved Deferred'and it will automatically approved by the RACI members when the remaining days become 0.
 
 ![Screenshot from 2022-12-02 15-05-22](https://user-images.githubusercontent.com/104622593/205262176-0635b3dd-ceaf-4b49-b70e-7f53de5a00e1.png)
 
@@ -78,7 +78,7 @@ After creating a Deliverable within a project if a Deliverable has it's dependen
 
 ![Screenshot from 2022-12-01 16-59-38](https://user-images.githubusercontent.com/104622593/205041719-e28871c3-c8af-49a9-b788-e7ff24cf8792.png)
 ###  Deliverable Auto Approved for Work
-At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is not approved by one one or all of the RACI Members then the status changes to 'Deliverable Auto Approved for Work' and Deliverable is automatically approved by the RACI members.
+At first Add RACI members from Deliverable then from Appprovals button Send For Approvals.It the deliverable is not approved by one one or all of the RACI Members then the status changes to 'Deliverable Auto Approved for Work' and Deliverable is automatically approved by the RACI members when the remaining days become 0.
 
 ![Screenshot from 2022-12-02 15-18-25](https://user-images.githubusercontent.com/104622593/205264795-629c88af-704d-454f-b955-25915bb22076.png)
 
@@ -181,9 +181,11 @@ The total number of communication registers will be populated properly. On click
 
 ### Work Package Completion By Percentage
 At first login to Salesforce (ensure that the current user is system admin). Open Road Map and Click on the Deliverable object. Create or Open an existing Deliverable record.Click on Work Package Completion Doughnut chart Block.
- Work Package Completion % = </B>(Sum of all the work packages in that project's<b> Actual Hours to date </b> divided by sum of all the work packages in that project's<b> Total Planned Hours</b>) Multiplied by 100. 
-    * Total planned Hours = Estimated Effort (in Hours) of Work Package
-    * Actual Hours To Date = Sum of Hours under that Time Tracking of that Work Package
+
+ * Work Package Completion % = </B>(Sum of all the work packages in that project's<b> Actual Hours to date </b> divided by sum of all the work packages in that project's<b> Total Planned Hours</b>) Multiplied by 100. 
+
+* Total planned Hours = Estimated Effort (in Hours) of Work Package
+* Actual Hours To Date = Sum of Hours under that Time Tracking of that Work Package
      
 
 ### Work Package by status
@@ -211,7 +213,7 @@ After sending it to submit for Approval,when record will be In pending stage(In 
     
 
 ### Deliverable Risk Profile
-At first login to Salesforce (ensure that the current user is system admin) and open Road Map and click on the Deliverable object or open an existing Deliverable record. Check  Deliverable Risk Profile Table where Columns indicate Quality Impact Values & rows indicate Probability of Occurence. Click on a particular cell in the table where the Risk number is greater than 0.The cell will indicate Risk number greater then zero when the Risk number is obtained from both the Probability of Occurenece & Quality Impact Values.(Eg-If Probability of Occurenece=56% & Quality Impact Values=7(Picklist field) Then That will be indicated in 3by3 cell of Table). 
+At first login to Salesforce (ensure that the current user is system admin) and open Road Map and click on the Deliverable object or open an existing Deliverable record. Check  Deliverable Risk Profile Table where Columns indicate Quality Impact Values & rows indicate Probability of Occurence. Click on a particular cell in the table where the Risk number is greater than 0.The cell will indicate Risk number greater then zero when the Risk number is obtained from both the Probability of Occurence & Quality Impact Values.(Eg-If Probability of Occurrence=56% & Quality Impact Values=7(Picklist field) Then That will be indicated in 3by3 cell of Table). 
 Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical Path?,Impact Values,Quality Impact Values,Schedule Impact Values,Cost Impact Values in Modal view are showing proper data as per the data in the details tab of Risk Register.
     
 * Risk Score -Sum Of (Scope Impact+ Quality Impact + Schedule Impact + Cost Impact) Divided By 4. 
@@ -222,19 +224,17 @@ Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical
 * Schedule Impact Values - Picklist Value.</li>
 * Cost Impact Values - Picklist Value.</li>
 * Colour Code in the Table indicates Risk Stage, Where Green Indicates Low Risk, Yellow indicates Medium Risk & Red indicates High Risk.
-    
-
-## Business Usage
-
+   
 ## Details
 
 ### General Information
 In this section all the related field dependencies like Associated Organization,Associated portfolio,program ,Associated Project and the respective links are mentioned.
+
 ### Deliverables Details
 In this section all the related fields associated with deliverable object which are added to the page layout are mentions here.
 
 ### Record Administration
-In this section Record Administration,who created this record 
+In this section Record Administration,who created this record is mentioned here as well as last modified date along with date and time is mentioned here.
 
 ### Historical comments
 
