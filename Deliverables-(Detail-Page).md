@@ -75,7 +75,7 @@ Project | Any changes in the Project record will be updated in Deliverable | The
 
 # How to Create A Deliverable
 
-* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.
+* Let’s use the Extron deliverables, which is our fictitious company, and we're looking at deliverables here. I got here by clicking on the roadmap and I went into my scope section. We’re under programs, projects, and deliverables and I click on deliverables here. (You can set up your own custom views of how you want to see the information.) So, I clicked on the Extron deliverable. This shows me all the deliverables that have been created for Extron.And if I wanted to filter it by the portfolio, if I wanted to filter it by the program, or I want to drill down so it shows me all my data migration project deliverables, I can do that Click on the Road Map and search Deliverables in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Deliverable.Deliverable type is one of the required field to create Deliverable.So create a Deliverable Type before creating any record of Deliverable.
 
 ![Screenshot from 2022-11-23 16-20-37](https://user-images.githubusercontent.com/104622593/203528648-afa7d682-ae9f-4136-9cfe-7567999d6b56.png)
 
@@ -218,66 +218,89 @@ To see the total planned hours block on the deliverable you have to follow steps
 * Total Planned Hours = Sum of all the Estimated Effort (in Hours) in Work packages. 
 * View each Work Package Name by their Current Status in Modal view are redirecting link properly
 
+![Screenshot from 2022-12-05 16-32-59](https://user-images.githubusercontent.com/104622593/205621882-9979a20b-76d4-4dd1-bbe3-c8201fe88252.png)
 
 
 ### Actual Hours to Date
 At first Login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
 Estimated Effort(in Hours)-Remain Effort(in Hours)= Actual Effort(in Hours)
 Check if all the links in the modal is redirecting properly.
+![Screenshot from 2022-12-05 16-33-47](https://user-images.githubusercontent.com/104622593/205622011-d391e695-5ee5-4746-8cf5-29c993f989aa.png)
+
   
 
 ### Estimated Hours to complete
 To see the Estimated Hours to complete on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the Deliverable object and create or Open an existing Deliverable record.Click on Estimated Hours To Complete Block.
    * Estimated Hours To Complete = Sum of all the Estimated Effort (in Hours) in Work packages Subtracted By Sum of all the Actual Effort (In Hours) in Work packages. 
-   * View each Work Package Name by their Organization,Portfolio,Program,Project and Estimated Hours To complete in Modal view are redirecting link properly
+   * View each Work Package Name by their Organization,Portfolio,Program,Project and Estimated Hours To complete in Modal view are redirecting link properly.
 
+![Screenshot from 2022-12-05 16-34-30](https://user-images.githubusercontent.com/104622593/205622122-c497906b-adf8-4647-b5e7-4bc22331daaa.png)
 ### Total Work Package
 To see the Total Work Package on the deliverable you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the Deliverable object or open an existing Deliverable record.Click on Total Work Package Block. Check Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status.View each Total Work Package name By their respective Organization, Portfolio, Program, Project & Current Status  in Modal view are redirecting link properly.
+![Screenshot from 2022-12-05 16-35-37](https://user-images.githubusercontent.com/104622593/205622331-50676846-7ec5-4230-8dfd-e6799375361f.png)
 
 ### Work Package Complete
 Login to Salesforce (ensure that the current user is system admin) and Open Road Map and click on the Deliverable object or open an existing Deliverable record then click on Work Package Complete Block.Check Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status.View each Total number of Work Package Completed by their respective name Organization,portfolio,Program,Actual End Date and Current Status in Modal view are redirecting link properly. Actual End Date= Work Package Actual End Date (field). 
+![Screenshot from 2022-12-05 16-36-18](https://user-images.githubusercontent.com/104622593/205622474-eb546c2f-d841-4522-987a-d99917e4110f.png)
+
 
 ### Changes Approved
 The total number of change requests approved and their estimated cost and current status will be populated properly. On clicking the block , all the records of change requests will be displayed in modal view. The links in the modal is redirected properly.
+![Screenshot from 2022-12-05 16-36-45](https://user-images.githubusercontent.com/104622593/205622590-ef0ddd2a-fc25-47b0-b866-bcb555936028.png)
+
 
 ### Change Request Exposure
 The total number of change requests and their estimated cost and current status will be populated properly. On clicking the block , all the records of change requests will be displayed in modal view. The links in the modal is redirected properly. 
+![Screenshot from 2022-12-05 16-37-40](https://user-images.githubusercontent.com/104622593/205622765-30fd75e6-b205-450d-b9c8-f11f7efeece1.png)
 
 ### Communication Register
 The total number of communication registers will be populated properly. On clicking the block all the records of communication registers will be displayed in modal view. The links in the modal is redirected properly. 
+![Screenshot from 2022-12-05 16-38-06](https://user-images.githubusercontent.com/104622593/205622842-72c7b464-439a-41b1-8f89-165e883bac48.png)
+
 
 ### Work Package Completion By Percentage
 At first login to Salesforce (ensure that the current user is system admin). Open Road Map and Click on the Deliverable object. Create or Open an existing Deliverable record.Click on Work Package Completion Doughnut chart Block.
+
 
  * Work Package Completion % = </B>(Sum of all the work packages in that project's<b> Actual Hours to date </b> divided by sum of all the work packages in that project's<b> Total Planned Hours</b>) Multiplied by 100. 
 
 * Total planned Hours = Estimated Effort (in Hours) of Work Package
 * Actual Hours To Date = Sum of Hours under that Time Tracking of that Work Package
-     
+ 
+![Screenshot from 2022-12-05 16-38-48](https://user-images.githubusercontent.com/104622593/205622997-81cf2dc0-8701-4bb1-b50b-6236d2dee63e.png)
+    
 
 ### Work Package by status
 At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object then Create or Open an existing Deliverable record.Click on Work Package By Current Status Block.Check Total number of Work Packages By their current Status with respective to their Organization, Portfolio, Program and Project name.View each Work Package Name by their Organization, Portfolio, Program and Project name in Modal view are redirecting link properly
 
+![Screenshot from 2022-12-05 16-39-54](https://user-images.githubusercontent.com/104622593/205623169-0133791e-8550-430a-b5d6-367188f08bc2.png)
 
 ### Change Request Log by status
 
 The total number of change requests will be populated properly. On clicking the pie chart all the  records of change request will be displayed in modal view. The links in the modal is redirected properly. 
+![Screenshot from 2022-12-05 16-40-22](https://user-images.githubusercontent.com/104622593/205623243-e71d37a9-c863-433d-9f90-3c829c52c654.png)
+
 
 ### Defect by Priority
 At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Defect By Priority Block.Check Total number of Defects in the pie chart.Defects in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular defect. Check if all the links in the modal view are redirected properly.
+![Screenshot from 2022-12-05 16-42-38](https://user-images.githubusercontent.com/104622593/205623669-15451a97-de55-454a-9dcb-b4eb4cc4d774.png)
 
 
 ### Action Item By Priority
 At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Action Item By Priority..Check Total number of Action Item in the pie chart.Action Item in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular Action Item. Check if all the links in the modal view are redirected properly.
+![Screenshot from 2022-12-05 16-42-09](https://user-images.githubusercontent.com/104622593/205623592-50ed7ea9-66e5-459d-b786-bfdec9f2041a.png)
 
 ### Issue Log By Priority
 At first login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Deliverable object.Create or Open an existing Deliverable record.Click on Issue Log By Priority Block.Check Total number of Issue Log in the pie chart.Issue Log in the pie chart is categorised as per their priority.Click on the pie chart to display the modal view of a particular Issue Log. Check if all the links in the modal view are redirected properly.
+![Screenshot from 2022-12-05 16-41-38](https://user-images.githubusercontent.com/104622593/205623489-4f595230-e262-49f2-a84c-01e34e4811a1.png)
 
 ### Approval Decision Pending
 At first login to Salesforce (ensure that the current user is system admin) and open the Road Map and click on the Deliverable object or open an existing Deliverable record.Then Open or Create a New record of Key Decision and add RACI members.Then click on Approvals then Send the record to Submit for Approvals. After sending it to submit for Approval,when record will be In pending stage(In Approval).
 Check the Bar Chart For Decision Pending (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly.Then open or create a New record of Change Request using the same hierarchy and add RACI members.Click on Approvals then Send the record to Submit for Approval.After sending it to submit for Approval,when record will be In pending stage(In Approval). Check the Bar Chart For Change Request (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .Then open or Create a New record of Action Item using the same hierarchy and add RACI members.Click on Take Action then Send the record to Submit for Approval.<
 After sending it to submit for Approval,when record will be In pending stage(In Approval). Check the Bar Chart For Action Item (Bar Chart) Showing Properly or not & Check all the links in the modal view are redirected properly .
     
+![Screenshot from 2022-12-05 16-43-03](https://user-images.githubusercontent.com/104622593/205623761-f75d60da-364e-4643-8658-eec7bc5c3bca.png)
+
 
 ### Deliverable Risk Profile
 At first login to Salesforce (ensure that the current user is system admin) and open Road Map and click on the Deliverable object or open an existing Deliverable record. Check  Deliverable Risk Profile Table where Columns indicate Quality Impact Values & rows indicate Probability of Occurence. Click on a particular cell in the table where the Risk number is greater than 0.The cell will indicate Risk number greater then zero when the Risk number is obtained from both the Probability of Occurence & Quality Impact Values.(Eg-If Probability of Occurrence=56% & Quality Impact Values=7(Picklist field) Then That will be indicated in 3by3 cell of Table). 
@@ -292,6 +315,8 @@ Check if Risk Profile name by their Risk Score,Probability of Occurence,Critical
 * Cost Impact Values - Picklist Value.</li>
 * Colour Code in the Table indicates Risk Stage, Where Green Indicates Low Risk, Yellow indicates Medium Risk & Red indicates High Risk.
    
+![Screenshot from 2022-12-05 16-43-38](https://user-images.githubusercontent.com/104622593/205623883-f41308ab-560b-4a41-88a9-82e766357669.png)
+
 ## Details
 ![Screenshot from 2022-12-05 14-51-01](https://user-images.githubusercontent.com/104622593/205600632-6577ce4c-7aa8-42ea-9156-8da685c906dc.png)
 
