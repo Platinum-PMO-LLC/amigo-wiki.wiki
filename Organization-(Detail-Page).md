@@ -31,7 +31,7 @@
 
 # Introduction
 
-In AMIGO, the organization is the highest-level node that you can have as part of the AMIGO hierarchical structure. If you've been to any of the other training sessions, you have seen the AMIGO description slide, and it demonstrates what the AMIGO platform is all about and all the different connection points in the platform. In this slide, you'll see the AMIGO platform hierarchy. At the top is the organization, and from here your organization will have portfolios, your portfolios will have programs, and your programs will have projects.
+<p align="justify">In AMIGO, the organization is the highest-level node that you can have as part of the AMIGO hierarchical structure. If you've been to any of the other training sessions, you have seen the AMIGO description slide, and it demonstrates what the AMIGO platform is all about and all the different connection points in the platform. In this slide, you'll see the AMIGO platform hierarchy. At the top is the organization, and from here your organization will have portfolios, your portfolios will have programs, and your programs will have projects. </p>
 
 ## Key Relationship
 
@@ -45,9 +45,9 @@ In AMIGO, the organization is the highest-level node that you can have as part o
 
 ### Invite User/s
 
-Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And the invited users will have access to the Organization Level Records. 
+<p align="justify">Using this action button System Admin/s can Invite Organization Level Users (Note: Profile Hyperlink) to the Organization. And the invited users will have access to the Organization Level Records. </p>
 
-Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records to give access. 
+<p align="justify">Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records to give access. </p> 
 
 ### Other user cases for Invite User Feature
 To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#invite-users)
@@ -55,7 +55,7 @@ To Invite a Portfolio Level User to Portfolio records please refer to this refer
 To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
 ### Add Portfolio
-The Organization page layout has an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list.
+<p align="justify">The Organization page layout has an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list. </p>
 
 ### Map Resources
 
@@ -72,7 +72,7 @@ The Organization page layout has an action button - 'Add Portfolio'. To add a Po
 
 ### Portfolio Budget Allocation
 
-The dashboard named `Portfolio Budget Allocation` in the Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated with this particular Organization. The chart is divided into different colours which depend on the number of Program records with the Estimated Budget field containing a value, i.e. if there are three program records associated with the Portfolio of this Organization record, then the chart will have three-part with different colours.
+<p align="justify">The dashboard named `Portfolio Budget Allocation` in the Organization object contains the name Portfolio but the value that is populated in it comes is not determined from the Portfolio object. This is a Donut chart that displays the Estimated Budget field value of the associated Program record/s of the Portfolio record which is associated with this particular Organization. The chart is divided into different colors which depend on the number of Program records with the Estimated Budget field containing a value, i.e., if there are three program records associated with the Portfolio of this Organization record, then the chart will have three-part with different colors. </p>
 
 (Reference: Below Image)
 
@@ -86,7 +86,7 @@ The dashboard named `Projected Benefit Across Organization` in Organization obje
 
 ![OrgDashPrjBen1](https://user-images.githubusercontent.com/85743317/174275540-337bcbc6-4016-4f6a-b81e-fc4f077d085b.png)
 
-Suppose we click on the dashboard a modal appears. In that case, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated with the Organization), and Total Benefit o(field of the Benefit record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
+<p align="justify">Suppose we click on the dashboard a modal appears. In that case, that contains - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated with the Organization), and Total Benefit (field of the Benefit record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page. </p>
 
 (Reference: Below Image)
 
@@ -100,7 +100,7 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 
 ![OrgDashRealBen1](https://user-images.githubusercontent.com/85743317/174276900-e8a5305e-9f8d-4a73-8a47-bb027b82f76a.png)
 
-This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains - The name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization), and Measurement Value(Currency) field of the Benefit record, in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
+<p align="justify">This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains - The name (name of the associated Benefit record), Organization, Portfolio & Program Financial (associated to the Organization), and Measurement Value (Currency) field of the Benefit record, in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page. </p>
 
 (Reference: Below Image)
 
@@ -114,7 +114,7 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 
 ![OrgDashAllBud11](https://user-images.githubusercontent.com/85743317/174287261-7fd66357-8c1b-47d1-bc99-9faed5c8283e.png)
 
-This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated with the Organization), and Estimated Budget(field in Program record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page.
+<p align="justify">This dashboard contains modal functionality. Suppose we click on the dashboard a modal appears. In that case, that contains the links of Name(name of the associated Program record), Organization, Portfolio (associated with the Organization), and Estimated Budget (field in Program record), in a tabular form. The object as mentioned earlier record/s names are hyperlinks that will navigate us to the record/s page. </p>
 
 (Reference: Below Image)
 
@@ -231,7 +231,7 @@ Below is the demonstration of the data that populates this graph chart:
 
 ## Portfolio
 
-In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. The Portfolio is a Child Object of an Organization and has a One-To-Many Relationship with it, which means the Users can create more than one Portfolio record associated with one Organization. The Portfolio Tab contains the Portfolio record names which are created and associated with the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)).
+<p align="justify">In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. The Portfolio is a Child Object of an Organization and has a One-To-Many Relationship with it, which means the Users can create more than one Portfolio record associated with one Organization. The Portfolio Tab contains the Portfolio record names which are created and associated with the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)). </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/205685672-7ad5a6b4-5099-4127-81f8-5300ebf010df.png)
 
@@ -249,14 +249,14 @@ In the `Other Organization Users` Tab, users can view the Users invited to the O
 
 ## Insights & Accelerators
 
-If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Organization. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).
+<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Organization. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)). </p>
 
 Reference image below:
 ![image](https://user-images.githubusercontent.com/85743317/205705512-42753752-2138-4dd5-9d6e-fa1cd16cb400.png)
 
 ## Other Related
 
-The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section.
+<p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/205721055-756d97ad-f757-4d16-b8ec-b7624cc700c4.png)
 
