@@ -15,16 +15,16 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 ![Screenshot from 2022-12-06 17-12-10](https://user-images.githubusercontent.com/104622593/205902608-767ca64b-1ace-470d-b78a-e2a943a8a2a6.png)
 
 ## Add Work Package Type
-This Edit action button is used to add Workpackage type to the Deliverable type record page.
+This Add Work Package Type action button is used to add Workpackage type to the Deliverable type record page.
 
 ## Edit 
 This Edit action button is used to edit the Deliverable type record page.
 
 ## Delete
-This Edit action button is used to delete the Deliverable type record page.
+This Delete action button is used to delete the Deliverable type record page.
 
 ## Sharing
-This Edit action button is used to give sharing access to the the Deliverable type record page to the user,public group etc.
+This Sharing action button is used to give sharing access to the the Deliverable type record page to the user,public group etc.
 
 # WorkPackage Tabs
 ## Related 
