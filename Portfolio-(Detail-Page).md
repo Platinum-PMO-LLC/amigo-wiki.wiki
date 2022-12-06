@@ -123,7 +123,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference Image below)
 
-![205908495-7c2b5272-7e99-481a-9da9-bb5612918b9a](https://user-images.githubusercontent.com/85743317/205910974-cda0b8ec-87c3-4ada-b7c4-ccb406c08a10.png)
+![image](https://user-images.githubusercontent.com/85743317/205911271-2822f5eb-b7c0-452b-a2e5-769d4f852cba.png)
 
 ### Projected Cost Across Portfolio
 
@@ -133,11 +133,11 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ![image](https://user-images.githubusercontent.com/85743317/205896104-a29fbd38-8436-417c-866d-b5f35db57bb3.png)
 
-<p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
+<p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will pop up which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/205908495-7c2b5272-7e99-481a-9da9-bb5612918b9a.png)
+![205908495-7c2b5272-7e99-481a-9da9-bb5612918b9a](https://user-images.githubusercontent.com/85743317/205911319-5022101a-b95b-4569-97d0-797951893796.png)
 
 ### Change Approved
 
