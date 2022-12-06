@@ -126,10 +126,10 @@ The dashboard named `Realized Benefit Across Organization` in Organization objec
 Used Budget Across Organization = Non-Labor Cost + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object </p>
 
 **Note:**
-<p align="justify">Non-Labour Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.
-Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.
+<p align="justify">Non-Labour Cost - Cost Type pick-list field in the cost object and the value will be picked from the cost record associated with the organization.</p>
+<p align="justify">Time Tracking Hours - It is filled by users under the work package/s associated with this Organization following its hierarchy.</p>
 User Billing Rate - Billing Rate of the current user
-Expense Amount of Expense Tracking object - The value of the expense amount field of the expense tracking object associated with this Organization </p>
+<p align="justify">Expense Amount of Expense Tracking object - The value of the expense amount field of the expense tracking object associated with this Organization </p>
 
 (Reference: Below Image)
 
