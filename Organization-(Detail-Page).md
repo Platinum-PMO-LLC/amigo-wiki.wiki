@@ -227,7 +227,18 @@ Below is the demonstration of the data that populates this graph chart:
 
 ## Details
 
-![Screenshot from 2022-11-23 17-12-58](https://user-images.githubusercontent.com/85743317/203539035-3430435a-6c97-493c-bb3a-1638d8ee5a27.png)
+The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below.
+![image](https://user-images.githubusercontent.com/85743317/205913274-9a9ef5db-5227-40b4-a478-891b001940d7.png)
+
+The Sections of the Details Tab:
+
+* General Information: In this section, there are two fields, Organization Name contains the name of the Organization record and the Owner field populates the name of the User who created the record.
+
+* Organization Details: This section contains two fields, Timesheet Auto Approval Days and Expense Auto Approval Days. These two fields display the value given by the Owner of the record at the time of creating the record.
+
+* Record Administration: This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
+
+* Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changed could be kept on track. 
 
 ## Portfolio
 
