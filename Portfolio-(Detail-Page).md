@@ -109,6 +109,22 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Total Budget Already Used
 
+<p align="justify">The Dashboard component named `Total Budget Already Used` in Portfolio object displays the data which is determined from:
+
+Total Budget already Used Percent: ((Used Budget/Estimated Budget) *100)
+Used Budget: Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
+Estimated Budget: Total Sum of the Estimated Budget Field of the associated Program of the Portfolio
+
+**Note:**
+<p align="justify">Non-Labour Cost: Cost Type pick-list field in the cost object and the value will be picked from the Cost record associated with this Portfolio. </p>
+<p align="justify">Time Tracking Hours: It is filled by the Users under the Work Package/s associated with this Portfolio following its hierarchy. </p>
+<p>User Billing Rate: Billing Rate of the Current User</p>
+<p align="justify">Expense Amount of Expense Tracking object: The value of the Expense Amount field of the Expense Tracking object associated with this Portfolio </p>
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/205887075-7e4a9eae-4c9e-47fc-a33b-22df58976935.png)
+
 ### Projected Cost Across Portfolio
 
 ### Change Approved
