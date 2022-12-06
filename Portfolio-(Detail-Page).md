@@ -1,6 +1,6 @@
 # Introduction
 
-<p align="justify">A portfolio is where you're going to house all the different initiatives or programs that your organization has a desire to accomplish. Now, one of the key challenges that just about every organization I've ever been involved with has is that they have many more programs or initiatives that they want to run than they have the resources or the finances to actually accomplish. </p>
+<p align="justify">A portfolio is where you're going to house all the different initiatives or programs that your organization has the desire to accomplish. Now, one of the key challenges that just about every organization I've ever been involved with has is that they have many more programs or initiatives that they want to run than they have the resources or the finances to actually accomplish. </p>
 
 ## Key Relationship
 
@@ -23,7 +23,7 @@ Hyperlink to Project  | Child |   |  
 ### Approvals
 
 ### Add Program
-<p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated to the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added in the Program tab related list. </p>
+<p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated with the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/183943514-85660314-0afd-42d4-a82d-866260abcdd4.png)
 
@@ -50,7 +50,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Projected Benefit Across Portfolio
 
-<p align="justify">The dashboard component named `Projected Benefit Across Portfolio` in Portfolio object displays the data which is determined from the `Sum of Total Benefit of the related Benefit record/s of the Portfolio`. Benefit is a custom object which has a field named Total Benefit that contains some amount in some specific currency. A benefit object record is created associated to the organizational hierarchy in which Portfolio is also present. 
+<p align="justify">The dashboard component named `Projected Benefit Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Total Benefit of the related Benefit record/s of the Portfolio`. A benefit is a custom object which has a field named Total Benefit that contains some amount in some specific currency. A benefit object record is created associated with the organizational hierarchy in which Portfolio is also present. 
 </p>
 
 (Reference Image below)
@@ -65,7 +65,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Realized Benefit Across Portfolio
 
-<p align="justify">The dashboard component named `Realized Benefit Across Portfolio` in Portfolio object displays the data which is determined from `Sum of Measurement Value (Currency) of the related Benefit Tracking Details record/s of the Portfolio`. Benefit Tracking Details is a custom object which is a child object of Benefit object, and it contains a field named Measurement Value (Currency) in some specific currencies. </p>
+The dashboard component named `Realized Benefit Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Measurement Value (Currency) of the related Benefit Tracking Details record/s of the Portfolio`. Benefit Tracking Details is a custom object which is a child object of the Benefit object, and it contains a field named Measurement Value (Currency) in some specific currencies. 
 
 (Reference Image below)
 
@@ -79,13 +79,13 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Allocated Budget across Programs
 
-<p align="justify">The dashboard component named `Allocated Budget across Programs` in Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated to this particular Portfolio. </p>
+<p align="justify">The dashboard component named `Allocated Budget across Programs` in the Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio. </p>
 
 (Reference Image below)
 
 ![image](https://user-images.githubusercontent.com/85743317/184298946-2899acc2-5855-4c4f-8011-c9489f11231b.png)
 
-<p align="justify">The Dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Program), Organization, Portfolio and Estimated Budget, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. The modal shows the number of Program record/s that depends on the related Program/s present. </p>
+<p align="justify">The Dashboard component also contains modal functionality, if you click on it, a modal will pop up which displays - Name (name of the associated Program), Organization, Portfolio and Estimated Budget, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. The modal shows the number of Program record/s that depend on the related Program/s present. </p>
 
 (Reference Image below)
 
@@ -93,7 +93,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Used Budget Across Programs
 
-<p align="justify">The Dashboard component named `Used Budget Across Programs` in Portfolio object displays the data which is determined from:
+<p align="justify">The Dashboard component named `Used Budget Across Programs` in the Portfolio object displays the data which is determined from:
 
 **Used Budget:** Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object </p>
 
@@ -109,7 +109,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Total Budget Already Used
 
-<p align="justify">The Dashboard component named `Total Budget Already Used` in Portfolio object displays the data which is determined from:
+<p align="justify">The Dashboard component named `Total Budget Already Used` in the Portfolio object displays the data which is determined from:
 
 Total Budget already Used Percent: ((Used Budget/Estimated Budget) *100)
 Used Budget: Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object
