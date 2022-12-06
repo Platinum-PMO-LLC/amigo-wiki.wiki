@@ -127,6 +127,18 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Projected Cost Across Portfolio
 
+<p align="justify">The dashboard component named `Projected Cost Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Total Cost(Sum of the Quarters fields) of the related Cost Tracking record/s of the Portfolio`.</p>
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/205896104-a29fbd38-8436-417c-866d-b5f35db57bb3.png)
+
+<p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
+
+(Reference Image below)
+
+![image](https://user-images.githubusercontent.com/85743317/205908495-7c2b5272-7e99-481a-9da9-bb5612918b9a.png)
+
 ### Change Approved
 
 ### Changes Request Exposure
