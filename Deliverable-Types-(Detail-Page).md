@@ -7,7 +7,10 @@ We have something in AMIGO called a deliverable type. And this is a mechanism th
 <html>
 <body>
 <!--StartFragment-->
-
+Object | Usage Notes | Visibility | Filter & Search Criteria
+-- | -- | -- | --
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
 
 
 <!--EndFragment-->
