@@ -123,7 +123,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/205887075-7e4a9eae-4c9e-47fc-a33b-22df58976935.png)
+![205908495-7c2b5272-7e99-481a-9da9-bb5612918b9a](https://user-images.githubusercontent.com/85743317/205910974-cda0b8ec-87c3-4ada-b7c4-ccb406c08a10.png)
 
 ### Projected Cost Across Portfolio
 
