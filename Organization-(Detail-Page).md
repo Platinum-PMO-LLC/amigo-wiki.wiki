@@ -1,5 +1,3 @@
-## Table Of Contents:
-
 - [Introduction](#introduction)
   * [Key Relationship](#key-relationship)
   * [Important Field Dependencies](#important-field-dependencies)
@@ -26,8 +24,10 @@
   * [Other Organization Users](#other-organization-users)
   * [Insights & Accelerators](#insights--accelerators)
   * [Other Related](#other-related)
-  * [Business Usage](#business-usage)
   * [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # Introduction
 
@@ -270,7 +270,5 @@ Reference image below:
 <p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/205721055-756d97ad-f757-4d16-b8ec-b7624cc700c4.png)
-
-## Business Usage
 
 ## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
