@@ -64,7 +64,7 @@ A deliverable is a unique or verifiable product result or capability to perform 
 # Key Relationship
 
 ![Deliverable](https://user-images.githubusercontent.com/85743317/173514739-1f9830a7-609c-494c-87be-7b9579e2ccfe.jpeg)
-![Screenshot from 2022-12-06 17-41-03](https://user-images.githubusercontent.com/104622593/205909270-3b1a473f-9856-4fed-9091-5636a9c0ef97.png)
+![Screenshot from 2022-12-06 17-43-03](https://user-images.githubusercontent.com/104622593/205909590-a6b9f51d-29ed-47b3-b110-17d5f2b93ac9.png)
 
 # Important Field Dependencies
 Object | Usage Notes | Visibility | Filter & Search Criteria
