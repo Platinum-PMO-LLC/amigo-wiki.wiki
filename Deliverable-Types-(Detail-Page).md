@@ -4,18 +4,11 @@ We have something in AMIGO called a deliverable type. And this is a mechanism th
 ## Key Relationship
 
 ## Important Field Dependencies
-<html>
-<body>
-<!--StartFragment-->
+
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
 Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
 Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-
-
-<!--EndFragment-->
-</body>
-</html>
 
 ## Available features
 ![Screenshot from 2022-12-06 17-12-10](https://user-images.githubusercontent.com/104622593/205902608-767ca64b-1ace-470d-b78a-e2a943a8a2a6.png)
