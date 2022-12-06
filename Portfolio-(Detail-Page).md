@@ -86,7 +86,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ![image](https://user-images.githubusercontent.com/85743317/184298946-2899acc2-5855-4c4f-8011-c9489f11231b.png)
 
-<p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Program), Organization, Portfolio and Estimated Budget, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. The modal shows the number of Program record/s that depends on the related Program/s present. </p>
+<p align="justify">The Dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Program), Organization, Portfolio and Estimated Budget, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. The modal shows the number of Program record/s that depends on the related Program/s present. </p>
 
 (Reference Image below)
 
@@ -95,6 +95,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 ### Used Budget Across Programs
 
 <p align="justify">The Dashboard component named `Used Budget Across Programs` in Portfolio object displays the data which is determined from:
+
 **Used Budget:** Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object </p>
 
 **Note:**
@@ -105,7 +106,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 (Reference Image below)
 
-<img width="215" alt="image" src="https://user-images.githubusercontent.com/85743317/205841671-2cec3bcf-15cc-468b-8aaa-bde735a34e32.png">
+![image](https://user-images.githubusercontent.com/85743317/205845639-3a04e535-9749-4822-9675-81787cb58245.png)
 
 ### Total Budget Already Used
 
