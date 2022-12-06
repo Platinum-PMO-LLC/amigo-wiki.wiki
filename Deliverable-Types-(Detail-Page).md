@@ -2,6 +2,7 @@
 We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorise the types of deliverables that we want to create for our projects or our programs.
 
 ## Key Relationship
+![DeliverableType](https://user-images.githubusercontent.com/104622593/205906540-8dee112a-7ebc-4479-af49-8ea0915d3b59.jpeg)
 
 ## Important Field Dependencies
 
