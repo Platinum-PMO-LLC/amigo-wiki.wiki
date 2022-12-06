@@ -16,9 +16,20 @@ Hyperlink to Project  | Child |   |  
 
 ## Available features
 
+## Highlights Panel
+
+![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
+
+### Approvals
+
+### Add Program
+<p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated to the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added in the Program tab related list. </p>
+
+![image](https://user-images.githubusercontent.com/85743317/183943514-85660314-0afd-42d4-a82d-866260abcdd4.png)
+
 ### Invite User/s
 
-Using this action button System Admin/s can Invite Portfolio Level Users (Note: Profile Hyperlink) to the Portfolio. And, the invited users will have access to the Portfolio Level Records.
+Using this action button System Admin/s can Invite Portfolio Level Users (Note: Profile Hyperlink) to the Portfolio. And the invited users will have access to the Portfolio Level Records.
 
 Action Button Reference image from AMIGO App (below image)
 ![Port_InviteUser](https://user-images.githubusercontent.com/85743317/173758711-04bf9be6-5e15-43ed-8631-3f320fc3cf47.png)
@@ -29,18 +40,14 @@ Action Button Reference image from AMIGO App (below image)
 
 To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
-### Add Program
-<p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated to the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added in the Program tab related list. </p>
-
-![image](https://user-images.githubusercontent.com/85743317/183943514-85660314-0afd-42d4-a82d-866260abcdd4.png)
-
 ### Portfolio Evaluation Request
 
 ### Program Evaluation Score
 
-### Take Action
 
-## Portfolio Dashboard
+## Portfolio Tabs
+
+## Dashboard
 
 ### Projected Benefit Across Portfolio
 
@@ -85,15 +92,58 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ![image](https://user-images.githubusercontent.com/85743317/184299227-06a811bc-ec73-4282-a800-3ad9cfa9537c.png)
 
-### Used Budget Across Portfolio
+### Used Budget Across Programs
+
+<p align="justify">The Dashboard component named `Used Budget Across Programs` in Portfolio object displays the data which is determined from:
+**Used Budget:** Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object </p>
+
+**Note:**
+<p align="justify">Non-Labour Cost: Cost Type pick-list field in the cost object and the value will be picked from the Cost record associated with this Portfolio. </p>
+<p align="justify">Time Tracking Hours: It is filled by the Users under the Work Package/s associated with this Portfolio following its hierarchy. </p>
+<p>User Billing Rate: Billing Rate of the Current User</p>
+<p align="justify">Expense Amount of Expense Tracking object: The value of the Expense Amount field of the Expense Tracking object associated with this Portfolio </p>
+
+(Reference Image below)
+
+<img width="215" alt="image" src="https://user-images.githubusercontent.com/85743317/205841671-2cec3bcf-15cc-468b-8aaa-bde735a34e32.png">
 
 ### Total Budget Already Used
 
-### Actual Cost Across Organization
+### Projected Cost Across Portfolio
+
+### Change Approved
+
+### Changes Request Exposure
+
+### Issues
+
+### Change Request On Portfolio
+
+### Program Budget Allocation
 
 ### Benefit Analysis
 
 ### Cost Analysis
+
+### Portfolio Risk Profile
+
+### Approvals/Decisions Pending
+
+## Details
+
+## Portfolio Level Users
+
+## Portfolio Evaluation Request
+
+## Evaluation Dashboard
+
+## Portfolio Evaluators
+
+## Programs
+
+## Insights & Accelerators
+
+## Other Related
 
 ### Business Usage
 
