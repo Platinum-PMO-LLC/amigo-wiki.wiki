@@ -44,7 +44,6 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Program Evaluation Score
 
-
 ## Portfolio Tabs
 
 ## Dashboard
@@ -106,7 +105,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/205845639-3a04e535-9749-4822-9675-81787cb58245.png)
+![image](https://user-images.githubusercontent.com/85743317/205847039-15fb5679-0859-4080-ac01-dbf0f1d2f94e.png)
 
 ### Total Budget Already Used
 
