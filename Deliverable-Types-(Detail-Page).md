@@ -1,4 +1,5 @@
 # Introduction
+We have something in AMIGO called a deliverable type. And this is a mechanism that we're going to use to categorise the types of deliverables that we want to create for our projects or our programs.
 
 ## Key Relationship
 
