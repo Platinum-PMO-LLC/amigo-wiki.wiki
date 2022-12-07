@@ -16,7 +16,7 @@ Program | Any changes in the Program record will be updated in Deliverable | The
 ## Available Actions
 
 ### Add Template 
-
+We have that add template functionality. If you went through and did the program lesson, this is very similar where we can add the project charter which we have hidden here but would be the project charter if I wanted to go and change this or create a new project charter. I could either edit and put one in and just type it in by hand, or I could go here and click on the variety of templates that are available to me to use one of those to accelerate the project charter development. 
 ### Add Project Phase
 
 ### Add Deliverable
@@ -28,7 +28,7 @@ Program | Any changes in the Program record will be updated in Deliverable | The
 ### Take Action
 
 ### Generate pdf
-
+If you want to go and create a PDF, you can go and create a PDF of that project as well.
 ## Project Dashboard
 
 ### Organization Portfolios (Tabular Report)
@@ -66,5 +66,7 @@ Program | Any changes in the Program record will be updated in Deliverable | The
 ### Project Risk Profile
 
 ### Business Usage
+###Historical Comments
+the historical comments, which is that ledger of all the different changes we're making to the project record of the project information from a business perspective. And every time we go and make a change, we're going to update that historical comment and provide that business perspective of why we made that change. Because it's always good to document this type of information because you never know what comments that you make today may be important months or years from now.
 
 ### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
