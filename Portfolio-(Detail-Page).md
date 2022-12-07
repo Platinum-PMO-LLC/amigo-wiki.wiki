@@ -49,7 +49,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/184076573-0524dce4-97ea-4711-a594-c2d027b92a72.png)
+![image](https://user-images.githubusercontent.com/85743317/206221007-b1618bb7-e431-44f9-88cc-846605f08d4f.png)
 
 <p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
@@ -125,7 +125,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference Image below)
 
-![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206220302-4f1f9a68-572b-4aa4-9ab5-308ac610eb79.png)
+![image](https://user-images.githubusercontent.com/85743317/206221304-33981525-160f-484b-9f62-53077ef3ab4d.png)
 
 <p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will pop up which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
@@ -144,7 +144,8 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 The dashboard named `Change Request On Portfolio` in the Portfolio object contains a Donut chart that displays the Change Request Log object record/s associated with this particular Portfolio according to their stages of Approval. The chart is divided into different colour shades which depend on the number of Change Request Log object record/s, i.e., if there are three Change Request Log records associated with the Portfolio, then the chart will have three-part with different colours.
 
 (Reference: Below Image)
-![image](https://user-images.githubusercontent.com/85743317/206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921.png)
+
+![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206221381-687a57e7-290b-4c9a-b5d4-a851ed8d68a1.png)
 
 This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page.
 
