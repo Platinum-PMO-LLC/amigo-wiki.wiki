@@ -34,6 +34,7 @@
 <p align="justify">In AMIGO, the organization is the highest-level node that you can have as part of the AMIGO hierarchical structure. If you've been to any of the other training sessions, you have seen the AMIGO description slide, and it demonstrates what the AMIGO platform is all about and all the different connection points in the platform. In this slide, you'll see the AMIGO platform hierarchy. At the top is the organization, and from here your organization will have portfolios, your portfolios will have programs, and your programs will have projects. </p>
 
 ## Key Relationship
+![WorkPackage](https://user-images.githubusercontent.com/104622593/206151599-835f2448-3733-4d2c-86df-3df3167a9e15.jpeg)
 
 ## Important Field Dependencies
 
