@@ -125,7 +125,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/205896104-a29fbd38-8436-417c-866d-b5f35db57bb3.png)
+![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206220302-4f1f9a68-572b-4aa4-9ab5-308ac610eb79.png)
 
 <p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will pop up which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
