@@ -49,7 +49,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/206221007-b1618bb7-e431-44f9-88cc-846605f08d4f.png)
+![image](https://user-images.githubusercontent.com/85743317/206222289-b1188986-c25c-46fd-90ae-d7cd7b1a2323.png)
 
 <p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will popup which displays - Name (name of the associated Benefit record), Organization, Portfolio & Program (associated to the Organization) and Total Benefit, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
@@ -125,7 +125,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference Image below)
 
-![image](https://user-images.githubusercontent.com/85743317/206221304-33981525-160f-484b-9f62-53077ef3ab4d.png)
+![206221007-b1618bb7-e431-44f9-88cc-846605f08d4f](https://user-images.githubusercontent.com/85743317/206222590-1af90225-e2c1-4e03-b6a2-5a050654e19a.png)
 
 <p align="justify">The dashboard component also contains modal functionality, if you click on it, a modal will pop up which displays - Name (name of the associated Cost record), Organization, Portfolio, Program and Total Cost, in a tabular form. The above-mentioned object record/s names are hyperlinks which will navigate us to the record/s page. </p>
 
