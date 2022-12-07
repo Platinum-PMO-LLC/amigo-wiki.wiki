@@ -141,9 +141,16 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Change Request On Portfolio
 
+The dashboard named `Change Request On Portfolio` in the Portfolio object contains a Donut chart that displays the Change Request Log object record/s associated with this particular Portfolio according to their stages of Approval. The chart is divided into different colour shades which depend on the number of Change Request Log object record/s, i.e., if there are three Change Request Log records associated with the Portfolio, then the chart will have three-part with different colours.
+
+(Reference: Below Image)
 ![image](https://user-images.githubusercontent.com/85743317/206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921.png)
 
-![image](https://user-images.githubusercontent.com/85743317/206128209-6203fd9f-1a07-404e-89c6-5245ed0c3bec.png)
+This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page.
+
+(Reference: Below Image)
+
+![206128209-6203fd9f-1a07-404e-89c6-5245ed0c3bec (1)](https://user-images.githubusercontent.com/85743317/206215616-a6d9c04b-e2b5-4afb-8c6e-493bb5c8c494.png)
 
 ### Program Budget Allocation
 
