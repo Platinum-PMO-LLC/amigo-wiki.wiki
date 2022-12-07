@@ -1,6 +1,5 @@
 - [Introduction](#introduction)
   * [Key Relationship](#key-relationship)
-  * [Important Field Dependencies](#important-field-dependencies)
   * [Available features](#available-features)
     + [Highlights Panel](#highlights-panel)
     + [Invite User/s](#invite-user-s)
@@ -35,8 +34,6 @@
 
 ## Key Relationship
 ![WorkPackage](https://user-images.githubusercontent.com/104622593/206151599-835f2448-3733-4d2c-86df-3df3167a9e15.jpeg)
-
-## Important Field Dependencies
 
 ## Available features
  
