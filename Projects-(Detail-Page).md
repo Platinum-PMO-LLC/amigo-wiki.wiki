@@ -1,5 +1,5 @@
 # Introduction
-
+a project is a temporary endeavor undertaken to create a unique product, service, or result. Now, depending on your structure, this may be a good place to define your commercial statement and work. And it all depends on if you are running the overall program, you might want to create your statement of work at the program level, or if you are an owner of a project within that program as a boutique vendor or an individual team within an organization, you may want to create your project charter or your statement or work within the project itself.
 ## Key Relationship
 
 ![Project](https://user-images.githubusercontent.com/85743317/170949797-86ebb486-c29d-40b6-a278-829bc1e237c9.jpeg)
