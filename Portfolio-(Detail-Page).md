@@ -15,12 +15,10 @@ Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
 Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
 
-## Available features
-
 ## Highlights Panel
 
 ![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
-
+# Available features
 ### Approvals
 
 ### Add Program
