@@ -1,6 +1,6 @@
 # Introduction
 
-<p align="justify">A portfolio is where you're going to house all the different initiatives or programs that your organization has the desire to accomplish. Now, one of the key challenges that just about every organization I've ever been involved with has is that they have many more programs or initiatives that they want to run than they have the resources or the finances to actually accomplish. </p>
+<p align="justify">A portfolio is where you're going to house all the different initiatives or programs that your organization has the desire to accomplish. Now, one of the key challenges that just about every organization I've ever been involved with has is that they have many more programs or initiatives that they want to run than they have the resources or the finances to accomplish. </p>
 
 ## Key Relationship
 
@@ -28,7 +28,7 @@ Using this action button System Admin/s can Invite Portfolio Level Users (Note: 
 Action Button Reference image from AMIGO App (below image)
 ![Port_InviteUser](https://user-images.githubusercontent.com/85743317/173758711-04bf9be6-5e15-43ed-8631-3f320fc3cf47.png)
 
-<p align="justify">Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them on Portfolio or, Program Level Records in order to give access. </p>
+<p align="justify">Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records to give access. </p>
 
 ### Other user cases for Invite User Feature
 
@@ -165,7 +165,30 @@ This pie chart contains modal functionality. Suppose we click on any of the colo
 
 ## Details
 
+The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below.  Refer to the image below.
+
+![image](https://user-images.githubusercontent.com/85743317/206228374-d9644275-4056-42b9-8d93-44dbca971538.png)
+
+The Sections of the Details Tab:
+
+* **General Information:** 
+* This section contains the following fields -
+   <p>**Organization** - Displays the name of the Organization related to which the Portoflio has been created, this is a hyperlink. </p>
+   <p>**Portfolio ID** - This is a auto number field that automatically gets created with a unique ID when a Portfolio gets created. </p>
+   <p>**Portfolio Name** - Displays the name of the Portfolio record. </p>
+   <p>**Portfolio Owner** - Displays the name of the owner (who created the record) of the Portfolio. </p>
+   <p>**Evaluation Start Date** - Displays the date when the Portolio Evaluation started. </p>
+   <p>**Evaluation End Date** - Displays the date when the Portolio Evaluation ended.</p>
+   <p>**Associated Organization** - Displays the name of the Organization related to which the Portoflio has been created, this is a text field not a 
+                                   hyperlink. </p>
+
+* **Record Administration:** This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
+
+* **Historical Comment Overview:** This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.
+
 ## Portfolio Level Users
+
+When a user click on this tab, he/she will be able to view the Portfolio Level User who has been invited to this record.
 
 ## Portfolio Evaluation Request
 
@@ -175,10 +198,18 @@ This pie chart contains modal functionality. Suppose we click on any of the colo
 
 ## Programs
 
+<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of an Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Porfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
+
+![image](https://user-images.githubusercontent.com/85743317/206252252-f922de03-cde4-42a0-8068-eda4cc7175d5.png)
+
 ## Insights & Accelerators
+
+<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Portfolio. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
+
+<img width="568" alt="image" src="https://user-images.githubusercontent.com/85743317/206252897-b92a019c-7562-4d2f-9342-5534dc03138b.png">
 
 ## Other Related
 
-### Business Usage
+<p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Besides this section contains the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section.</p>
 
 ### **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
