@@ -46,6 +46,10 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 ## Portfolio Tabs
 
 ## Dashboard
+![Screenshot from 2022-12-07 16-10-19](https://user-images.githubusercontent.com/104622593/206158028-262e16e1-2eed-433e-8bad-42b955f42153.png)
+
+![Screenshot from 2022-12-07 16-13-12](https://user-images.githubusercontent.com/104622593/206158312-ffb9a3a4-fb45-4d70-89e2-0725092fd121.png)
+
 
 ### Projected Benefit Across Portfolio
 
