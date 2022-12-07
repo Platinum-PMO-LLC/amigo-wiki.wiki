@@ -25,9 +25,6 @@
   * [Other Related](#other-related)
   * [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 # Introduction
 
 <p align="justify">In AMIGO, the organization is the highest-level node that you can have as part of the AMIGO hierarchical structure. If you've been to any of the other training sessions, you have seen the AMIGO description slide, and it demonstrates what the AMIGO platform is all about and all the different connection points in the platform. In this slide, you'll see the AMIGO platform hierarchy. At the top is the organization, and from here your organization will have portfolios, your portfolios will have programs, and your programs will have projects. </p>
