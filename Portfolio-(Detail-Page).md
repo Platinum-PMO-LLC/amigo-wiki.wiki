@@ -10,9 +10,7 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Hyperlink to Portfolio  | Parent |   |  
-Hyperlink to Project  | Child |   |  
-  |   |   |  
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
 
 ## Available features
 
