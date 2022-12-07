@@ -1,8 +1,13 @@
 # Introduction
  A program is classically defined as a group of projects managed in a coordinated way to obtain a benefit that would not be available from managing those projects if you were to manage them individually. Now, one of the key challenges with program management, in general, is that you have all these projects and are trying to get these projects to work together following what I call the North Star and getting them all to work together to obtain those benefits that are desired by the program in the fastest amount of time possible. And this is why we use program management and use this coordinated way of connecting all the dots—connect all these projects and all these people to these projects to get to the North Star, e.g. in the fastest time possible.
+
 # Key Relationship
 
+Relationship of Portfolio with its upper-level hierarchy or parent objects.
+
 ![Program](https://user-images.githubusercontent.com/85743317/170942775-5985c835-f94e-49da-8139-d60705023a3a.jpeg)
+
+Relationship of Portfolio with its lower-level hierarchy or child objects.
 
 ![Screenshot from 2022-12-07 15-39-15](https://user-images.githubusercontent.com/104622593/206150593-21b4d514-835c-47d1-9ac6-020905cbf245.png)
 
@@ -10,10 +15,14 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Organization | Any changes in the associated Organization record will be updated in Portfolio | The users (having Organization) Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
 Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
 
 ## Available features
+
+## Highlights Panel
+
+![image](https://user-images.githubusercontent.com/85743317/206192017-71d57c0e-d4c1-48e6-9bb7-073811b6f2b0.png)
 
 ### Invite User/s
 Using this action button System Admin/s can Invite Program Level Users (Note: Profile Hyperlink) to the Program. And, the invited users will have access to the Program Level Records.
@@ -27,7 +36,11 @@ Other than this, using this action button System Admins can also map Organizatio
 
 ### Map Resources
 
-## Organization Dashboard
+## Program Tabs
+
+## Financial Dashboard
+
+## Operational Dashboard
 
 ### Organization Portfolios (Tabular Report)
 
@@ -49,7 +62,23 @@ Other than this, using this action button System Admins can also map Organizatio
 
 ### Cost Analysis
 
-### Business Usage
+### Details
+
+### Goals
+
+### RACI
+
+### Financials
+
+### Approvals
+
+### Projects
+
+### Users
+
+### Insights and Accelerators
+
+### Other Related
 
 ### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
          
