@@ -3,7 +3,8 @@
 # Key Relationship
 
 ![Program](https://user-images.githubusercontent.com/85743317/170942775-5985c835-f94e-49da-8139-d60705023a3a.jpeg)
-![Screenshot from 2022-12-07 15-37-47](https://user-images.githubusercontent.com/104622593/206150395-d0f066ac-983c-4421-86e1-6292149f362c.png)
+
+![Screenshot from 2022-12-07 15-39-15](https://user-images.githubusercontent.com/104622593/206150593-21b4d514-835c-47d1-9ac6-020905cbf245.png)
 
 # Important Field Dependencies
 
