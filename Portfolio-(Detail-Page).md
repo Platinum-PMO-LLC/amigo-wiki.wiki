@@ -6,19 +6,14 @@
 
 ![Portfolio](https://user-images.githubusercontent.com/85743317/170939987-2b34a579-c365-4081-96d3-bfe72ebccdc0.jpeg)
 
-![Screenshot from 2022-12-07 15-35-45](https://user-images.githubusercontent.com/104622593/206149463-bbe466a4-28e5-4d7d-9162-723a78a57a35.png)
-
-
 ## Important Field Dependencies
 
-Object | Usage Notes | Visibility | Filter & Search Criteria
--- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+## Available features
 
 ## Highlights Panel
 
 ![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
-# Available features
+
 ### Approvals
 
 ### Add Program
@@ -46,10 +41,6 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 ## Portfolio Tabs
 
 ## Dashboard
-![Screenshot from 2022-12-07 16-10-19](https://user-images.githubusercontent.com/104622593/206158028-262e16e1-2eed-433e-8bad-42b955f42153.png)
-
-![Screenshot from 2022-12-07 16-13-12](https://user-images.githubusercontent.com/104622593/206158312-ffb9a3a4-fb45-4d70-89e2-0725092fd121.png)
-
 
 ### Projected Benefit Across Portfolio
 
@@ -149,6 +140,10 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 ### Issues
 
 ### Change Request On Portfolio
+
+![image](https://user-images.githubusercontent.com/85743317/206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921.png)
+
+![image](https://user-images.githubusercontent.com/85743317/206128209-6203fd9f-1a07-404e-89c6-5245ed0c3bec.png)
 
 ### Program Budget Allocation
 
