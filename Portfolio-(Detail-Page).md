@@ -59,13 +59,14 @@ After submitting the Portfolio Evaluation, if the user clicks on the Portfolio E
 ![image](https://user-images.githubusercontent.com/85743317/206468196-214dbfd1-9d69-4178-951c-10afce8290b7.png)
 
 ### Program Evaluation Score
+
 <p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#evaluation-dashboard).
 
 ![image](https://user-images.githubusercontent.com/85743317/206472443-5407130c-89fb-4a06-b539-348987201d5e.png)
 
 ## Portfolio Tabs
 
-## Dashboard
+### Dashboard
 
 ### Projected Benefit Across Portfolio
 
@@ -84,7 +85,7 @@ After submitting the Portfolio Evaluation, if the user clicks on the Portfolio E
 
 ### Realized Benefit Across Portfolio
 
-The dashboard component named `Realized Benefit Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Measurement Value (Currency) of the related Benefit Tracking Details record/s of the Portfolio`. Benefit Tracking Details is a custom object which is a child object of the Benefit object, and it contains a field named Measurement Value (Currency) in some specific currencies. 
+<p align="justify">The dashboard component named `Realized Benefit Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Measurement Value (Currency) of the related Benefit Tracking Details record/s of the Portfolio`. Benefit Tracking Details is a custom object which is a child object of the Benefit object, and it contains a field named Measurement Value (Currency) in some specific currencies.</p>
 
 (Reference Image below)
 
@@ -98,7 +99,7 @@ The dashboard component named `Realized Benefit Across Portfolio` in the Portfol
 
 ### Allocated Budget across Programs
 
-<p align="justify">The dashboard component named `Allocated Budget across Programs` in the Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio. </p>
+<p align="justify">The dashboard component named `Allocated Budget across Programs` in the Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio.</p>
 
 (Reference Image below)
 
@@ -166,13 +167,13 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Change Request On Portfolio
 
-The dashboard named `Change Request On Portfolio` in the Portfolio object contains a Donut chart that displays the Change Request Log object record/s associated with this particular Portfolio according to their stages of Approval. The chart is divided into different colour shades which depend on the number of Change Request Log object record/s, i.e., if there are three Change Request Log records associated with the Portfolio, then the chart will have three-part with different colours.
+<p align="justify">The dashboard named `Change Request On Portfolio` in the Portfolio object contains a Donut chart that displays the Change Request Log object record/s associated with this particular Portfolio according to their stages of Approval. The chart is divided into different colour shades which depend on the number of Change Request Log object record/s, i.e., if there are three Change Request Log records associated with the Portfolio, then the chart will have three-part with different colours.</p>
 
 (Reference: Below Image)
 
 ![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206221381-687a57e7-290b-4c9a-b5d4-a851ed8d68a1.png)
 
-This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page.
+<p align="justify">This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page.</p>
 
 (Reference: Below Image)
 
@@ -190,7 +191,7 @@ This pie chart contains modal functionality. Suppose we click on any of the colo
 
 ## Details
 
-The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below.  Refer to the image below.
+<p align="justify">The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below. Refer to the image below.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206228374-d9644275-4056-42b9-8d93-44dbca971538.png)
 
@@ -207,9 +208,9 @@ The Sections of the Details Tab:
    <p>Associated Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a text field, not a 
                                    hyperlink. </p>
 
-* Record Administration: This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
+* <p align="justify">Record Administration: This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.</p>
 
-* Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.
+* <p align="justify">Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.</p>
 
 ## Portfolio Level Users
 
@@ -217,13 +218,17 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ## Portfolio Evaluation Request
 
+In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing Portfolio evaluation Request. To know more about this feature please refer to this section.
+
+![image](https://user-images.githubusercontent.com/85743317/206483153-e5561ce9-e5ac-4537-a70c-a49b422a3385.png)
+
 ## Evaluation Dashboard
 
 ## Portfolio Evaluators
 
 ## Programs
 
-<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of a Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Porfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
+<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of a Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Portfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206252252-f922de03-cde4-42a0-8068-eda4cc7175d5.png)
 
