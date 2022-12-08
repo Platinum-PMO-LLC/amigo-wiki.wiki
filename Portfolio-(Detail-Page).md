@@ -34,7 +34,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Approvals
 
-The Portfolio has Approvals by which the Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss about the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.
+<p align="justify">The Portfolio has Approvals by which the Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206366977-a57f6c0c-19d4-48a9-89d4-36f07ad81c28.png)
 
@@ -42,21 +42,26 @@ The Portfolio has Approvals by which the Users will be able to send the record i
 
 The first stage for submitting the Portfolio for Evaluation involves the quick action - Portfolio Evaluation Request.
 Pre-requisite for performing the Evaluation process in a Portfolio record:
-You have to be the Portfolio Owner of this record to submit and complete the Portfolio Evaluation.
-You must keep in mind that if the Portfolio Evaluation is in the process (already submitted for an Evaluation) then you cannot add an evaluation.
-If you want to submit Portfolio Evaluation Request then the Portfolio status must not be in Process.
-The Program (selected during filling Evaluation form) should not be in Approved or in Auto Approved status. 
-You can add Organization Level User or System Admin User as an Evaluator.
+* You have to be the Portfolio Owner of this record to submit and complete the Portfolio Evaluation.
+* You must keep in mind that if the Portfolio Evaluation is in the process (already submitted for an Evaluation) then you cannot add an evaluation.
+* If you want to submit Portfolio Evaluation Request then the Portfolio status must not be in Process.
+* The Program (selected during filling Evaluation form) should not be in Approved or in Auto Approved status. 
+* You can add Organization Level User or System Admin User as an Evaluator.
 
-Submit the Portfolio for Evaluation -
-The user needs to click the action button Portfolio Evaluation Request after which a form will pop up, and the user has to fill in all the fields.
+Perform the Portfolio Evaluation Request Action- The user needs to click the action button Portfolio Evaluation Request after which a form will pop up, and the user has to fill in all the fields.
 
 ![image](https://user-images.githubusercontent.com/85743317/206373805-d80e75da-9178-49c8-90a5-2b9cd3f880da.png)
 
-After submission, the Portfolio will be in 'Evaluation in Process'.
+<p align="justify">The Organization and Portfolio field will populate automatically, and then the users need to fill in the other mandatory fields - Evaluation Name, Programs, Evaluators, Start Date, Finish Date, Criteria Name and Criteria Weight. The user is allowed to add more than one criterion here, but one thing that should be kept in mind while adding criteria is - Total weight of Criteria must be equal to 100 not more or less. You can add as many Criteria using the Add New Criteria button as per requirement but keep the total weight equal to 100.
+The best practice is to save the evaluation request form before the final submission so that users can have the option to review the information they filled in and make any changes if needed. After submission, the Portfolio will be in 'Evaluation in Process'.
+After submitting the Portfolio Evaluation, if the user clicks on the Portfolio Evaluation Request then a modal will pop up and show 'Portfolio Evaluation is In Process. You can not add/update further Portfolio Evaluation Criteria.'</p>
 
+![image](https://user-images.githubusercontent.com/85743317/206468196-214dbfd1-9d69-4178-951c-10afce8290b7.png)
 
 ### Program Evaluation Score
+<p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to.
+
+![image](https://user-images.githubusercontent.com/85743317/206472443-5407130c-89fb-4a06-b539-348987201d5e.png)
 
 ## Portfolio Tabs
 
@@ -193,22 +198,22 @@ The Sections of the Details Tab:
 
 * **General Information:** 
 * This section contains the following fields -
-   <p>**Organization** - Displays the name of the Organization related to which the Portoflio has been created, this is a hyperlink. </p>
-   <p>**Portfolio ID** - This is a auto number field that automatically gets created with a unique ID when a Portfolio gets created. </p>
-   <p>**Portfolio Name** - Displays the name of the Portfolio record. </p>
-   <p>**Portfolio Owner** - Displays the name of the owner (who created the record) of the Portfolio. </p>
-   <p>**Evaluation Start Date** - Displays the date when the Portolio Evaluation started. </p>
-   <p>**Evaluation End Date** - Displays the date when the Portolio Evaluation ended.</p>
-   <p>**Associated Organization** - Displays the name of the Organization related to which the Portoflio has been created, this is a text field not a 
+   <p>Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a hyperlink. </p>
+   <p>Portfolio ID - This is an auto number field that automatically gets created with a unique ID when a Portfolio gets created. </p>
+   <p>Portfolio Name - Displays the name of the Portfolio record. </p>
+   <p>Portfolio Owner - Displays the name of the owner (who created the record) of the Portfolio. </p>
+   <p>Evaluation Start Date - Displays the date when the Portfolio Evaluation started. </p>
+   <p>Evaluation End Date - Displays the date when the Portfolio Evaluation ended.</p>
+   <p>Associated Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a text field, not a 
                                    hyperlink. </p>
 
-* **Record Administration:** This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
+* Record Administration: This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
 
-* **Historical Comment Overview:** This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.
+* Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.
 
 ## Portfolio Level Users
 
-When a user click on this tab, he/she will be able to view the Portfolio Level User who has been invited to this record.
+When a user clicks on this tab, he/she will be able to view the Portfolio Level User who has been invited to this record.
 
 ## Portfolio Evaluation Request
 
@@ -218,7 +223,7 @@ When a user click on this tab, he/she will be able to view the Portfolio Level U
 
 ## Programs
 
-<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of an Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Porfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
+<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of a Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Porfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206252252-f922de03-cde4-42a0-8068-eda4cc7175d5.png)
 
