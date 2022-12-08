@@ -78,6 +78,8 @@ When the Program Evaluation Score is submitted, users need to click on the Appro
 
 ### Dashboard
 
+<img width="923" alt="Screenshot_20221208_235004" src="https://user-images.githubusercontent.com/85743317/206535161-9f774711-123a-4d88-8041-0746d3183c6d.png">
+
 ### Projected Benefit Across Portfolio
 
 <p align="justify">The dashboard component named `Projected Benefit Across Portfolio` in the Portfolio object displays the data which is determined from the `Sum of Total Benefit of the related Benefit record/s of the Portfolio`. A benefit is a custom object which has a field named Total Benefit that contains some amount in some specific currency. A benefit object record is created associated with the organizational hierarchy in which Portfolio is also present. 
@@ -220,7 +222,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 The Sections of the Details Tab:
 
 * **General Information:** 
-* This section contains the following fields -
+ This section contains the following fields -
    <p>Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a hyperlink. </p>
    <p>Portfolio ID - This is an auto number field that automatically gets created with a unique ID when a Portfolio gets created. </p>
    <p>Portfolio Name - Displays the name of the Portfolio record. </p>
