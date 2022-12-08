@@ -34,9 +34,16 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Approvals
 
-<p align="justify">The Portfolio has Approvals by which the Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.</p>
+<p align="justify">The Portfolio has Approvals which go through two stages - Evaluation In Process and Evaluation Completed. The Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.</p>
+
+When Evaluation In Process
 
 ![image](https://user-images.githubusercontent.com/85743317/206366977-a57f6c0c-19d4-48a9-89d4-36f07ad81c28.png)
+
+When Evaluation Completed
+
+![image](https://user-images.githubusercontent.com/85743317/206507443-f735d09d-5038-42ce-817b-6e937c3b47bc.png)
+
 
 ### Portfolio Evaluation Request
 
@@ -61,6 +68,7 @@ After submitting the Portfolio Evaluation, if the user clicks on the Portfolio E
 ### Program Evaluation Score
 
 <p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#evaluation-dashboard).
+When the Program Evaluation Score is submitted, users need to click on the Approvals button to complete the Evaluation, and then the Portfolio status changes to 'Evaluation Completed'. Once this process gets completed, the users (who must be the Portfolio owner) will be able to send the portfolio evaluation request again. This is how the process can be performed.
 
 ![image](https://user-images.githubusercontent.com/85743317/206472443-5407130c-89fb-4a06-b539-348987201d5e.png)
 
@@ -218,13 +226,26 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ## Portfolio Evaluation Request
 
-In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. To know more about this feature please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request).
+<p align="justify">In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. The Evaluated column contains a checkbox which stays unchecked when the Evaluation is in Process and becomes checked when the station changes to Evaluation Completed. To know more about this feature please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request).</p>
 
-![image](https://user-images.githubusercontent.com/85743317/206483153-e5561ce9-e5ac-4537-a70c-a49b422a3385.png)
+![image](https://user-images.githubusercontent.com/85743317/206503266-03090fd5-317c-4490-8aae-0e79d607b8d6.png)
 
 ## Evaluation Dashboard
 
+<p align="justify">The Evaluation Dashboard visualizes the all-over view of the Portfolio Evaluation Process representing the evaluation score in a Graphical and Tabular view. The Criteria blocks are present below the Graph with their respective blocks colours. Hovering over the graph displays the scores according to their Criteria.</p>
+
+![image](https://user-images.githubusercontent.com/85743317/206505624-d22a4dcd-a51c-4e8e-a68b-e49b740a0744.png)
+
+By clicking on the table icon the tab switch to the Tabular view of the Evaluation Scores, and viewing that users need to select Evaluation Programs to view Criteria scores accordingly.
+
+![image](https://user-images.githubusercontent.com/85743317/206506019-baf8a4b3-e0b2-4f2a-a2bb-fa8d633bcc94.png)
+
 ## Portfolio Evaluators
+
+<p align="justify">In this Tab, the Users can view the Portfolio Evaluators (users assigned as Evaluation during the Portfolio Evaluation Request action) and the status of the Evaluation process. It contains the entire thing in three columns - Evaluated By, Evaluated completed and Evaluation Submitted.</p>
+
+![image](https://user-images.githubusercontent.com/85743317/206514891-e1e371fe-2991-4d9f-b109-ea582db86774.png)
+
 
 ## Programs
 
