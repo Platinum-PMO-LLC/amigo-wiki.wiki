@@ -59,54 +59,151 @@ To start working on a Work Package, it has to be in the 'Approved For Work' stag
 ![image](https://user-images.githubusercontent.com/98527679/205894684-08427026-2909-4bc9-89b2-7fda1929387c.png)
 ![image](https://user-images.githubusercontent.com/98527679/205894882-c0073f8a-bb03-4e2a-9376-d5cab313acc1.png)
 
+
 ### Work Package Out of Scope
-After creating a Work Package within a deliverable if a work package is not required by the Client then edit the work package and change the scope disposition from 'In Scope' to 'Out of Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval. Then approve the work package by the RACI Members and the status will change into 'Work Package Out of Scope'.
+If it is determined that the deliverable is going to be out of scope, that all the work packages would be automatically put out of scope if they are going to be marked “deferred.”
+![image](https://user-images.githubusercontent.com/98527679/206373785-6258a5a3-e9e8-4b6d-a717-112ff1122afc.png)
+![image](https://user-images.githubusercontent.com/98527679/206373859-ce59b37e-9929-416c-924d-cad562d2706f.png)
+
+
+### Work Package Deferred
+![image](https://user-images.githubusercontent.com/98527679/206374089-660a3c06-fad9-4fbe-b603-9f525f8e8f5c.png)
+After creating a work package within a deliverable if a work package has it's dependency with other object then we use Deferred scope to postponed the work package from it's use and may be use later for different deliverable .In that case edit the work package and change the scope disposition from 'In Scope' to 'Deferred Scope'.Then add the RACI members and click on the approval Action Button on the right side of the page and send it for Approval.After that approve the work package by the RACI Members then the status will changes into 'Work Package Deferred'.
+
+### Work Package In Approval
+This part of the workflow is going to go out there and manage the work that's actually getting done on the work package.
+![image](https://user-images.githubusercontent.com/98527679/206373055-cf244fe3-c0b9-4c98-be26-95a60e15b4e9.png)
+![image](https://user-images.githubusercontent.com/98527679/206373138-b2e52c74-ea55-4325-ad0b-52bc260808bb.png)
 
 
 
+### Work Package Work :: Rejected: In Process
+Once it's in approval, a given work package is going to go through a pretty standard workflow where it is rejected by the RACI members.
+![image](https://user-images.githubusercontent.com/98527679/206372620-08a1b68c-90d9-4857-b97f-562f8518ecd6.png)
+![image](https://user-images.githubusercontent.com/98527679/206372795-326274d7-05ee-47a3-952b-033f75dde1c5.png)
+
+
+### Work Package Work : Approved
+If the work package in approval stage is approved by the RACI members assigned to it, then the work package will be in Work Package Work : Approved stage.
+![image](https://user-images.githubusercontent.com/98527679/206372524-b85c864e-9bc4-4123-bc95-0e3f05a79c50.png)
+![image](https://user-images.githubusercontent.com/98527679/206372737-90c19f79-b344-4ed3-90cf-805633927d38.png)
+
+
+### Work Package Auto Approved
+ If any of the RACI members didn't approve or reject this work package then it will automatically be approved by system and the status is changed into Work Package Auto Approved.
+![image](https://user-images.githubusercontent.com/98527679/206372366-409e3a77-4e1f-43a6-9127-6cb3366c23b2.png)
+![image](https://user-images.githubusercontent.com/98527679/206372865-cc88468c-d1ab-47d4-9757-a7bdb25f4b68.png)
 
 
 # Available features
 
 ### Add Template
-![image](https://user-images.githubusercontent.com/98527679/204249299-4e1debf6-8186-49e2-82cb-906428386bd1.png)
+As we talked about with the projects and deliverables,we can add templates here. If we have some standard work package templates for data migration purpose, we would put that here, and it would automatically pop up in the work package narrative section.
+![image](https://user-images.githubusercontent.com/98527679/206186056-c8e0f690-11bd-4e8c-97fa-27760bca5e95.png)
+
 
 ### RACI Chart
-![image](https://user-images.githubusercontent.com/98527679/204249526-2fec3d1d-b81f-4c52-a8a4-754d7137136f.png)
+![image](https://user-images.githubusercontent.com/98527679/206186077-655ab77b-0ed1-4276-aaa6-bf9894414057.png)
 
-RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your work package.
+
+RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your work package.The RACI charts can be the same or they can be different between the deliverable level and the work package level because we're breaking down work into a different set of people and resources and companies potentially. So, your RACI charts can be different for each one of your work packages.
 
 ### Approvals
-![image](https://user-images.githubusercontent.com/98527679/204249744-743f995c-53fa-43d1-a7d0-255064807b56.png)
+![image](https://user-images.githubusercontent.com/98527679/206186101-daafe240-3f99-4c12-a681-6986a2a287c1.png)
+When you create the deliverable and put it out for approval, the work packages and associated deliverables are going to be in process status. If for some reason you determined that the deliverable is going to be out of scope, that all the work packages would be automatically put out of scope if they are going to be marked “deferred.” If the deliverable is approved, then the work package would be called “approved for work.” So now that it's approved for work, now this part of the workflow is going to go out there and managed the work that's actually getting done on the work package. So once it's in approval, a given work package is going to go through a pretty standard workflow where it is either rejected, approved or auto-approved. 
 
 ### Add Data Mapping Register/Rules & Requirements
-![image](https://user-images.githubusercontent.com/98527679/204249899-ad4a9176-1b40-4211-aedd-c4eae092ac0b.png)
+If this is a data driven work package, then you can add either Data Mapping Register or Rules & Requirements. To add Data Mapping Register, make sure the checkbox "Data Mapping Required?" is checked.
+![image](https://user-images.githubusercontent.com/98527679/206339572-ead8e038-a4e2-4ab7-9ae5-974e8f72723e.png)
 
-
-## Work Package Dashboard
-![image](https://user-images.githubusercontent.com/98527679/204247416-243280c1-09ac-4a41-a220-a71852fe3b09.png)
-
-
+### Generate PDF
+Click on the Generate pdf Tab to obtain the workpackage in a PDF format with all the necessary details of the work package.
+![image](https://user-images.githubusercontent.com/98527679/206340620-9a0a0b46-cfc8-4f1e-8d52-7bc029c844c0.png)
 
 # Work Package Tabs
 ### Dashboard
-![image](https://user-images.githubusercontent.com/98527679/204210568-f459c8c0-b20d-4ebf-9f7a-cef0b9107455.png)
+![image](https://user-images.githubusercontent.com/98527679/204247416-243280c1-09ac-4a41-a220-a71852fe3b09.png)
+
+### Data Mapping Registers
+The total number of Data Mapping Registers associated with the work package is displayed here.
+
+![image](https://user-images.githubusercontent.com/98527679/206341553-4f7419bf-e903-4f31-9e32-12a5b9804e4b.png)
+
+### Total Planned Hours
+To view the total planned hours block on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin) then Open Road Map and Click on the work package object and Create or Open an existing work package record..Then Click on Total Planned Hours Block.
+* Total Planned Hours = The Estimated Effort (in Hours) in the Work package. 
+
+![image](https://user-images.githubusercontent.com/98527679/206341260-09fa09f5-e9e0-482d-a653-a0e7fa32d785.png)
+
+### Actual Hours To Date
+At first Login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
+Estimated Effort(in Hours)-Remain Effort(in Hours)= Actual Effort(in Hours)
+
+![image](https://user-images.githubusercontent.com/98527679/206341354-58ef1cef-055f-45a9-9d03-cf14585d6023.png)
+
+### Data Mapping Rules
+The total number of Data Mapping Rules associated with the work package is displayed here.
+
+![image](https://user-images.githubusercontent.com/98527679/206343608-defab645-9397-410b-9051-bb106dbf6907.png)
+
+### Business Rules & Requirements
+The total number of Business Rules & Requirements associated with the work package is displayed here.
+
+![image](https://user-images.githubusercontent.com/98527679/206341405-c94484c4-be0b-4e1c-912b-9f0dbc6a7fec.png)
+
+### Estimated Hours to complete
+To see the Estimated Hours to complete on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the work package object and create or Open an existing work package record.Click on Estimated Hours To Complete Block.
+   * Estimated Hours To Complete = The Estimated Effort (in Hours) in Work package - The Actual Effort (In Hours) in Work package. 
+![image](https://user-images.githubusercontent.com/98527679/206341309-618af8f9-2f3b-4ea7-92a1-03baefb9ef9c.png)
+
+### Current Status
+The current status of the work package is displayed here.
+
+![image](https://user-images.githubusercontent.com/98527679/206343210-11789236-42c2-40af-94c2-c41124f8566d.png)
+
+
+
 ### Details
-![image](https://user-images.githubusercontent.com/98527679/204211725-70e321ce-b9a6-459f-acaf-49d31e84de5f.png)
+![image](https://user-images.githubusercontent.com/98527679/206371948-b1d05f68-e10c-44f5-8cb4-03e28d0d275b.png)
+
+### General Information
+In this section all the related field dependencies like Associated Organization,Associated portfolio,program ,Associated Project, Associated Deliverable and the respective links are mentioned.
+
+### Work Package Details
+In this section all the related fields associated with work package object which are added to the page layout are mentions here.
+
+### Record Administration
+In this section Record Administration,who created this record is mentioned here as well as last modified date along with date and time is mentioned here.
+
+### Historical comments Overview
+
+In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our work package and documenting those changes from a business perspective. Each and every time a work package is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
 
 ### RACI
-![image](https://user-images.githubusercontent.com/98527679/204248300-504ca752-a543-41c7-9c0d-33b223e8b802.png)
+![image](https://user-images.githubusercontent.com/98527679/206345881-363903b4-ea17-45d0-bee3-5bc4338359ea.png)
+
 
 ### Approvals
+![image](https://user-images.githubusercontent.com/98527679/206346084-676023a5-c2e0-4ea8-b5e7-4e6e17b29905.png)
+
 ### Methodology
+
 ### Predecessors
 ### Rules & Requirements
+![image](https://user-images.githubusercontent.com/98527679/206346229-249dab88-7401-431f-9784-083de6efe4a8.png)
+
 ### Data Mappings
+
 ### Time Tracking
 ### Insights & Accelerators
+![image](https://user-images.githubusercontent.com/98527679/206369377-6f38c61d-22a0-45b3-bd79-5ab40b011641.png)
+
 ### Other Related
+![image](https://user-images.githubusercontent.com/98527679/206371487-fbf56319-5c1c-462d-8828-aa75774509a5.png)
 
 
-## Business Usage
+
+# Business Usage
+The use of work packages allows for multiple resources or multiple vendors or companies to own components of an overall deliverable. This is a very powerful piece of functionality that doesn't exist in other packages that allows you to provide that lower level, detailed ownership across different resources, across different teams, and different companies if need be based on the complexity of the overall deliverable.We can do perform non-data related types of work packages and data related types of work packages. 
 
 ## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
