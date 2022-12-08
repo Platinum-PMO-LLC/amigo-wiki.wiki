@@ -14,8 +14,6 @@
 
 ![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
 
-### Approvals
-
 ### Add Program
 <p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated with the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list. </p>
 
@@ -34,7 +32,29 @@ Action Button Reference image from AMIGO App (below image)
 
 To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
 
+### Approvals
+
+The Portfolio has Approvals by which the Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss about the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.
+
+![image](https://user-images.githubusercontent.com/85743317/206366977-a57f6c0c-19d4-48a9-89d4-36f07ad81c28.png)
+
 ### Portfolio Evaluation Request
+
+The first stage for submitting the Portfolio for Evaluation involves the quick action - Portfolio Evaluation Request.
+Pre-requisite for performing the Evaluation process in a Portfolio record:
+You have to be the Portfolio Owner of this record to submit and complete the Portfolio Evaluation.
+You must keep in mind that if the Portfolio Evaluation is in the process (already submitted for an Evaluation) then you cannot add an evaluation.
+If you want to submit Portfolio Evaluation Request then the Portfolio status must not be in Process.
+The Program (selected during filling Evaluation form) should not be in Approved or in Auto Approved status. 
+You can add Organization Level User or System Admin User as an Evaluator.
+
+Submit the Portfolio for Evaluation -
+The user needs to click the action button Portfolio Evaluation Request after which a form will pop up, and the user has to fill in all the fields.
+
+![image](https://user-images.githubusercontent.com/85743317/206373805-d80e75da-9178-49c8-90a5-2b9cd3f880da.png)
+
+After submission, the Portfolio will be in 'Evaluation in Process'.
+
 
 ### Program Evaluation Score
 
