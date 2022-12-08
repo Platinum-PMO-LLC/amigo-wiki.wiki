@@ -205,13 +205,31 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Program Budget Allocation
 
+<img width="298" alt="ProgBudget" src="https://user-images.githubusercontent.com/85743317/206543307-1699a2c1-af4e-401f-8151-fae05d8cdc60.png">
+
 ### Benefit Analysis
+
+<img width="453" alt="BenefitDash" src="https://user-images.githubusercontent.com/85743317/206540799-c0b5bd1b-b123-469d-921a-d53f59e4271f.png">
 
 ### Cost Analysis
 
+<img width="455" alt="CostDash" src="https://user-images.githubusercontent.com/85743317/206540849-d47278ee-d349-478b-81a1-54a7661943c3.png">
+
 ### Portfolio Risk Profile
 
+<img width="448" alt="Screenshot_20221209_002008" src="https://user-images.githubusercontent.com/85743317/206543637-a7d8bdea-0490-4f80-ae99-ae5dbcc9c0d3.png">
+
+<img width="562" alt="Screenshot_20221209_002538" src="https://user-images.githubusercontent.com/85743317/206543943-84a83f2d-64fb-44c3-b65b-032f9d10c1e2.png">
+
 ### Approvals/Decisions Pending
+
+<img width="369" alt="Screenshot_20221209_004049" src="https://user-images.githubusercontent.com/85743317/206546490-a37870d4-71c0-49b6-b79a-f778c18626b8.png">
+
+<img width="564" alt="Screenshot_20221209_002639" src="https://user-images.githubusercontent.com/85743317/206546676-6c1cad63-58e3-45dd-a0fb-6ab48dc30988.png">
+
+<img width="564" alt="Screenshot_20221209_004223" src="https://user-images.githubusercontent.com/85743317/206546720-b1965065-34b8-45a2-8003-8917dafe5576.png">
+
+<img width="557" alt="Screenshot_20221209_004306" src="https://user-images.githubusercontent.com/85743317/206546847-50c646eb-95f1-48d2-9a67-cc4998021f97.png">
 
 ## Details
 
