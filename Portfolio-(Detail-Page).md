@@ -218,7 +218,7 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ## Portfolio Evaluation Request
 
-In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing Portfolio evaluation Request. To know more about this feature please refer to this section.
+In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. To know more about this feature please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request).
 
 ![image](https://user-images.githubusercontent.com/85743317/206483153-e5561ce9-e5ac-4537-a70c-a49b422a3385.png)
 
