@@ -218,21 +218,36 @@ In historical comments we are going to be documenting all the different changes 
 
 
 ### Approvals
+Once we have our RACI chart assigned and we have submitted it for approval, we would see the tracking of the approval history here.
+
 ![image](https://user-images.githubusercontent.com/98527679/206346084-676023a5-c2e0-4ea8-b5e7-4e6e17b29905.png)
 
 ### Methodology
 
 ### Predecessors
+![image](https://user-images.githubusercontent.com/98527679/206385460-1629ea2f-406f-4345-9bdf-12cbff8acce1.png)
+
 ### Rules & Requirements
+The rules & requirements associated with the work package will be displayed under this tab.
+
 ![image](https://user-images.githubusercontent.com/98527679/206346229-249dab88-7401-431f-9784-083de6efe4a8.png)
 
 ### Data Mappings
+The data mapping registers associated with the work package will be displayed under this tab.
+![image](https://user-images.githubusercontent.com/98527679/206382914-fb826c0a-1210-4c73-83b8-eaecc4464e98.png)
+
 
 ### Time Tracking
+All the time trackings related with the work package while filling up timesheet are shown here. 
+![image](https://user-images.githubusercontent.com/98527679/206384870-cfc7dace-d2a9-4c80-b737-e31ec158c65d.png)
+
 ### Insights & Accelerators
+Insights and accelerators are the custom-defined resources and leading practices on how best to use the AMIGO Work Package capabilities for your organization.
 ![image](https://user-images.githubusercontent.com/98527679/206369377-6f38c61d-22a0-45b3-bd79-5ab40b011641.png)
 
 ### Other Related
+In this section all the objects which are associated with this Work Package record are shown here.
+
 ![image](https://user-images.githubusercontent.com/98527679/206371487-fbf56319-5c1c-462d-8828-aa75774509a5.png)
 
 
