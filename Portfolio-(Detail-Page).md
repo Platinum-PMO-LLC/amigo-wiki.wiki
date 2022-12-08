@@ -68,11 +68,13 @@ After submitting the Portfolio Evaluation, if the user clicks on the Portfolio E
 ### Program Evaluation Score
 
 <p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#evaluation-dashboard).
-When the Program Evaluation Score is submitted, users need to click on the Approvals button to complete the Evaluation, and then the Portfolio status changes to 'Evaluation Completed'. Once this process gets completed, the users (who must be the Portfolio owner) will be able to send the portfolio evaluation request again. This is how the process can be performed.
+When the Program Evaluation Score is submitted, users need to click on the Approvals button to complete the Evaluation, and then the Portfolio status changes to 'Evaluation Completed'. Once this process gets completed, the users (who must be the Portfolio owner) will be able to send the portfolio evaluation request again. This is how the process can be performed.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206472443-5407130c-89fb-4a06-b539-348987201d5e.png)
 
 ## Portfolio Tabs
+
+![image](https://user-images.githubusercontent.com/85743317/206521548-575fbd7f-7a37-4360-aa03-73a918ef597e.png)
 
 ### Dashboard
 
@@ -169,9 +171,21 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Change Approved
 
+![image](https://user-images.githubusercontent.com/85743317/206521798-69fc612d-43b2-4d0d-8851-bb5d01a59409.png)
+
+![image](https://user-images.githubusercontent.com/85743317/206521985-67a856c5-126e-40c7-a41a-6f3626dbd55f.png)
+
 ### Changes Request Exposure
 
+![image](https://user-images.githubusercontent.com/85743317/206522679-f87dcd1b-8c5d-442b-aac8-e09a35e35983.png)
+
+![image](https://user-images.githubusercontent.com/85743317/206522801-aee0f963-f5a0-489f-9901-0d350c8f39a9.png)
+
 ### Issues
+
+![image](https://user-images.githubusercontent.com/85743317/206522984-9d6e9650-4299-42ff-8997-c22ac079e223.png)
+
+![image](https://user-images.githubusercontent.com/85743317/206523192-56ef8804-7b8e-4c7e-a63c-07269df6b241.png)
 
 ### Change Request On Portfolio
 
