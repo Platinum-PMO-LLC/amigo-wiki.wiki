@@ -48,6 +48,18 @@ Deliverables | Any changes in the Deliverables record will be updated in Work Pa
 </body>
 </html>
 
+# How to Create A Work Package
+* At first login to the Salesforce (ensure that the current user is system admin).Open the Road Map and search Work Packages in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Work Package.Work Package type is one of the required field to create work package.So create a work pacakge Type before creating any record of workpacakge type.
+![image](https://user-images.githubusercontent.com/98527679/206379564-5086c8a5-b48f-4d0f-b6ce-c2bbdabf389c.png)
+
+
+* Work Package can also be created from Deliverable object.Open any of the existing Deliverable Record or create a new Work Package record and then click on the drop down menu in the right most corner of deliverable record and then click on Add Work package Action Button to add new Work package, for example “Work Package For Test”.
+![image](https://user-images.githubusercontent.com/98527679/206380448-e9512d08-272e-49b7-9db2-61e4d20dcd58.png)
+
+## Highlight Panel
+![image](https://user-images.githubusercontent.com/98527679/206381019-2db508c5-7ab5-4a3c-9688-59473d17f1cf.png)
+
+
 # Progress of A Work Package Through different stages of Path to Approval Or Rejection
 ### Work Package in process
 When you create a Work Package from Road Map or from deliverable for the first time then the Work Package status is always Work Package in process. 
