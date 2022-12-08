@@ -59,11 +59,11 @@ A work package is the lowest level within our hierarchy and this is the lowest l
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Work Package | The users Invited in the Organization record will have the access to the particular Work Package | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Work Package | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Work Package | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in Work Package | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Work Package | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Organization/Portfolio/Program | Any changes in the Organization/Portfolio/Program record will be updated in Work Package | The users Invited in the Organization record will have the access to the particular Work Package | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))/[Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))/[Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
 Project | Any changes in the Project record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 Deliverables | Any changes in the Deliverables record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
+Work Package Types | Work Package Type need to be created compusorily while creating a work pacakage | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Work Package Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Package-Types-(Detail-Page))
+
 
 
 <!--EndFragment-->
@@ -71,7 +71,7 @@ Deliverables | Any changes in the Deliverables record will be updated in Work Pa
 </html>
 
 # How to Create A Work Package
-* At first login to the Salesforce (ensure that the current user is system admin).Open the Road Map and search Work Packages in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Work Package.Work Package type is one of the required field to create work package.So create a work pacakge Type before creating any record of workpacakge type.
+* At first login to the Salesforce (let us assume the user is a program level user).Open the Road Map and search Work Packages in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Work Package.Work Package type is one of the required field to create work package.So create a work pacakge Type before creating any record of workpacakge type.
 ![image](https://user-images.githubusercontent.com/98527679/206379564-5086c8a5-b48f-4d0f-b6ce-c2bbdabf389c.png)
 
 
@@ -137,14 +137,16 @@ As we talked about with the projects and deliverables,we can add templates here.
 
 
 ### RACI Chart
+RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your work package.The RACI charts can be the same or they can be different between the deliverable level and the work package level because we're breaking down work into a different set of people and resources and companies potentially. So, your RACI charts can be different for each one of your work packages.
 ![image](https://user-images.githubusercontent.com/98527679/206186077-655ab77b-0ed1-4276-aaa6-bf9894414057.png)
 
 
-RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your work package.The RACI charts can be the same or they can be different between the deliverable level and the work package level because we're breaking down work into a different set of people and resources and companies potentially. So, your RACI charts can be different for each one of your work packages.
+
 
 ### Approvals
-![image](https://user-images.githubusercontent.com/98527679/206186101-daafe240-3f99-4c12-a681-6986a2a287c1.png)
+
 When you create the deliverable and put it out for approval, the work packages and associated deliverables are going to be in process status. If for some reason you determined that the deliverable is going to be out of scope, that all the work packages would be automatically put out of scope if they are going to be marked “deferred.” If the deliverable is approved, then the work package would be called “approved for work.” So now that it's approved for work, now this part of the workflow is going to go out there and managed the work that's actually getting done on the work package. So once it's in approval, a given work package is going to go through a pretty standard workflow where it is either rejected, approved or auto-approved. 
+![image](https://user-images.githubusercontent.com/98527679/206186101-daafe240-3f99-4c12-a681-6986a2a287c1.png)
 
 ### Add Data Mapping Register/Rules & Requirements
 If this is a data driven work package, then you can add either Data Mapping Register or Rules & Requirements. To add Data Mapping Register, make sure the checkbox "Data Mapping Required?" is checked.
@@ -188,6 +190,7 @@ The total number of Business Rules & Requirements associated with the work packa
 ### Estimated Hours to complete
 To see the Estimated Hours to complete on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the work package object and create or Open an existing work package record.Click on Estimated Hours To Complete Block.
    * Estimated Hours To Complete = The Estimated Effort (in Hours) in Work package - The Actual Effort (In Hours) in Work package. 
+
 ![image](https://user-images.githubusercontent.com/98527679/206341309-618af8f9-2f3b-4ea7-92a1-03baefb9ef9c.png)
 
 ### Current Status
@@ -214,6 +217,7 @@ In this section Record Administration,who created this record is mentioned here 
 In historical comments we are going to be documenting all the different changes that take place as part of the evolution of creating our work package and documenting those changes from a business perspective. Each and every time a work package is updated, you must provide a historical comment. This is a great documentation practice because you just never know when those comments that you are making today are going to help you and provide you some context months or years from now.
 
 ### RACI
+All the Responsible,Accountable,Consulted and Informed members assigned to the work package is shown here.
 ![image](https://user-images.githubusercontent.com/98527679/206345881-363903b4-ea17-45d0-bee3-5bc4338359ea.png)
 
 
@@ -223,8 +227,10 @@ Once we have our RACI chart assigned and we have submitted it for approval, we w
 ![image](https://user-images.githubusercontent.com/98527679/206346084-676023a5-c2e0-4ea8-b5e7-4e6e17b29905.png)
 
 ### Methodology
+The methodologies associated with project are displayed here.
 
 ### Predecessors
+Predecessors are the work packages which need to be completed before starting to work with this workpackage.
 ![image](https://user-images.githubusercontent.com/98527679/206385460-1629ea2f-406f-4345-9bdf-12cbff8acce1.png)
 
 ### Rules & Requirements
