@@ -175,7 +175,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 <p align="justify">The dashboard component `Change Approved` in the Portfolio object displays the data which is determined from Estimated Cost field of the associated Change Request Log (custom object in AMIGO) in **Change Request Implemented- Closed** stage. If there are more than one Change Request Log record (must be in the mentioned stage) related to this Portfolio, then the dashboard will display the value which will be equal to sum of the Estimated Cost of all the Change Request Log records. </p>
 
-<img width="222" alt="Screenshot 2022-12-10 004840" src="https://user-images.githubusercontent.com/85743317/206780572-a5ecac89-dff6-428d-8543-f6f52bebbfba.png">
+<img width="220" alt="Screenshot 2022-12-10 004840" src="https://user-images.githubusercontent.com/85743317/206782475-cad88eeb-a219-4ce5-ab0e-19a516f347d0.png">
 
 <p align="justify">The dashboard component also contains modal functionality, if the user clicks on it, a modal will appear which displays - Name, Organization, Portfolio, Program, Project, Estimated Cost and Current Status, of the related Change Request Log record, in a tabular form. The above-mentioned object record/s names are hyperlinks which redirects to the record/s page. </p>
 
