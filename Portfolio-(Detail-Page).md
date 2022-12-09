@@ -177,15 +177,16 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 <img width="220" alt="Screenshot 2022-12-10 004840" src="https://user-images.githubusercontent.com/85743317/206782475-cad88eeb-a219-4ce5-ab0e-19a516f347d0.png">
 
-<p align="justify">The dashboard component also contains modal functionality, if the user clicks on it, a modal will appear which displays - Name, Organization, Portfolio, Program, Project, Estimated Cost and Current Status, of the related Change Request Log record, in a tabular form. The above-mentioned object record/s names are hyperlinks which redirects to the record/s page. </p>
+<p align="justify">The Modal Functionality is present in the dashboard, if the user clicks on it, a modal will appear which contains - Name, Organization, Portfolio, Program, Project, Estimated Cost and Current Status, of the related Change Request Log record, in a tabular form. The above-mentioned object record/s names are hyperlinks that will redirect to the proper addresses. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206521985-67a856c5-126e-40c7-a41a-6f3626dbd55f.png)
 
 ### Changes Request Exposure
 
-![image](https://user-images.githubusercontent.com/85743317/206522679-f87dcd1b-8c5d-442b-aac8-e09a35e35983.png)
+<img width="216" alt="Screenshot 2022-12-10 010933" src="https://user-images.githubusercontent.com/85743317/206783988-1b4f3796-8e0a-4d8a-a3dc-90ce2fa6e801.png">
 
-![image](https://user-images.githubusercontent.com/85743317/206522801-aee0f963-f5a0-489f-9901-0d350c8f39a9.png)
+<img width="673" alt="Screenshot 2022-12-10 010521" src="https://user-images.githubusercontent.com/85743317/206784113-725b5ebc-656e-4270-ace7-79e3f002fc2d.png">
+
 
 ### Issues
 
