@@ -188,9 +188,17 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Issues
 
-![image](https://user-images.githubusercontent.com/85743317/206522984-9d6e9650-4299-42ff-8997-c22ac079e223.png)
+<p align="justify">The `Issues` dashboard in Portfolio is a Pie Chart that populates the Issue Log records, associated with the particular Portfolio, according to their open status, that means, the Issue Log records that are present in the stages - Initialize, In Coordination, In Resolution and Resolved/ Waiting for Sign off, are populated. The records that are already Tested and Completed are considered closed, so they are not displayed there.
 
-![image](https://user-images.githubusercontent.com/85743317/206523192-56ef8804-7b8e-4c7e-a63c-07269df6b241.png)
+<img width="292" alt="Screenshot 2022-12-11 094028" src="https://user-images.githubusercontent.com/85743317/206886628-390a92d8-4502-40ba-b75d-4ae842d647f9.png">
+
+(Reference Image Below)
+
+The dashboard has modal functionality, if the user clicks on the pie chart, he/she will be able to see the modal view and check Issue names by their respective Organization, Portfolio & Program. The records are hyperlinks that will be redirected to their proper addresses.
+
+(Reference Image Below)
+
+<img width="748" alt="Screenshot 2022-12-11 094401" src="https://user-images.githubusercontent.com/85743317/206886888-da1de10f-d636-40fc-b6dd-136586ffbcf8.png">
 
 ### Change Request On Portfolio
 
