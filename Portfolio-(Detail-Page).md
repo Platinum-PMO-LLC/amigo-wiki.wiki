@@ -44,7 +44,6 @@ When Evaluation Completed
 
 ![image](https://user-images.githubusercontent.com/85743317/206507443-f735d09d-5038-42ce-817b-6e937c3b47bc.png)
 
-
 ### Portfolio Evaluation Request
 
 The first stage for submitting the Portfolio for Evaluation involves the quick action - Portfolio Evaluation Request.
@@ -199,9 +198,9 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 (Reference: Below Image)
 
-![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206221381-687a57e7-290b-4c9a-b5d4-a851ed8d68a1.png)
+<img width="297" alt="Screenshot 2022-12-11 074612" src="https://user-images.githubusercontent.com/85743317/206883366-97de8e47-f9eb-4847-8698-c7deb8d47e29.png">
 
-<p align="justify">This pie chart contains modal functionality. Suppose we click on any of the color shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher-level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page. </p>
+<p align="justify">This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher-level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page. </p>
 
 (Reference: Below Image)
 
