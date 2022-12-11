@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
 
 ### Add Program
-<p align="justify">In the Portfolio page layout, there is an action button - **'Add Program'**. To add a Program object record associated with the current Portfolio, users need to click on the **'Add Program'** button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list. </p>
+<p align="justify">In the Portfolio page layout, there is an action button - <b>Add Program</b>. To add a Program object record associated with the current Portfolio, users need to click on the <b>Add Program</b> button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/183943514-85660314-0afd-42d4-a82d-866260abcdd4.png)
 
@@ -110,7 +110,7 @@ When the Program Evaluation Score is submitted, users need to click on the Appro
 
 ### Allocated Budget across Programs
 
-<p align="justify">The dashboard component named `Allocated Budget across Programs` in the Portfolio object displays the data which is determined from `Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio.</p>
+<p align="justify">The dashboard component named <code>Allocated Budget across Programs</code> in the Portfolio object displays the data which is determined from the Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio.</p>
 
 (Reference Image below)
 
@@ -124,7 +124,7 @@ When the Program Evaluation Score is submitted, users need to click on the Appro
 
 ### Used Budget Across Programs
 
-<p align="justify">The Dashboard component named `Used Budget Across Programs` in the Portfolio object displays the data which is determined from:
+<p align="justify">The Dashboard component named <code>Used Budget Across Programs</code> in the Portfolio object displays the data which is determined from:
 
 **Used Budget:** Non-Labor Cost (Cost Type picklist field + (Time Tracking Hours * User Billing Rate) + Expense Amount of Expense Tracking object </p>
 
