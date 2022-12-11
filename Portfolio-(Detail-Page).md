@@ -277,9 +277,28 @@ To analyze the Projected Cost Block, we need to add the Cost Amount to the Finan
 
 ### Approvals/Decisions Pending
 
+<p align="justify">The <code>Approvals/Decisions Pending</code> dashboard is a graph chart that visualizes data for the related Key Decision, Change Request Log and Action Item records according to their Pending Status.<br/>There are three different blocks for each of the object records. To get data 
+populated in the dashboard, the user has to follow the below steps:<br/></p>
+
+For Decision Pending graph -
+* Open or Create a New record of Key Decisions associated with this particular Portfolio, and add RACI Chart to it.
+* Click on Approvals and then Send the record to Submit for Approval. After that, when the record will be In Approval (Pending stage).
+* Then the users will be able to see the block for the pending Key Decisions getting populated in the graph chart. 
+* Also, the users will be able to see the modal view after clicking on the graph block, which contains the Key Decision record names along with its associated hierarchy - Organization, Portfolio and Program.
+* Those records are hyperlinks, that will be redirected to their proper addresses.
+
+(Reference Image Below)
+
 <img width="369" alt="Screenshot_20221209_004049" src="https://user-images.githubusercontent.com/85743317/206546490-a37870d4-71c0-49b6-b79a-f778c18626b8.png">
 
-<img width="564" alt="Screenshot_20221209_002639" src="https://user-images.githubusercontent.com/85743317/206546676-6c1cad63-58e3-45dd-a0fb-6ab48dc30988.png">
+For Change Request Pending graph -
+* Open or Create a New record of the Change Request Log associated with this particular Portfolio, and add RACI Chart to it.
+* Click on Approvals and then Send the record to Submit for Approval. After that, when the record will be In Approval (Pending stage).
+* Then the users will be able to see the block for the pending Change Request Log getting populated in the graph chart. 
+* Also, the users will be able to see the modal view after clicking on the graph block, which contains the Change Request Log record names along with its associated hierarchy - Organization, Portfolio and Program.
+* Those records are hyperlinks, that will be redirected to their proper addresses.
+
+(Reference Image Below)
 
 <img width="564" alt="Screenshot_20221209_004223" src="https://user-images.githubusercontent.com/85743317/206546720-b1965065-34b8-45a2-8003-8917dafe5576.png">
 
