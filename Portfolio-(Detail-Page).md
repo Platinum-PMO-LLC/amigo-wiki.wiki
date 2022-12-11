@@ -208,7 +208,11 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Program Budget Allocation
 
-<img width="298" alt="ProgBudget" src="https://user-images.githubusercontent.com/85743317/206543307-1699a2c1-af4e-401f-8151-fae05d8cdc60.png">
+<p align="justify">The `Program Budget Allocation` dashboard in the Portfolio object is a Donut chart that determines value from the Estimated Budget field value of the associated Program record/s of the Portfolio record, and displays that value in the dashboard. The chart is divided into different colours which depend on the number of Program records with the Estimated Budget field containing a value, i.e., if there are three program records associated with the Portfolio, then the chart will have three-part with different colours. </p>
+
+(Reference: Below Image)
+
+<img width="293" alt="Screenshot 2022-12-11 080614" src="https://user-images.githubusercontent.com/85743317/206883783-2e04eaf3-f159-41e8-a8f0-58eea995839b.png">
 
 ### Benefit Analysis
 
