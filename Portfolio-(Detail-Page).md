@@ -187,7 +187,6 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 <img width="673" alt="Screenshot 2022-12-10 010521" src="https://user-images.githubusercontent.com/85743317/206784113-725b5ebc-656e-4270-ace7-79e3f002fc2d.png">
 
-
 ### Issues
 
 ![image](https://user-images.githubusercontent.com/85743317/206522984-9d6e9650-4299-42ff-8997-c22ac079e223.png)
@@ -202,7 +201,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ![206128019-c3a0ccf5-6589-4cd9-a8e8-158e41850921](https://user-images.githubusercontent.com/85743317/206221381-687a57e7-290b-4c9a-b5d4-a851ed8d68a1.png)
 
-<p align="justify">This pie chart contains modal functionality. Suppose we click on any of the colour shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page.</p>
+<p align="justify">This pie chart contains modal functionality. Suppose we click on any of the color shades a modal appears. In that case, that contains - The Name (name of the associated Change Request Log record), and its higher-level hierarchy object record names - Organization, Portfolio & Program in a tabular form. The object record/s names are hyperlinks that navigate to the record/s page. </p>
 
 (Reference: Below Image)
 
@@ -218,7 +217,26 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Cost Analysis
 
-<img width="455" alt="CostDash" src="https://user-images.githubusercontent.com/85743317/206540849-d47278ee-d349-478b-81a1-54a7661943c3.png">
+The `Cost Analysis` dashboard in the Portfolio object is a data visualization through a Graph chart.
+
+(Reference: Below Image)
+
+<img width="451" alt="Screenshot 2022-12-11 071821" src="https://user-images.githubusercontent.com/85743317/206882773-69f7175a-7e56-42e3-bef9-5fa5b3e909ea.png">
+
+Below is the demonstration of the data that populates in this graph chart:
+To get data populated in the Cost Analysis Graph-
+* The Program Financial (associated with the Program of this Portfolio) needs to be edited for which Program a Cost Tracking & Cost Tracking Details will be created, the fields - Starting Year & Starting Quarter need to be filled.
+* Create new records of Cost Tracking & Cost Tracking Details associated with this particular Organization's program.
+* The Starting Year is reflected in X-axis & the Cost for that Program Financial is reflected in the Y-axis.
+* Sum of quarter's cost amount in cost Tracking for all the quarters in a year for that particular Portfolio is reflected as Projected Cost in Blue Blocks.
+* Sum of Measurement Value in cost Tracking Details for that particular Portfolio is reflected as Realized cost in Orange Block.
+* Cumulative Sum of Projected cost in cost Tracking for that particular Portfolio is reflected as Projected cost-cum in Blue Line.
+* Cumulative Sum of Realized cost in cost Tracking Details for that particular Portfolio is reflected as Realized cost-cum in Orange Line.
+
+**Note:**
+While creating a Cost Tracking record- The cost type should be selected as Labor Cost (Cost Type pick-list field in the Cost Tracking Details object).
+While creating a Cost Tracking details record - Cost Type should be selected as Labor Cost.
+To analyze the Projected Cost Block, we need to add Cost Amount in the Financial Cost information quarter cost.
 
 ### Portfolio Risk Profile
 
@@ -238,7 +256,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ## Details
 
-<p align="justify">The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below. Refer to the image below.</p>
+<p align="justify">The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below. Refer to the image below. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206228374-d9644275-4056-42b9-8d93-44dbca971538.png)
 
@@ -251,13 +269,13 @@ The Sections of the Details Tab:
    <p>Portfolio Name - Displays the name of the Portfolio record. </p>
    <p>Portfolio Owner - Displays the name of the owner (who created the record) of the Portfolio. </p>
    <p>Evaluation Start Date - Displays the date when the Portfolio Evaluation started. </p>
-   <p>Evaluation End Date - Displays the date when the Portfolio Evaluation ended.</p>
+   <p>Evaluation End Date - Displays the date when the Portfolio Evaluation ended. </p>
    <p>Associated Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a text field, not a 
                                    hyperlink. </p>
 
-* <p align="justify">Record Administration: This section also contains two fields, Created By and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.</p>
+* <p align="justify">Record Administration: This section also contains two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time. </p>
 
-* <p align="justify">Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.</p>
+* <p align="justify">Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track. </p>
 
 ## Portfolio Level Users
 
@@ -265,17 +283,17 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ## Portfolio Evaluation Request
 
-<p align="justify">In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. The Evaluated column contains a checkbox which stays unchecked when the Evaluation is in Process and becomes checked when the station changes to Evaluation Completed. To know more about this feature please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request).</p>
+<p align="justify">In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name, and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. The Evaluated column contains a checkbox which stays unchecked when the Evaluation is in Process and becomes checked when the station changes to Evaluation Completed. To know more about this feature please refer to [this section] (https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request). </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206503266-03090fd5-317c-4490-8aae-0e79d607b8d6.png)
 
 ## Evaluation Dashboard
 
-<p align="justify">The Evaluation Dashboard visualizes the all-over view of the Portfolio Evaluation Process representing the evaluation score in a Graphical and Tabular view. The Criteria blocks are present below the Graph with their respective blocks colours. Hovering over the graph displays the scores according to their Criteria.</p>
+<p align="justify">The Evaluation Dashboard visualizes the all-overview of the Portfolio Evaluation Process representing the evaluation score in a Graphical and Tabular view. The Criteria blocks are present below the Graph with their respective blocks colours. Hovering over the graph displays the scores according to their Criteria. </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206505624-d22a4dcd-a51c-4e8e-a68b-e49b740a0744.png)
 
-By clicking on the table icon the tab switch to the Tabular view of the Evaluation Scores, and viewing that users need to select Evaluation Programs to view Criteria scores accordingly.
+By clicking on the table icon the tab switch to the Tabular view of the Evaluation Scores and viewing that users need to select Evaluation Programs to view Criteria scores accordingly.
 
 ![image](https://user-images.githubusercontent.com/85743317/206506019-baf8a4b3-e0b2-4f2a-a2bb-fa8d633bcc94.png)
 
@@ -284,7 +302,6 @@ By clicking on the table icon the tab switch to the Tabular view of the Evaluati
 <p align="justify">In this Tab, the Users can view the Portfolio Evaluators (users assigned as Evaluation during the Portfolio Evaluation Request action) and the status of the Evaluation process. It contains the entire thing in three columns - Evaluated By, Evaluated completed and Evaluation Submitted.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206514891-e1e371fe-2991-4d9f-b109-ea582db86774.png)
-
 
 ## Programs
 
