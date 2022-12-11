@@ -34,7 +34,7 @@ To Invite a Program Level User to Program records please refer to this ref: [Cli
 
 ### Approvals
 
-<p align="justify">The Portfolio has Approvals which go through two stages - Evaluation In Process and Evaluation Completed. The Users will be able to send the record in Evaluation and also Complete the Evaluation Process. Let's discuss the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.</p>
+<p align="justify">The Portfolio has Approvals which go through two stages - Evaluation In Process and Evaluation Completed. The Users will be able to send the record in Evaluation and complete the Evaluation Process. Let's discuss the Portfolio Evaluation Process which involves two phases with the help of two Quick Actions - Portfolio Evaluation Request and Program Evaluation Score.</p>
 
 When Evaluation In Process
 
@@ -172,7 +172,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Change Approved
 
-<p align="justify">The dashboard component `Change Approved` in the Portfolio object displays the data which is determined from Estimated Cost field of the associated Change Request Log (custom object in AMIGO) in **Change Request Implemented- Closed** stage. If there are more than one Change Request Log record (must be in the mentioned stage) related to this Portfolio, then the dashboard will display the value which will be equal to sum of the Estimated Cost of all the Change Request Log records. </p>
+<p align="justify">The dashboard component `Change Approved` in the Portfolio object displays the data which is determined from the Estimated Cost field of the associated Change Request Log (custom object in AMIGO) in **Change Request Implemented- Closed** stage. If there is more than one Change Request Log record (must be in the mentioned stage) related to this Portfolio, then the dashboard will display the value which will be equal to the sum of the Estimated Cost of all the Change Request Log records. </p>
 
 <img width="220" alt="Screenshot 2022-12-10 004840" src="https://user-images.githubusercontent.com/85743317/206782475-cad88eeb-a219-4ce5-ab0e-19a516f347d0.png">
 
@@ -212,7 +212,27 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ### Benefit Analysis
 
+The `Benefit Analysis` dashboard in the Portfolio object is a data visualisation through a Graph chart.
+
+(Reference: Below Image)
+
 <img width="453" alt="BenefitDash" src="https://user-images.githubusercontent.com/85743317/206540799-c0b5bd1b-b123-469d-921a-d53f59e4271f.png">
+
+Below is the demonstration of the data that populates this graph chart:
+
+To get data populated in the Benefit Analysis Graph-
+* The Program Financial (associated with the Program of this Portfolio) needs to be edited of the related Program for which you are creating a Benefit Tracking & Benefit Tracking Details. The fields - Starting Year & Starting Quarter need to be filled in.
+* Create new records of Benefit Tracking & Benefit Tracking Details associated with the Program of this particular Portfolio.
+* The Starting Year is reflected in X-axis & The cost for that Program Financial is reflected in the Y-axis.
+* The Sum of the quarter's cost amount in Benefit Tracking for all the quarters in a year for that particular Portfolio is reflected as Projected Benefits in Blue Blocks.
+* The Sum of Measurement Value(Currency) in Benefit Tracking Details for that particular Portfolio is reflected as Realised Benefits in Orange Block.
+* The cumulative Sum of Projected Benefits in Benefit Tracking for that particular Portfolio is reflected as Projected Benefits-cum in Blue Line.
+* The cumulative Sum of Realised Benefits in Benefit Tracking Details for that particular Portfolio is reflected as Realised Benefits-cum in Orange Line.
+
+`Note:`
+While creating a Benefit Tracking record - the Benefit Type should be Financial Benefit (Hard) (Benefit Type is a pick-list field in the Benefit Tracking Details object).
+While creating a Benefit Tracking Details record - The Benefit Type should be Financial Benefit (Hard).
+To analyze the Projected Benefits Block, the Cost Amount must be added to the Financial Benefit information Quarter Costs.
 
 ### Cost Analysis
 
@@ -222,7 +242,7 @@ The `Cost Analysis` dashboard in the Portfolio object is a data visualization th
 
 <img width="451" alt="Screenshot 2022-12-11 071821" src="https://user-images.githubusercontent.com/85743317/206882773-69f7175a-7e56-42e3-bef9-5fa5b3e909ea.png">
 
-Below is the demonstration of the data that populates in this graph chart:
+Below is the demonstration of the data that populates this graph chart:
 To get data populated in the Cost Analysis Graph-
 * The Program Financial (associated with the Program of this Portfolio) needs to be edited for which Program a Cost Tracking & Cost Tracking Details will be created, the fields - Starting Year & Starting Quarter need to be filled.
 * Create new records of Cost Tracking & Cost Tracking Details associated with this particular Organization's program.
@@ -234,8 +254,8 @@ To get data populated in the Cost Analysis Graph-
 
 **Note:**
 While creating a Cost Tracking record- The cost type should be selected as Labor Cost (Cost Type pick-list field in the Cost Tracking Details object).
-While creating a Cost Tracking details record - Cost Type should be selected as Labor Cost.
-To analyze the Projected Cost Block, we need to add Cost Amount in the Financial Cost information quarter cost.
+While creating a Cost Tracking details record - The Cost Type should be selected as Labor Cost.
+To analyze the Projected Cost Block, we need to add the Cost Amount to the Financial Cost information quarter cost.
 
 ### Portfolio Risk Profile
 
@@ -274,7 +294,7 @@ The Sections of the Details Tab:
 
 * <p align="justify">Record Administration: This section also contains two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time. </p>
 
-* <p align="justify">Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any kind of modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track. </p>
+* <p align="justify">Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track. </p>
 
 ## Portfolio Level Users
 
@@ -292,7 +312,7 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ![image](https://user-images.githubusercontent.com/85743317/206505624-d22a4dcd-a51c-4e8e-a68b-e49b740a0744.png)
 
-By clicking on the table icon the tab switch to the Tabular view of the Evaluation Scores and viewing that users need to select Evaluation Programs to view Criteria scores accordingly.
+By clicking on the table icon the tab switch to the Tabular view of the Evaluation Scores and viewing users need to select Evaluation Programs to view Criteria scores accordingly.
 
 ![image](https://user-images.githubusercontent.com/85743317/206506019-baf8a4b3-e0b2-4f2a-a2bb-fa8d633bcc94.png)
 
@@ -310,7 +330,7 @@ By clicking on the table icon the tab switch to the Tabular view of the Evaluati
 
 ## Insights & Accelerators
 
-<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Portfolio. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
+<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Portfolio. Each Insights & Accelerators record contains useful content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
 
 <img width="568" alt="image" src="https://user-images.githubusercontent.com/85743317/206252897-b92a019c-7562-4d2f-9342-5534dc03138b.png">
 
