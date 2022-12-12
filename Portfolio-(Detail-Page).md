@@ -334,15 +334,26 @@ For Decision Pending graph -
 <img width="369" alt="Screenshot_20221209_004049" src="https://user-images.githubusercontent.com/85743317/206546490-a37870d4-71c0-49b6-b79a-f778c18626b8.png">
 
 For Change Request Pending graph -
-* Open or Create a New record of the Change Request Log associated with this particular Portfolio, and add RACI Chart to it.
-* Click on Approvals and then Send the record to Submit for Approval. After that, when the record will be In Approval (Pending stage).
-* Then the users will be able to see the block for the pending Change Request Log getting populated in the graph chart. 
+* Open or Create a New record of the Change Request Log associated with this particular Portfolio, and add Change Request Sponsor, Impact Assessment Owner and Change Request Delivery Manager to the record.
+* Click on Approvals and then Send To Change Request submitted for Investigation Approval. After that, when the record will be in Change Request submitted for Investigation Approval (Pending stage).
+* The Change Request Log object has a few stages of Approval - Initialize, In Coordination, In Resolution, Resolved and Completed. When a Change Request Log record stays in the Change Request submitted for Investigation Approval stage, then only the graph displays Change Request Log as Pending, not in the case of other stages.
+* It will display the total number of Change Request Log records (associated with the particular Portfolio) pending in the graph bar.
 * Also, the users will be able to see the modal view after clicking on the graph block, which contains the Change Request Log record names along with its associated hierarchy - Organization, Portfolio and Program.
 * Those records are hyperlinks, that will be redirected to their proper addresses.
 
 (Reference Image Below)
 
 <img width="564" alt="Screenshot_20221209_004223" src="https://user-images.githubusercontent.com/85743317/206546720-b1965065-34b8-45a2-8003-8917dafe5576.png">
+
+For Action Item Pending graph -
+* Open or Create a New record of the Action Item associated with this particular Portfolio, and add Action Items Coordinator, Action Items Owner and Action Items Signoff Owner to the record.
+* Click on Approvals and then Send To Coordination. After that, when the record will be In Coordination (Pending stage).
+* The Action Item object has a few stages of Approval - Initialize, In Coordination, In Resolution, Resolved and Completed. When an Action Item record stays in In Coordination stage, then only the graph displays Action Item as Pending, not in the case of other stages.
+* It will display the total number of action item records (associated with the particular Portfolio) pending in the graph bar.
+* Also, the users will be able to see the modal view after clicking on the graph block, which contains the Action Item record names along with its associated hierarchy - Organization, Portfolio and Program.
+* Those records are hyperlinks, that will be redirected to their proper addresses.
+
+(Reference Image Below)
 
 <img width="557" alt="Screenshot_20221209_004306" src="https://user-images.githubusercontent.com/85743317/206546847-50c646eb-95f1-48d2-9a67-cc4998021f97.png">
 
