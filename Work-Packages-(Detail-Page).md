@@ -51,6 +51,8 @@ A work package is the lowest level within our hierarchy and this is the lowest l
 # Key Relationship
 
 ![WorkPackage](https://user-images.githubusercontent.com/85743317/173515224-7d3d214e-625a-476f-bb7e-d91d60fa0331.jpeg)
+      ![wp child objects (1)](https://user-images.githubusercontent.com/98527679/206912158-d7669095-ce26-4fa2-b6e3-e6de932c30db.jpeg)
+
 
 # Important Field Dependencies
 <html>
@@ -61,8 +63,8 @@ Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
 Organization/Portfolio/Program | Any changes in the Organization/Portfolio/Program record will be updated in Work Package | The users Invited in the Organization record will have the access to the particular Work Package | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))/[Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))/[Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
 Project | Any changes in the Project record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
-Deliverables | Any changes in the Deliverables record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
-Work Package Types | Work Package Type need to be created compusorily while creating a work pacakage | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Work Package Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Package-Types-(Detail-Page))
+Deliverables | A deliverable can have one or many work packages. However, a work package can only be associated with one deliverable. Any changes in the deliverable will be updated in the work package. | The users Invited in the Organization,program record and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
+Work Package Types | Work Package Type need to be created compusorily while creating a work package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Work Package Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Package-Types-(Detail-Page))
 
 
 
@@ -133,12 +135,12 @@ If the work package in approval stage is approved by the RACI members assigned t
 
 ### Add Template
 As we talked about with the projects and deliverables,we can add templates here. If we have some standard work package templates for data migration purpose, we would put that here, and it would automatically pop up in the work package narrative section.
-![image](https://user-images.githubusercontent.com/98527679/206186056-c8e0f690-11bd-4e8c-97fa-27760bca5e95.png)
+![image](https://user-images.githubusercontent.com/98527679/206963664-27885531-d0b6-4e50-8ddb-798905f52507.png)
 
 
 ### RACI Chart
 RACI is the definition of who's going to be responsible, who is going to be accountable, who needs to be consulted, and who needs to be informed about your work package.The RACI charts can be the same or they can be different between the deliverable level and the work package level because we're breaking down work into a different set of people and resources and companies potentially. So, your RACI charts can be different for each one of your work packages.
-![image](https://user-images.githubusercontent.com/98527679/206186077-655ab77b-0ed1-4276-aaa6-bf9894414057.png)
+![image](https://user-images.githubusercontent.com/98527679/206963687-faa849f2-b9bd-4ebd-9634-98872d7fec7d.png)
 
 
 
@@ -146,7 +148,7 @@ RACI is the definition of who's going to be responsible, who is going to be acco
 ### Approvals
 
 When you create the deliverable and put it out for approval, the work packages and associated deliverables are going to be in process status. If for some reason you determined that the deliverable is going to be out of scope, that all the work packages would be automatically put out of scope if they are going to be marked “deferred.” If the deliverable is approved, then the work package would be called “approved for work.” So now that it's approved for work, now this part of the workflow is going to go out there and managed the work that's actually getting done on the work package. So once it's in approval, a given work package is going to go through a pretty standard workflow where it is either rejected, approved or auto-approved. 
-![image](https://user-images.githubusercontent.com/98527679/206186101-daafe240-3f99-4c12-a681-6986a2a287c1.png)
+![image](https://user-images.githubusercontent.com/98527679/206963716-6129b812-6004-45aa-97a0-664ce7d90307.png)
 
 ### Add Data Mapping Register/Rules & Requirements
 If this is a data driven work package, then you can add either Data Mapping Register or Rules & Requirements. To add Data Mapping Register, make sure the checkbox "Data Mapping Required?" is checked.
@@ -159,6 +161,8 @@ Click on the Generate pdf Tab to obtain the workpackage in a PDF format with all
 # Work Package Tabs
 ### Dashboard
 ![image](https://user-images.githubusercontent.com/98527679/204247416-243280c1-09ac-4a41-a220-a71852fe3b09.png)
+
+Note: If this is a data driven work package, then you can add either Data Mapping Register/Data Mapping Rules or Rules & Requirements. To add Data Mapping Register, make sure the checkbox "Data Mapping Required?" is checked. You cannot add Data Mapping Register/Rules and Rules & Requirements on the same work package.
 
 ### Data Mapping Registers
 The total number of Data Mapping Registers associated with the work package is displayed here.
@@ -244,7 +248,7 @@ The data mapping registers associated with the work package will be displayed un
 
 
 ### Time Tracking
-All the time trackings related with the work package while filling up timesheet are shown here. 
+All the time trackings related with the work package while filling up timesheet are shown here. We actually, within AMIGO, track time down to the work package level. And this is going to provide your leadership and understanding of the estimate vs actual effort to complete a work package because we're at the work package where we are doing some of our planning, we're going to be putting our initial estimates at the work package level.
 ![image](https://user-images.githubusercontent.com/98527679/206384870-cfc7dace-d2a9-4c80-b737-e31ec158c65d.png)
 
 ### Insights & Accelerators
