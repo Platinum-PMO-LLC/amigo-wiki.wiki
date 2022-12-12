@@ -46,6 +46,10 @@
 
 ## Important Field Dependencies
 
+Object | Usage Notes | Visibility | Filter & Search Criteria
+-- | -- | -- | --
+Organization | Any changes in the Organization record will be updated in Portfolio | The users Invited in the Organization record will have the access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+
 ## Available features
 
 ## Highlights Panel
@@ -53,7 +57,7 @@
 ![image](https://user-images.githubusercontent.com/85743317/205826994-8c1607aa-bdb5-4efe-b146-6d2bdbd2ed46.png)
 
 ### Add Program
-<p align="justify">In the Portfolio page layout, there is an action button - <b>Add Program</b>. To add a Program object record associated with the current Portfolio, users need to click on the <b>Add Program</b> button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list. </p>
+<p align="justify">In the Portfolio page layout, there is an action button - <b>Add Program</b>. To add a Program object record associated with the current Portfolio, users need to click on the <b>Add Program</b> button, which will bring up a modal form containing the fields which are needed to fill for creating a new Program record. After saving it, the Program will be saved and added to the Program tab-related list.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/183943514-85660314-0afd-42d4-a82d-866260abcdd4.png)
 
