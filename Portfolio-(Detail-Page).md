@@ -222,7 +222,7 @@ Estimated Budget: Total Sum of the Estimated Budget Field of the associated Prog
 
 ![image](https://user-images.githubusercontent.com/85743317/206521985-67a856c5-126e-40c7-a41a-6f3626dbd55f.png)
 
-### Changes Request Exposure
+### Change Request Exposure
 
 <img width="216" alt="Screenshot 2022-12-10 010933" src="https://user-images.githubusercontent.com/85743317/206783988-1b4f3796-8e0a-4d8a-a3dc-90ce2fa6e801.png">
 
