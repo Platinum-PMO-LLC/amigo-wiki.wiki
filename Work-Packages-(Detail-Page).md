@@ -171,13 +171,13 @@ The total number of Data Mapping Registers associated with the work package is d
 ![image](https://user-images.githubusercontent.com/98527679/206341553-4f7419bf-e903-4f31-9e32-12a5b9804e4b.png)
 
 ### Total Planned Hours
-To view the total planned hours block on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin) then Open Road Map and Click on the work package object and Create or Open an existing work package record..Then Click on Total Planned Hours Block.
+To view the total planned hours block on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is a program level user) then Open Road Map and Click on the work package object and Create or Open an existing work package record..Then Click on Total Planned Hours Block.
 * Total Planned Hours = The Estimated Effort (in Hours) in the Work package. 
 
 ![image](https://user-images.githubusercontent.com/98527679/206341260-09fa09f5-e9e0-482d-a653-a0e7fa32d785.png)
 
 ### Actual Hours To Date
-At first Login to Salesforce (ensure that the current user is system admin).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
+At first Login to Salesforce (ensure that the current user is a program level user).Open Road Map and Click on the Workpackage object.Create or Open an existing Workpackage record.Click on the Actual Hours To Date Block. The Actual Hours To Date  is the Actual efforts(in Hours)under the Details tab of workpackage and is calculated by the following formula:
 Estimated Effort(in Hours)-Remain Effort(in Hours)= Actual Effort(in Hours)
 
 ![image](https://user-images.githubusercontent.com/98527679/206341354-58ef1cef-055f-45a9-9d03-cf14585d6023.png)
@@ -193,7 +193,7 @@ The total number of Business Rules & Requirements associated with the work packa
 ![image](https://user-images.githubusercontent.com/98527679/206341405-c94484c4-be0b-4e1c-912b-9f0dbc6a7fec.png)
 
 ### Estimated Hours to complete
-To see the Estimated Hours to complete on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is system admin).Then open Road Map and Click on the work package object and create or Open an existing work package record.Click on Estimated Hours To Complete Block.
+To see the Estimated Hours to complete on the work package you have to follow steps.At first Login to Salesforce (ensure that the current user is a program level user).Then open Road Map and Click on the work package object and create or Open an existing work package record. Click on Estimated Hours To Complete Block.
    * Estimated Hours To Complete = The Estimated Effort (in Hours) in Work package - The Actual Effort (In Hours) in Work package. 
 
 ![image](https://user-images.githubusercontent.com/98527679/206341309-618af8f9-2f3b-4ea7-92a1-03baefb9ef9c.png)
