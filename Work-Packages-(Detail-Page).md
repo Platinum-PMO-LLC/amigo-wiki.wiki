@@ -231,7 +231,9 @@ Once we have our RACI chart assigned and we have submitted it for approval, we w
 ![image](https://user-images.githubusercontent.com/98527679/206346084-676023a5-c2e0-4ea8-b5e7-4e6e17b29905.png)
 
 ### Methodology
-The methodologies associated with project are displayed here.
+The methodologies associated with the work package are displayed here.
+![image](https://user-images.githubusercontent.com/98527679/207044829-322cb1a5-f75a-4937-8fa2-05d5aff48c28.png)
+
 
 ### Predecessors
 Predecessors are the work packages which need to be completed before starting to work with this workpackage.
