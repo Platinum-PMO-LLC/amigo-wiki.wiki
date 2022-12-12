@@ -81,6 +81,7 @@ Work Package Types | Work Package Type need to be created compusorily while crea
 ![image](https://user-images.githubusercontent.com/98527679/206380448-e9512d08-272e-49b7-9db2-61e4d20dcd58.png)
 
 ## Highlight Panel
+This displays the record page after creation of the work package.
 ![image](https://user-images.githubusercontent.com/98527679/206381019-2db508c5-7ab5-4a3c-9688-59473d17f1cf.png)
 
 
