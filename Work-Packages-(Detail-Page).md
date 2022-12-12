@@ -73,7 +73,7 @@ Work Package Types | Work Package Type need to be created compusorily while crea
 </html>
 
 # How to Create A Work Package
-* At first login to the Salesforce (let us assume the user is a program level user).Open the Road Map and search Work Packages in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Work Package.Work Package type is one of the required field to create work package.So create a work pacakge Type before creating any record of workpacakge type.
+* At first login to the Salesforce (let us assume the user is a program level user).Open the Road Map and search Work Packages in the search bar and ten click on it.Then click on new and fill mandatory fields to create a new Work Package.Work Package type is one of the required field to create work package.So create a work package Type before creating any record of workpackage type.
 ![image](https://user-images.githubusercontent.com/98527679/206379564-5086c8a5-b48f-4d0f-b6ce-c2bbdabf389c.png)
 
 
