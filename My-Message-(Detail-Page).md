@@ -23,7 +23,7 @@ Simplification of the design of the user timeline to incorporate fewer data attr
 * Portfolio: The Portfolio record associated which the My Messages has been created.
 * Program: The Program record associated which the My Messages has been created.
 * Project: The Project record associated which the My Messages have been created.
-* Area: This specifies the artifact work items in our Salesforce Environment.
+* Area: This specifies the artefact work items in our Salesforce Environment.
 * Item Name: The name of the record for the particular record. The Associated URL is embedded into the name so all they have to do is click 
 on the item name and it will take them directly to the record.
 * Current Status: The current status of the record.
@@ -46,7 +46,7 @@ In the Email Instruction column, there is a blue button with an eye icon, clicki
 
 The modal contains three buttons with the following functions -
 
-* I'm Done - The user can click this button if he/she realizes that the work is done. If the user clicks this button, then refreshes the page, then the checkbox in the I'm Done column will be checked.
+* I'm Done - The user can click this button if he/she realizes that the work is done. If the user clicks this button, and then refreshes the page, then the checkbox in the I'm Done column will be checked.
 
 ![Screenshot from 2022-11-11 16-41-32](https://user-images.githubusercontent.com/85743317/201329029-e3c357bc-c2be-44a7-b721-0fd6341f460f.png)
 
