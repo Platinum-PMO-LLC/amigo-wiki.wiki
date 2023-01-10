@@ -24,8 +24,31 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 
 ![image](https://user-images.githubusercontent.com/85743317/206192017-71d57c0e-d4c1-48e6-9bb7-073811b6f2b0.png)
 
+### Add Template
+
+### RACI Chart
+
+### Approvals
+
+### Add Project
+
+### Edit
+
+Edit button allow the users to Edit the Program record and make any changes to it as per their requirement. (For example, changing Program Condition to Yellow, increase or decrease Estimated Budget, etc.) 
+But two important things that the users need to remember while editing a Program record is that - 
+* Whenever a Program is in Approved status, if the record is edited, a modal will show up and ask users to select that the change is a Minor or Major change. Like the below image:
+ ![image](https://user-images.githubusercontent.com/85743317/211504894-6765bc46-a2ec-49e3-9c95-63af2aa1bc11.png)
+* Whenever the Program is in Auto-Approved, then it will not allow the users to edit the record, a modal with error message will show. Like the below:
+ ![image](https://user-images.githubusercontent.com/85743317/211509684-c4115a9d-055a-4ba6-963a-8c023f38e28a.png)
+
+### Generate PDF
+
 ### Invite User/s
-Using this action button System Admin/s can Invite Program Level Users (Note: Profile Hyperlink) to the Program. And, the invited users will have access to the Program Level Records.
+Using this action button System Admin/s can Invite Program Level Users (Note: Profile Hyperlink) to the Program. And the invited users will have access to the Program Level Records.
+
+### New Goal
+
+### Delete
 
 Action Button Reference image from AMIGO App (below image) 
 ![Prog_InviteUser](https://user-images.githubusercontent.com/85743317/173831779-75febce1-42e2-4d5f-b045-271011bb47a5.png)
