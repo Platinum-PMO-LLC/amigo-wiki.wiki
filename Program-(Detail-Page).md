@@ -26,6 +26,17 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 
 ### Add Template
 
+AMIGO allows you to create a Program Charter and a Project Charter. Depending on your circumstances you may not need to create a project charter if your Program Charter provides the overall statement of work. It all depends.
+One of the cool features of AMIGO is our customer-defined accelerator templates. You can define as many templates as you want for your programs, projects, deliverables and work packages to help you accelerate the documentation of the initiatives that are part of your Enterprise's Digital Transformation.
+Let’s go over how to use one of these templates and create a project charter for our project.
+At the top right-hand corner click the action button “Add Template” 
+You will have a window pop up with a search bar.  Click on that search bar and select “Project Charter Template”.
+Review the template.
+At the bottom of the template, click “Add”.
+Don’t forget to add your historical comment acknowledging the change to your project record.
+Save your updates.
+Now everyone in your program has complete visibility of your Project’s Charter.
+
 ### RACI Chart
 
 ### Approvals
