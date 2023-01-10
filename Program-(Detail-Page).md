@@ -119,6 +119,11 @@ But two important things that the users need to remember while editing a Program
 
 ## Insights and Accelerators
 
+<p align="justify">If a User clicks on this Tab, they will be able to see all the Insights & Accelerators related to the particular Program. Each Insights & Accelerators help the users if they get stuck, or looking for those special leading practices to help them accelerate their initiative.
+To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
+
+<img width="515" alt="image" src="https://user-images.githubusercontent.com/85743317/211598998-16ac9a43-69ca-4c4f-a204-da983d030ff7.png">
+
 ## Other Related
 
 <p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Program record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Program) along with the Historical Comment section.</p>
