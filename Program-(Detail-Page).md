@@ -117,6 +117,10 @@ But two important things that the users need to remember while editing a Program
 
 ## Users
 
+In the Users Tab, users can view the Users invited to the Program. The User/s only having a Program Level User profile are added under this Tab when invited using the Quick Action - Invite User. The User/s must be added to the associated Organization of this Program for getting the users populated in the Invite Users action. Since Organization is in the parent-level hierarchy of the Program, if there s no user/s in the list then they cannot be added to the lower hierarchy as per logic.
+
+<img width="936" alt="image" src="https://user-images.githubusercontent.com/85743317/211599805-912fcedf-841f-4d51-bb65-ad42e6428535.png">
+
 ## Insights and Accelerators
 
 <p align="justify">If a User clicks on this Tab, they will be able to see all the Insights & Accelerators related to the particular Program. Each Insights & Accelerators help the users if they get stuck, or looking for those special leading practices to help them accelerate their initiative.
