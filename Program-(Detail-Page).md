@@ -35,11 +35,15 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 ### Edit
 
 Edit button allow the users to Edit the Program record and make any changes to it as per their requirement. (For example, changing Program Condition to Yellow, increase or decrease Estimated Budget, etc.) 
+
 But two important things that the users need to remember while editing a Program record is that - 
 * Whenever a Program is in Approved status, if the record is edited, a modal will show up and ask users to select that the change is a Minor or Major change. Like the below image:
- ![image](https://user-images.githubusercontent.com/85743317/211504894-6765bc46-a2ec-49e3-9c95-63af2aa1bc11.png)
+
+<img width="329" alt="Screenshot 2023-01-10 144700" src="https://user-images.githubusercontent.com/85743317/211510970-756f0ebc-bcfd-4b39-8b77-9c3923491e20.png">
+
 * Whenever the Program is in Auto-Approved, then it will not allow the users to edit the record, a modal with error message will show. Like the below:
- ![image](https://user-images.githubusercontent.com/85743317/211509684-c4115a9d-055a-4ba6-963a-8c023f38e28a.png)
+
+<img width="330" alt="Screenshot 2023-01-10 144615" src="https://user-images.githubusercontent.com/85743317/211510915-fcc30cbd-7337-473b-9c49-a61fee77a50a.png">
 
 ### Generate PDF
 
