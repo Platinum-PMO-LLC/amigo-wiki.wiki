@@ -39,20 +39,28 @@ Now everyone in your program has complete visibility of your Project’s Charter
 
 ### RACI Chart
 
-### Approvals
+The RACI Chart action button allows the users to go to define who is responsible, accountable, needs to be consulted and needs to be informed about their Program.
 
+### Approvals
+The Program object goes through different stages for the Approval Process - In Process, In Approval, Rejected: In Process, Approved and Auto Approved.
+
+<img width="932" alt="image" src="https://user-images.githubusercontent.com/85743317/211527876-70240671-f709-4032-a929-21af64922e5f.png">
+
+In Process stage - Initially, the Program record stays in 'In Process', the first stage of the approval path. 
+In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. 
+Rejected: In Process - If any of the RACI members Reject the approval, then the stage changes to 'Rejected: In Process'. 
 ### Add Project
 
 ### Edit
 
-Edit button allow the users to Edit the Program record and make any changes to it as per their requirement. (For example, changing Program Condition to Yellow, increase or decrease Estimated Budget, etc.) 
+The Edit button allows the users to Edit the Program record and make any changes to it as per their requirements. (For example, changing Program Condition to Yellow, increasing or decreasing Estimated Budget, etc.) 
 
-But two important things that the users need to remember while editing a Program record is that - 
-* Whenever a Program is in Approved status, if the record is edited, a modal will show up and ask users to select that the change is a Minor or Major change. Like the below image:
+But two important things that the users need to remember while editing a Program record are - 
+* Whenever a Program is in Approved status if the record is edited, a modal will show up and ask users to select whether the change is a Minor or Major change. Like the below image:
 
 <img width="329" alt="Screenshot 2023-01-10 144700" src="https://user-images.githubusercontent.com/85743317/211510970-756f0ebc-bcfd-4b39-8b77-9c3923491e20.png">
 
-* Whenever the Program is in Auto-Approved, then it will not allow the users to edit the record, a modal with error message will show. Like the below:
+* Whenever the Program is in Auto-Approved, then it will not allow the users to edit the record, a modal with an error message will show. Like the below:
 
 <img width="330" alt="Screenshot 2023-01-10 144615" src="https://user-images.githubusercontent.com/85743317/211510915-fcc30cbd-7337-473b-9c49-a61fee77a50a.png">
 
@@ -68,7 +76,7 @@ Using this action button System Admin/s can Invite Program Level Users (Note: Pr
 Action Button Reference image from AMIGO App (below image) 
 ![Prog_InviteUser](https://user-images.githubusercontent.com/85743317/173831779-75febce1-42e2-4d5f-b045-271011bb47a5.png)
 
-Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them on Portfolio or, Program Level Records in order to give access.
+Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access.
 
 ### Add Portfolio
 
@@ -119,6 +127,3 @@ Other than this, using this action button System Admins can also map Organizatio
 ### Other Related
 
 ### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
-         
-
-
