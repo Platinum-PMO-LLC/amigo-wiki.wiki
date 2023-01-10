@@ -1,5 +1,5 @@
 # Introduction
- A program is classically defined as a group of projects managed in a coordinated way to obtain a benefit that would not be available from managing those projects if you were to manage them individually. Now, one of the key challenges with program management, in general, is that you have all these projects and are trying to get these projects to work together following what I call the North Star and getting them all to work together to obtain those benefits that are desired by the program in the fastest amount of time possible. And this is why we use program management and use this coordinated way of connecting all the dots—connect all these projects and all these people to these projects to get to the North Star, e.g. in the fastest time possible.
+ <p align="justify"> A program is classically defined as a group of projects managed in a coordinated way to obtain a benefit that would not be available from managing those projects if you were to manage them individually. Now, one of the key challenges with program management, in general, is that you have all these projects and are trying to get these projects to work together following what I call the North Star and getting them all to work together to obtain those benefits that are desired by the program in the fastest amount of time possible. And this is why we use program management and use this coordinated way of connecting all the dots—connect all these projects and all these people to these projects to get to the North Star, e.g. in the fastest time possible.</p>
 
 # Key Relationship
 
@@ -26,7 +26,7 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 
 ### Add Template
 
-AMIGO allows you to create a Program Charter and a Project Charter. Depending on your circumstances you may not need to create a project charter if your Program Charter provides the overall statement of work. It all depends.
+<p align="justify">AMIGO allows you to create a Program Charter and a Project Charter. Depending on your circumstances you may not need to create a project charter if your Program Charter provides the overall statement of work. It all depends.
 One of the cool features of AMIGO is our customer-defined accelerator templates. You can define as many templates as you want for your programs, projects, deliverables and work packages to help you accelerate the documentation of the initiatives that are part of your Enterprise's Digital Transformation.
 Let’s go over how to use one of these templates and create a project charter for our project.
 At the top right-hand corner click the action button “Add Template” 
@@ -35,13 +35,14 @@ Review the template.
 At the bottom of the template, click “Add”.
 Don’t forget to add your historical comment acknowledging the change to your project record.
 Save your updates.
-Now everyone in your program has complete visibility of your Project’s Charter.
+Now everyone in your program has complete visibility of your Project’s Charter.</p>
 
 ### RACI Chart
 
 The RACI Chart action button allows the users to go to define who is responsible, accountable, needs to be consulted and needs to be informed about their Program.
 
 ### Approvals
+
 The Program object goes through different stages for the Approval Process - In Process, In Approval, Rejected: In Process, Approved and Auto Approved.
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/85743317/211527876-70240671-f709-4032-a929-21af64922e5f.png">
@@ -67,22 +68,16 @@ But two important things that the users need to remember while editing a Program
 ### Generate PDF
 
 ### Invite User/s
-Using this action button System Admin/s can Invite Program Level Users (Note: Profile Hyperlink) to the Program. And the invited users will have access to the Program Level Records.
+
+<p align="justify">Using this action button System Admin/s can Invite Program Level Users (Note: Profile Hyperlink) to the Program. And the invited users will have access to the Program Level Records. Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access.</p>
 
 ### New Goal
 
 ### Delete
 
-Action Button Reference image from AMIGO App (below image) 
-![Prog_InviteUser](https://user-images.githubusercontent.com/85743317/173831779-75febce1-42e2-4d5f-b045-271011bb47a5.png)
-
-Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records in order to give access.
-
-### Add Portfolio
-
-### Map Resources
-
 ## Program Tabs
+
+<img width="872" alt="image" src="https://user-images.githubusercontent.com/85743317/211591966-9c946579-c655-47f2-89ba-5c6b01fa4b17.png">
 
 ## Financial Dashboard
 
@@ -108,22 +103,26 @@ Other than this, using this action button System Admins can also map Organizatio
 
 ### Cost Analysis
 
-### Details
+## Details
 
-### Goals
+## Goals
 
-### RACI
+## RACI
 
-### Financials
+## Financials
 
-### Approvals
+## Approvals
 
-### Projects
+## Projects
 
-### Users
+## Users
 
-### Insights and Accelerators
+## Insights and Accelerators
 
-### Other Related
+## Other Related
 
-### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+<p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Program record can be uploaded and saved for work. Underneath this section, the other objects related list are present (those that have a lookup relationship with the Program) along with the Historical Comment section.</p>
+
+<img width="926" alt="image" src="https://user-images.githubusercontent.com/85743317/211594939-ca77c0e2-27e9-4dca-945c-12fb40aad018.png">
+
+## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
