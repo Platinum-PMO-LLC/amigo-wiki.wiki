@@ -111,8 +111,12 @@ But two important things that the users need to remember while editing a Program
 
 ## Financials
 
+<img width="935" alt="image" src="https://user-images.githubusercontent.com/85743317/211626952-4065e5f3-6b9e-4240-bb17-f9408eaf862c.png">
+
 ## Approvals
-In this Tab, the approval history is visualized
+
+In this Tab, the Approval History is visualized. When the record is sent for approval, the history gets created by showing the status of the approval and assigned users name.
+
 <img width="936" alt="image" src="https://user-images.githubusercontent.com/85743317/211605627-f5e1e0ea-ae67-4b53-a641-6395266ec98b.png">
 
 ## Projects
