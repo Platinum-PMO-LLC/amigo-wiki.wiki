@@ -112,6 +112,8 @@ But two important things that the users need to remember while editing a Program
 ## Financials
 
 ## Approvals
+In this Tab, the approval history is visualized
+<img width="936" alt="image" src="https://user-images.githubusercontent.com/85743317/211605627-f5e1e0ea-ae67-4b53-a641-6395266ec98b.png">
 
 ## Projects
 
