@@ -115,9 +115,13 @@ But two important things that the users need to remember while editing a Program
 
 ## Projects
 
+<p align="justify">In the Projects Tab, the Users will be able to view the Project/s related to this Program they are viewing. The Project is a Child Object of a Program and has a One-To-Many Relationship with it, which means the Users can create more than one Project record associated with one Program. It contains the Project record/s names which are created and associated with this particular Program. For more information about the Project object please [visit this page.](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page)).</p>
+
+<img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/211604183-47af1f59-65e5-4055-b81b-5a5197384a46.png">
+
 ## Users
 
-In the Users Tab, users can view the Users invited to the Program. The User/s only having a Program Level User profile are added under this Tab when invited using the Quick Action - Invite User. The User/s must be added to the associated Organization of this Program for getting the users populated in the Invite Users action. Since Organization is in the parent-level hierarchy of the Program, if there s no user/s in the list then they cannot be added to the lower hierarchy as per logic.
+<p align="justify">In the Users Tab, users can view the Users invited to the Program. The User/s only having a Program Level User profile are added under this Tab when invited using the Quick Action - Invite User. The User/s must be added to the associated Organization of this Program for getting the users populated in the Invite Users action. Since Organization is in the parent-level hierarchy of the Program, if there s no user/s in the list then they cannot be added to the lower hierarchy as per logic.</p>
 
 <img width="936" alt="image" src="https://user-images.githubusercontent.com/85743317/211599805-912fcedf-841f-4d51-bb65-ad42e6428535.png">
 
