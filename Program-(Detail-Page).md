@@ -26,16 +26,12 @@ Portfolio | Any changes in the Portfolio record will be updated in Deliverable |
 
 ### Add Template
 
-<p align="justify">AMIGO allows you to create a Program Charter and a Project Charter. Depending on your circumstances you may not need to create a project charter if your Program Charter provides the overall statement of work. It all depends.
-One of the cool features of AMIGO is our customer-defined accelerator templates. You can define as many templates as you want for your programs, projects, deliverables and work packages to help you accelerate the documentation of the initiatives that are part of your Enterprise's Digital Transformation.
+<p align="justify">AMIGO allows you to create a Program Charter and a Project Charter. Depending on the circumstances the users may not need to create a project charter if their Program Charter provides the overall statement of work. It all depends.
+One of the cool features of AMIGO is our customer-defined accelerator templates. The users can define as many templates as they want for their programs, projects, deliverables and work packages to help them accelerate the documentation of the initiatives that are part of their Enterprise's Digital Transformation.
 Let’s go over how to use one of these templates and create a project charter for our project.
-At the top right-hand corner click the action button “Add Template” 
-You will have a window pop up with a search bar.  Click on that search bar and select “Project Charter Template”.
-Review the template.
-At the bottom of the template, click “Add”.
-Don’t forget to add your historical comment acknowledging the change to your project record.
-Save your updates.
-Now everyone in your program has complete visibility of your Project’s Charter.</p>
+At the top right-hand corner click the action button “Add Template”. A window will pop up with a search bar, the users have to click on that search bar and select 'Project Charter Template'. Then they have to review the template and at the bottom of the template, click 'Add'.
+Historical comments must be entered by them acknowledging the change to their project record and saving the updates.
+Now everyone in the program has complete visibility of the Project’s Charter.</p>
 
 ### RACI Chart
 
@@ -50,7 +46,25 @@ The Program object goes through different stages for the Approval Process - In P
 In Process stage - Initially, the Program record stays in 'In Process', the first stage of the approval path. 
 In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. 
 Rejected: In Process - If any of the RACI members Reject the approval, then the stage changes to 'Rejected: In Process'. 
+
 ### Add Project
+
+By using this quick action 'Add Project' the users can add a new Project to this Program. The users have to go to the upper right corner (the action buttons) and select, 'Add Project'. Then they will get a pop-up window to add their new project information that should look something like this:
+
+![image](https://user-images.githubusercontent.com/85743317/211734714-040fc06b-34e1-4398-a4e1-253964c08ad6.png)
+
+![image](https://user-images.githubusercontent.com/85743317/211734844-1b4e45cb-32b5-4db9-addf-a48bdf993a37.png)
+
+![image](https://user-images.githubusercontent.com/85743317/211734899-21eb17ca-f61a-42d0-8919-febd2861bbc5.png)
+
+As seen in this window, AMIGO automatically inherits the organization, portfolio and program information.
+The first thing the users will want to do is decide which methodology they want to use for their Project. So, they have to select the Methodology from the lookup field.
+
+![Screenshot from 2023-01-11 12-09-41](https://user-images.githubusercontent.com/85743317/211735820-38736b4b-b043-4949-99b2-a6a78bcc4fac.png)
+
+Now the users have to fill out the rest of the project form according to their requirements and enter whatever they want for historical comments, and hit 'Save'. When it will be finished, the project will look something like this:
+
+![image](https://user-images.githubusercontent.com/85743317/211736600-879641b0-c858-4308-a26e-18d1c820616c.png)
 
 ### Edit
 
@@ -115,7 +129,7 @@ But two important things that the users need to remember while editing a Program
 
 ## Approvals
 
-In this Tab, the Approval History is visualized. When the record is sent for approval, the history gets created by showing the status of the approval and assigned users name.
+In this Tab, the Approval History is visualized. When the record is sent for approval, the history gets created by showing the status of the approval and the assigned user's name.
 
 <img width="936" alt="image" src="https://user-images.githubusercontent.com/85743317/211605627-f5e1e0ea-ae67-4b53-a641-6395266ec98b.png">
 
@@ -133,7 +147,7 @@ In this Tab, the Approval History is visualized. When the record is sent for app
 
 ## Insights and Accelerators
 
-<p align="justify">If a User clicks on this Tab, they will be able to see all the Insights & Accelerators related to the particular Program. Each Insights & Accelerators help the users if they get stuck, or looking for those special leading practices to help them accelerate their initiative.
+<p align="justify">If a User clicks on this Tab, they will be able to see all the Insights & Accelerators related to the particular Program. Each Insights & Accelerator help the users if they get stuck, or looking for those special leading practices to help them accelerate their initiative.
 To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
 
 <img width="515" alt="image" src="https://user-images.githubusercontent.com/85743317/211598998-16ac9a43-69ca-4c4f-a204-da983d030ff7.png">
