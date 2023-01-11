@@ -152,7 +152,7 @@ When the Program Evaluation Score is submitted, users need to click on the Appro
 
 ### Allocated Budget across Programs
 
-<p align="justify">The dashboard component named <code>Allocated Budget across Programs</code> in the Portfolio object displays the data which is determined from the Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard, is the value of this field present in the Program that is associated with this particular Portfolio.</p>
+<p align="justify">The dashboard component named <code>Allocated Budget across Programs</code> in the Portfolio object displays the data which is determined from the Sum of Estimated Budget of the related Program record/s of the Portfolio`. Estimated Budget is a field in the Program object. The value that is populated in the dashboard is the value of this field present in the Program that is associated with this particular Portfolio.</p>
 
 (Reference Image below)
 
@@ -359,7 +359,7 @@ For Action Item Pending graph -
 
 ## Details
 
-<p align="justify">The Details Tab contains detailed information about the Organization's record in the form of fields each containing specific values. Refer to the image below. Refer to the image below. </p>
+<p align="justify">The Details Tab contains detailed information about the Portfolio record in the form of fields each containing specific values. Refer to the image below.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206228374-d9644275-4056-42b9-8d93-44dbca971538.png)
 
