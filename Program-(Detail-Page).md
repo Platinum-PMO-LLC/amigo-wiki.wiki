@@ -204,6 +204,11 @@ Historical Comment Overview: This section contains three columns/fields - Create
 
 ## Goals
 
+When a Goal record is added to the particular Program, then the record/s is/are reflected in this goals tab on the Program record page.
+
+![Screenshot from 2023-01-11 14-33-40](https://user-images.githubusercontent.com/85743317/211767431-7f4518f1-0cef-42b2-8762-277af0ea4c9e.png)
+
+
 ## RACI
 
 ## Financials
