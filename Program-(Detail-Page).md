@@ -123,6 +123,85 @@ But two important things that the users need to remember while editing a Program
 
 ## Details
 
+The Details Tab contains detailed information about the Program record in the form of fields, each containing specific values. Refer to the image below.
+
+![image](https://user-images.githubusercontent.com/85743317/211756854-28ca0d4a-2320-4d8d-86ca-4936a0845ca1.png)
+
+The Sections of the Details Tab:
+
+General Information: This section contains the following fields -
+
+Associated Organization - Displays the name of the Organization related to which the Portfolio has been created, this is a hyperlink.
+
+Portfolio - Displays the name of the Portfolio record.
+
+Current Status - 
+
+Program Details:
+
+Program Name - 
+
+Sensitive Data-
+
+Program Sponsor -
+
+Estimated Duration -
+
+Business Lead - 
+
+Target Start Date -
+
+Technology Lead - 
+
+Target Completion Date -
+
+Program Manager -
+
+Currency -
+
+Financial Advisor -
+
+Estimated Budget -
+
+Administrator -
+
+Program Phase -
+
+Solution Integrator -
+
+Program Condition -
+
+Allow Single Responsible User -
+
+Allow Single Accountable User -
+
+Program Description - 
+
+Program Charter:
+
+Program Charter -
+
+Program Charter (overflow) -
+
+Program Cost Details:
+
+Program Non-Employee Cost -
+
+Program Employee Cost -
+
+Program Non Emp Cost In Percentage -
+
+Program Emp Cost In Percentage -
+
+Program Total Cost -
+
+Program Billing Cost -
+
+Record Administration: 
+This section also contains two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.
+
+Historical Comment Overview: This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.
+
 ## Goals
 
 ## RACI
