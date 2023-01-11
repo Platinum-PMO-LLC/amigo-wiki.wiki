@@ -44,7 +44,7 @@ The Program object goes through different stages for the Approval Process - In P
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/85743317/211527876-70240671-f709-4032-a929-21af64922e5f.png">
 
 In Process stage - Initially, the Program record stays in 'In Process', the first stage of the approval path. <br/>
-<p align="justify">In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. </p> <br/>
+<p align="justify">In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. </p>
 Rejected: In Process - If any of the RACI members Reject the approval, then the stage changes to 'Rejected: In Process'. 
 
 ### Add Project
