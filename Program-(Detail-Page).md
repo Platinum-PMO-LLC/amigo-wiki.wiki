@@ -35,7 +35,13 @@ Now everyone in the program has complete visibility of the Project’s Charter.<
 
 ### RACI Chart
 
-The RACI Chart action button allows the users to go to define who is responsible, accountable, needs to be consulted and needs to be informed about their Program.
+<p align="justify">The RACI Chart allows the users to go to define who is responsible, accountable, needs to be consulted and needs to be informed about their Program. 
+After the Project record is established in AMIGO, some of the important details must be filled in to execute the project. 
+By using this quick action the users can define their RACI members for their project: 
+They need to go to the top right-hand corner of the project window and click on the little drop-down arrow and select 'RACI Chart'.
+Now to create the RACI Chart, the users must select/check the user (as per their choice) for the Responsible Party, Click Next.
+And repeat the same process for the Accountable, Consulting and Informed Parties.
+Finally, by entering a historical comment documenting the additions of the RACI chart (for example - Created the initial RACI Chart for my project), hit the Save button.</p>
 
 ### Approvals
 
