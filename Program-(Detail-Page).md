@@ -43,26 +43,24 @@ The Program object goes through different stages for the Approval Process - In P
 
 <img width="932" alt="image" src="https://user-images.githubusercontent.com/85743317/211527876-70240671-f709-4032-a929-21af64922e5f.png">
 
-In Process stage - Initially, the Program record stays in 'In Process', the first stage of the approval path. 
-In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. 
+In Process stage - Initially, the Program record stays in 'In Process', the first stage of the approval path. <br/>
+<p align="justify">In Approval - The Users need to click on the Approvals action button to send the Program for Approval. Must add Historical Comment (for traceability purposes) and the Program is sent for Approval. Then the Program will be in the Approval Stage, waiting for RACI members to 'Approve'. </p> <br/>
 Rejected: In Process - If any of the RACI members Reject the approval, then the stage changes to 'Rejected: In Process'. 
 
 ### Add Project
 
-By using this quick action 'Add Project' the users can add a new Project to this Program. The users have to go to the upper right corner (the action buttons) and select, 'Add Project'. Then they will get a pop-up window to add their new project information that should look something like this:
+<p align="justify">By using this quick action 'Add Project' the users can add a new Project to this Program. The users have to go to the upper right corner (the action buttons) and select, 'Add Project'. Then they will get a pop-up window to add their new project information that should look something like this:</p>
 
-![image](https://user-images.githubusercontent.com/85743317/211734714-040fc06b-34e1-4398-a4e1-253964c08ad6.png)
+![Screenshot from 2023-01-11 12-30-07](https://user-images.githubusercontent.com/85743317/211739377-70a453ed-bc0b-46bd-bc75-6dc7c0755474.png)
+![211734844-1b4e45cb-32b5-4db9-addf-a48bdf993a37](https://user-images.githubusercontent.com/85743317/211739410-b41b1d78-00f2-4108-bbef-48acda70f020.png)
+![211734899-21eb17ca-f61a-42d0-8919-febd2861bbc5](https://user-images.githubusercontent.com/85743317/211739436-c991f64a-41e8-43c9-a0bd-248b86cd367f.png)
 
-![image](https://user-images.githubusercontent.com/85743317/211734844-1b4e45cb-32b5-4db9-addf-a48bdf993a37.png)
-
-![image](https://user-images.githubusercontent.com/85743317/211734899-21eb17ca-f61a-42d0-8919-febd2861bbc5.png)
-
-As seen in this window, AMIGO automatically inherits the organization, portfolio and program information.
-The first thing the users will want to do is decide which methodology they want to use for their Project. So, they have to select the Methodology from the lookup field.
+<p align="justify">As seen in this window, AMIGO automatically inherits the organization, portfolio and program information.
+The first thing the users will want to do is decide which methodology they want to use for their Project. So, they have to select the Methodology from the lookup field.</p>
 
 ![Screenshot from 2023-01-11 12-09-41](https://user-images.githubusercontent.com/85743317/211735820-38736b4b-b043-4949-99b2-a6a78bcc4fac.png)
 
-Now the users have to fill out the rest of the project form according to their requirements and enter whatever they want for historical comments, and hit 'Save'. When it will be finished, the project will look something like this:
+<p align="justify">Now the users have to fill out the rest of the project form according to their requirements and enter whatever they want for historical comments and hit 'Save'. When it will be finished, the project will look something like this:</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/211736600-879641b0-c858-4308-a26e-18d1c820616c.png)
 
