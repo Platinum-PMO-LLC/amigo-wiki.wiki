@@ -135,7 +135,7 @@ Associated Organization - Displays the name of the Organization related to which
 
 Portfolio - Displays the name of the Portfolio record.
 
-Current Status - 
+Current Status - This field populates the Current Status of the Program record. It is a formula field, that is, the value of the field changes according to the current status of the Program record. 
 
 Program Details:
 
