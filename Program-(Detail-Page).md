@@ -139,39 +139,42 @@ Current Status - This field populates the Current Status of the Program record. 
 
 Program Details:
 
-Program Name - 
+Program Name - The name of the Program record given, at the time of its creation, is displayed in this Program Name field.
 
-Sensitive Data-
+Sensitive Data- It is a multi-select pick-list field in the Program page layout, in which the users are able to select more than one option to add the sensitive data for their program record as per requirement.
 
-Program Sponsor -
+Program Sponsor - This field displays the name of a person(user) chosen as a program sponsor of this program by the user.
 
-Estimated Duration -
+Estimated Duration - This field populated values on the basis of this calculation, (Target Start Date - Target Completion Date), the number of days between the Target Start Date and Target Completion Date of this program record as selected by the user.
 
-Business Lead - 
+Business Lead - The name of the person/user, selected by the user as the business lead of this program, will be populated in this field.
 
-Target Start Date -
+Target Start Date - Target start date of this program as selected by the user or this program record owner.
 
-Technology Lead - 
+Technology Lead - The name of the person/user, selected by the user as the technology lead of this program, will be populated in this field.
 
-Target Completion Date -
+Target Completion Date - Target completion date of this program as selected by the user or this program record owner.
 
-Program Manager -
+Program Manager - The name of the person/user, selected by the user as the manager of this program, will be populated in this field.
 
-Currency -
+Currency - The user can select the currency from this field based on which they want to set their budget or other expense amounts for this program.
 
-Financial Advisor -
+Financial Advisor - The name of the person/user, selected by the user as the financial advisor of this program, will be populated in this field.
 
-Estimated Budget -
+Estimated Budget - The estimated budget for this program as given by the user(program owner).
 
-Administrator -
+Administrator - The name of the person/user, selected by the user as the administrator of this program, will be populated in this field.
 
-Program Phase -
+Program Phase - It is picklist field in which the user will be able to select the value of this program phase based on its state of phase.
 
-Solution Integrator -
+Solution Integrator - Solution Integrator is custom object/function in AMIGO, which can be selected in this field if any record is created associated to the same Organization of this Program. When the user select this field and save the record, then he/she will be able to navigate to the solution intgrator record through the hyperlink and see that in the Program related list of that record, this program got listed.
 
-Program Condition -
+<img width="227" alt="image" src="https://user-images.githubusercontent.com/85743317/213487635-378b0e8a-d439-4879-803d-a37483bc26de.png">
+<img width="935" alt="image" src="https://user-images.githubusercontent.com/85743317/213487794-714d2fa7-4ad4-4c75-b92a-295bc600ab4a.png">
 
-Allow Single Responsible User -
+Program Condition - This is a picklist field in which the user can select the value based on the condition of this program record.
+
+Allow Single Responsible User - This is a checkbox field which has a feature that acts based on being checked or unchecked. The Raci Chart allows more than one user to be selected as a Res
 
 Allow Single Accountable User -
 
