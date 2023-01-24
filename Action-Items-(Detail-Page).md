@@ -23,9 +23,28 @@ Hyperlink to Project | Child |   |  
 
 ## Available features
 
-### Take Action
-Workflow is slightly different because when an action item is created, we may not know who to assign that action item. But we should know who our coordinator is. Typically speaking, it's going to be the project manager whenever this action came up from. We can give this if we don't know exactly who is going to be resolving this. We could give it to this coordinator. It gives us some options where we may not know all the RACI Chart or the people who are going to be involved with this at the beginning. We allow this to go from initialized to an in coordination status. If you know who the person is, you can go right into result resolution status and assign it directly to the person who will be completing that action. Once they complete that action, it moves to a stage where the person created will review the action item closure and resolve it. If they like it, they close it. If they don't, they reject it. And it goes back to in resolution status. So this is how this approval workflow works.
-We have our coordinator, our owner, and a "sign-off" person already laid out here. So when I wanted to go and send us for approval, it's already in coordination, as you can see. I can go and take the next action. Put in some historical comments. By clicking on sending resolution, we can see the status is down in resolution. What's happened in the background is that the AI messenger has gone out and started sending these micro messages out to all the different individuals who are going to be impacted by this action item. And that concludes our demonstration of action items. The `Take Action` button is for serving the above purpose in AMIGO Action Item.
+## Highlights Panel
+
+<img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/214229139-4c5fb5d9-f77f-4ac6-b330-bfac8447d7c0.png">
+
+### Approvals
+<p align="justify">Workflow is slightly different because when an action item is created, we may not know to who to assign that action item. But we should know who our coordinator is. Typically speaking, it's going to be the project manager whenever this action came up from. We can give this if we don't know exactly who is going to be resolving this. We could give it to this coordinator. It gives us some options where we may not know all the RACI Chart or the people who are going to be involved with this at the beginning. We allow this to go from initialized to an in-coordination status. If you know who the person is, you can go right into the result resolution status and assign it directly to the person who will be completing that action. Once they complete that action, it moves to a stage where the person created will review the action item closure and resolve it. If they like it, they close it. If they don't, they reject it. And it goes back to resolution status. So this is how this approval workflow works.
+We have our coordinator, our owner, and a "sign-off" person already laid out here. So when I wanted to go and send us for approval, it's already in coordination, as you can see. I can go and take the next action. Put in some historical comments. By clicking on sending resolution, we can see the status is down in resolution. What's happened in the background is that the AI messenger has gone out and started sending these micro messages out to all the different individuals who are going to be impacted by this action item. And that concludes our demonstration of action items. The `Approvals` button is for serving the above purpose in AMIGO Action Item.</p>
+
+### Edit
+
+### Delete
+
+## Action Item Tabs
+
+### Related
+
+<img width="617" alt="image" src="https://user-images.githubusercontent.com/85743317/214232453-768da0a2-d387-4610-9fdc-bf6e61dbd2e5.png">
+
+The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts and Historical Comments.
+Notes & Attachments contain the files/attachments that are related to the action item record. The files/attachments that are uploaded through the upload button are displayed here. 
+
+### Details
 
 ## Business Usage
 
