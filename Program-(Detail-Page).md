@@ -174,11 +174,11 @@ Solution Integrator - Solution Integrator is custom object/function in AMIGO, wh
 
 Program Condition - This is a picklist field in which the user can select the value based on the condition of this program record.
 
-Allow Single Responsible User - This is a checkbox field which has a feature that acts based on being checked or unchecked. The Raci Chart allows more than one user to be selected as a Res
+Allow Single Responsible User - This is a checkbox field which has a feature that acts based on being checked or unchecked. The RACI Chart allows more than one user to be selected as a Responsible member, but if this checkbox is checked then only one (or a single) Responsible member will be allowed to be selected.
 
-Allow Single Accountable User -
+Allow Single Accountable User - The RACI Chart also allows more than one user to be selected as an Accountable member, but if this checkbox is checked then only one (or a single) Accountable member will be allowed to be selected.
 
-Program Description - 
+Program Description - This is a textbox where user can add the description about this Program. 
 
 Program Charter:
 
