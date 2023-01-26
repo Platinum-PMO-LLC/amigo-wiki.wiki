@@ -47,9 +47,54 @@ If the user wants to delete a record, they can use this delete button.
 
 <p align="justify">The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts and Historical Comments.
 Notes & Attachments contain the files/attachments that are related to the action item record. The files/attachments that are uploaded through the upload button are displayed here.
-Approval History contains the details of the approval process carried on to the record. It displays the details that when the record were sent
+Approval History contains the details of the approval process carried on to the record. It displays the details that when the record was sent for approval, sent by which user, and the status of the approval.
+The Historical Comments section contains all the historical comments added by the record owner and other users those who edited this record.
 </p>
+
 ### Details
+
+The Details Tab contains detailed information about the Action Item record in the form of fields each containing specific values. Refer to the image below.
+
+<img width="620" alt="image" src="https://user-images.githubusercontent.com/85743317/214774875-dbb3e8bf-6f6a-4c85-aa00-28888348e26d.png">
+
+The Sections of the Details Tab:
+
+* **General Information**
+
+Associated Organization - Displays the name of the Organization related to which the Action has been created, this is a hyperlink.
+Associated Portfolio - Displays the name of the Portfolio record related to which the Action Item has been created, this is also a hyperlink.
+Program - Displays the name of the Program record related to which the Action Item has been created, and contains a hyperlink.
+Associated Project - Displays the name of the associated Project record of the Action Item, and contains a hyperlink.
+Associated Work Package - Displays the name of the associated Work Package of the Project of this Action Item record, and contains a hyperlink.
+
+* **Action Item Details**
+
+* Action Items Name - This field displays the name of the Action Item record.
+
+* Action Item Type - This is a pick-list field where users can selects options of different action item type matching their requirement.
+
+* Action Items Coordinator, Action Items Owner and Action Items Signoff Owner
+
+* Associated Deliverable - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to filled. If there is a deliverable associated to the project of this action item record, then only this asssociated deliverable field populates value. 
+In Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case also the associated deliverable field gets added in the action item record. For knowing about this quick action feature, refer...
+
+* Object
+
+* Meeting Minutes - If there a meeting minutes record associted with the same hierarchy as this action item, then this field populated the record. A meeting minutes contains all the meeting details and actions needed to be done that has been discussed in a meeting, and with the help of this field the users can to associate that with this action item record.
+
+* Due Date - In this field teh due date can be assigned for this record. When this field is edited a calender will be displayed from which the date can be selected.
+
+* Priority - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options.
+
+* Description - This is atext field where any important information and content that describes the significance of this particular action item record can be added.
+
+* **Record Administration**
+
+<p align="justify">This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.</p>
+
+* **Historical Comment Overview**
+
+<p align="justify">This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track.</p>
 
 ## Business Usage
 
