@@ -7,19 +7,14 @@
 
 ## Important Field Dependencies
 
-<html>
-<body>
-<!--StartFragment-->
-
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
-
-<!--EndFragment-->
-</body>
-</html>
+Organization | Any changes in the Organization record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
+Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
+Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
 
 ## Available features
 
@@ -61,32 +56,34 @@ The Sections of the Details Tab:
 
 * **General Information**
 
-Associated Organization - Displays the name of the Organization related to which the Action has been created, this is a hyperlink.
+<p align="justify">Associated Organization - Displays the name of the Organization related to which the Action has been created, this is a hyperlink.
 Associated Portfolio - Displays the name of the Portfolio record related to which the Action Item has been created, this is also a hyperlink.
 Program - Displays the name of the Program record related to which the Action Item has been created, and contains a hyperlink.
 Associated Project - Displays the name of the associated Project record of the Action Item, and contains a hyperlink.
-Associated Work Package - Displays the name of the associated Work Package of the Project of this Action Item record, and contains a hyperlink.
+Associated Work Package - Displays the name of the associated Work Package of the Project of this Action Item record, and contains a hyperlink.</p>
 
 * **Action Item Details**
 
 * Action Items Name - This field displays the name of the Action Item record.
 
-* Action Item Type - This is a pick-list field where users can selects options of different action item type matching their requirement.
+* Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements.
 
-* Action Items Coordinator, Action Items Owner and Action Items Signoff Owner
+* Action Items Coordinator, Action Items Owner and Action Items Signoff Owner -
 
-* Associated Deliverable - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to filled. If there is a deliverable associated to the project of this action item record, then only this asssociated deliverable field populates value. 
-In Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case also the associated deliverable field gets added in the action item record. For knowing about this quick action feature, refer...
+* Associated Deliverable -
+<p align="justify"> The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. 
+In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p>
 
 * Object
 
-* Meeting Minutes - If there a meeting minutes record associted with the same hierarchy as this action item, then this field populated the record. A meeting minutes contains all the meeting details and actions needed to be done that has been discussed in a meeting, and with the help of this field the users can to associate that with this action item record.
+* Meeting Minutes - 
+<p align="justify">If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </p>
 
-* Due Date - In this field teh due date can be assigned for this record. When this field is edited a calender will be displayed from which the date can be selected.
+* Due Date - In this field, the due date can be assigned for this record. When this field is edited a calendar will be displayed from which the date can be selected.
 
 * Priority - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options.
 
-* Description - This is atext field where any important information and content that describes the significance of this particular action item record can be added.
+* Description - This is a text field where any important information and content that describes the significance of this particular action item record can be added.
 
 * **Record Administration**
 
