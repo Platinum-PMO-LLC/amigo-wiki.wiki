@@ -33,7 +33,7 @@ We have our coordinator, our owner, and a "sign-off" person already laid out her
 
 ### Edit
 
-Using this Edit button, the record can be edited to do any kind of changes and modifications. After editing and making the required changes, the users must add some meaningful text in the historical comments section before saving the record, so that they can trace their changes later.
+<p align="justify">Using this Edit button, the record can be edited to do any kind of changes and modifications. After editing and making the required changes, the users must add some meaningful text in the historical comments section before saving the record, so that they can trace their changes later. </p>
 
 ### Delete
 
@@ -45,9 +45,10 @@ If the user wants to delete a record, they can use this delete button.
 
 <img width="617" alt="image" src="https://user-images.githubusercontent.com/85743317/214232453-768da0a2-d387-4610-9fdc-bf6e61dbd2e5.png">
 
-The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts and Historical Comments.
-Notes & Attachments contain the files/attachments that are related to the action item record. The files/attachments that are uploaded through the upload button are displayed here. 
-
+<p align="justify">The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts and Historical Comments.
+Notes & Attachments contain the files/attachments that are related to the action item record. The files/attachments that are uploaded through the upload button are displayed here.
+Approval History contains the details of the approval process carried on to the record. It displays the details that when the record were sent
+</p>
 ### Details
 
 ## Business Usage
