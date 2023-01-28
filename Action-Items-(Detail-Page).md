@@ -68,7 +68,7 @@ Action Items Name - This field displays the name of the Action Item record.
 
 Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements.
 
-Action Items Coordinator, Action Items Owner and Action Items Signoff Owner -
+Action Items Coordinator, Action Items Owner and Action Items Signoff Owner - These three fields are for assigning users to the respected roles of Action Items Coordinator, Owner and Signoff Owner in the action item record.
 
 <p align="justify">Associated Deliverable - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p>
 
