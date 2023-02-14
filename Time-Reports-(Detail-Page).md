@@ -9,7 +9,8 @@
 <p align="justify">Let's see how to create a Time Report in AMIGO. </br>
 At the bottom left corner of the home page (or any other pages) of AMIGO, there is a utility bar present that has - Road Map, My Favourites and Notification Setting. The Road Map contains a search bar and the list of custom objects of AMIGO, as a list arranged in different groups. The user needs to click on the Road Map, and search Time Report in the search bar, or scroll down and find Time Report under the group - Time and Expense. The objects are hyperlinked there, so if the user will click on Time Report then it will be redirected to the object's list view page.</br>
 See the image below</br>
-![Screenshot (570)](https://user-images.githubusercontent.com/85743317/218170626-61e388ec-c472-4a32-a037-53c2b639d780.png)
+
+![image](https://user-images.githubusercontent.com/85743317/218726753-b2b00acd-8b1f-4e3b-af80-7481f6fe155d.png)
 
  </p>
 
