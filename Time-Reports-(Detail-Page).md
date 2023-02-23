@@ -7,10 +7,19 @@
 ## How To Create A Time Report
 
 <p align="justify">Let's see how to create a Time Report in AMIGO. </br>
-At the bottom left corner of the home page (or any other pages) of AMIGO, there is a utility bar present that has - Road Map, My Favourites and Notification Setting. The Road Map contains a search bar and the list of custom objects of AMIGO, as a list arranged in different groups. The user needs to click on the Road Map, and search Time Report in the search bar, or scroll down and find Time Report under the group - Time and Expense. The objects are hyperlinked there, so if the user will click on Time Report then it will be redirected to the object's list view page.</br>
-See the image below</br> </p>
+At the bottom left corner of the home page (or any other pages) of AMIGO, there is a utility bar present that has - Road Map, My Favourites, and Notification Setting. The Road Map contains a search bar and the list of custom objects of AMIGO, as a list arranged in different groups. The user needs to click on the Road Map, and search Time Report in the search bar, or scroll down and find Time Report under the group - Time and Expense. The objects are hyperlinked there, after clicking on Time Report, it will be redirected to the object's list view page.</br>
+See the image below.</br> </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/218726753-b2b00acd-8b1f-4e3b-af80-7481f6fe155d.png)
+
+Let's know about New Time Report Form:
+
+Information
+Time Report No - This is a field where no input from the user is needed, when a new Time Report is created it saves with a unique number which is populated in this field after getting saved.
+Week starting - This is a mandatory field that must be filled.
+
+The user has to fill in the fields (if not all but at least the fields mandatory fields marked with a red asterisk) and click on the Save button to create a Time Report. After saving the Time Report record will look like this:
+
 
 
 ## Available Features
