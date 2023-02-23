@@ -16,7 +16,8 @@ Let's know about New Time Report Form:
 
 Information
 Time Report No - This is a field where no input from the user is needed, when a new Time Report is created it saves with a unique number which is populated in this field after getting saved.
-Week starting - This is a mandatory field that must be filled.
+Week starting - Time Report gets created on the basis of a week, Sunday to Saturday. It is very obvious that Sunday is an off day for every working professional so the work week starts on Monday. In this Week's starting field, the user must select the particular Month, Y
+is a mandatory field that must be filled. 
 
 The user has to fill in the fields (if not all but at least the fields mandatory fields marked with a red asterisk) and click on the Save button to create a Time Report. After saving the Time Report record will look like this:
 
