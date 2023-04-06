@@ -54,36 +54,39 @@ The Historical Comments section contains all the historical comments added by th
 The Details Tab contains detailed information about the Action Item record in the form of fields each containing specific values. Refer to the image below.
 
 <img width="620" alt="image" src="https://user-images.githubusercontent.com/85743317/214774875-dbb3e8bf-6f6a-4c85-aa00-28888348e26d.png">
-
+</br>
 The Sections of the Details Tab:
+<p> General Information</p>
+<p>
+<ul>
+<li><b>Associated Organization</b> - Displays the name of the Organization related to which the Action has been created, this is a hyperlink. </li>
+<li><b>Associated Portfolio</b> - Displays the name of the Portfolio record related to which the Action Item has been created, this is also a hyperlink. </li>
+<li><b>Program</b> - Displays the name of the Program record related to which the Action Item has been created and contains a hyperlink. </li>
+<li><b>Associated Project</b> - Displays the name of the associated Project record of the Action Item and contains a hyperlink. </li>
+<li><b>Associated Work Package</b> - Displays the name of the associated Work Package of the Project of this Action Item record and contains a hyperlink. </li> </ul>
+</p>
 
-* **General Information**
+<p> Action Item Details </p>
+<p>
+<ul>
+<li><b>Action Items Name</b> - This field displays the name of the Action Item record. </li>
 
-<p align="justify">Associated Organization - Displays the name of the Organization related to which the Action has been created, this is a hyperlink.<br/>
-Associated Portfolio - Displays the name of the Portfolio record related to which the Action Item has been created, this is also a hyperlink. <br/>
-Program - Displays the name of the Program record related to which the Action Item has been created, and contains a hyperlink. <br/>
-Associated Project - Displays the name of the associated Project record of the Action Item, and contains a hyperlink. <br/>
-Associated Work Package - Displays the name of the associated Work Package of the Project of this Action Item record, and contains a hyperlink.</p>
+<li><b>Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
 
-* **Action Item Details**
+<li><b>Action Items Coordinator, Action Items Owner and Action Items Signoff Owner - These three fields are for assigning users to the respected roles of Action Items Coordinator, Owner and Signoff Owner in the action item record. </b></li>
 
-Action Items Name - This field displays the name of the Action Item record.
+<li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p></li>
 
-Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements.
+<li><b>Object</b> - </li>
 
-Action Items Coordinator, Action Items Owner and Action Items Signoff Owner - These three fields are for assigning users to the respected roles of Action Items Coordinator, Owner and Signoff Owner in the action item record.
+<li><b>Meeting Minutes</b> - <p align="justify">If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </p> </li>
 
-<p align="justify">Associated Deliverable - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p>
+<li><b>Due Date</b> - In this field, the due date can be assigned for this record. When this field is edited, a calendar will be displayed from which the date can be selected. </li>
 
-Object -
+<li><b>Priority</b> - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options. </li>
 
-<p align="justify">Meeting Minutes - If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </p>
-
-Due Date - In this field, the due date can be assigned for this record. When this field is edited a calendar will be displayed from which the date can be selected.
-
-Priority - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options.
-
-Description - This is a text field where any important information and content that describes the significance of this particular action item record can be added.
+<li><b>Description</b> - This is a text field where any important information and content that describes the significance of this particular action item record can be added. </li>
+</ul></p>
 
 * **Record Administration**
 
