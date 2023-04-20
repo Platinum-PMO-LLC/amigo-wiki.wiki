@@ -71,7 +71,7 @@ The Details Tab contains detailed information about the Action Item record in th
 <p>
 <ul>
 <li><b>Action Items Name</b> - This field displays the name of the Action Item record. </li>
-<li><b>Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
+<li><b>Action Item Type</b> - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
 <li><b>Action Items Coordinator</b> - An Action Item Coordinator has responsibility to ensure that a Action Item is resolved within the Programs Service Level Agreements for the given severity and priority. </li>
 <li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
 <li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
