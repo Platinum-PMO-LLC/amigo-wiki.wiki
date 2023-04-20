@@ -54,9 +54,10 @@ The Historical Comments section contains all the historical comments added by th
 The Details Tab contains detailed information about the Action Item record in the form of fields each containing specific values. Refer to the image below.
 
 <img width="620" alt="image" src="https://user-images.githubusercontent.com/85743317/214774875-dbb3e8bf-6f6a-4c85-aa00-28888348e26d.png">
-</br>
-The Sections of the Details Tab:
-<p> General Information</p>
+
+
+<p><b>The Sections of the Details Tab:</b></p>
+<p> <b>General Information</b></p>
 <p>
 <ul>
 <li><b>Associated Organization</b> - Displays the name of the Organization related to which the Action has been created, this is a hyperlink. </li>
@@ -73,7 +74,9 @@ The Sections of the Details Tab:
 
 <li><b>Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
 
-<li><b>Action Items Coordinator, Action Items Owner and Action Items Signoff Owner - These three fields are for assigning users to the respected roles of Action Items Coordinator, Owner and Signoff Owner in the action item record. </b></li>
+<li><b>Action Items Coordinator</b> - An Action Item Coordinator has responsibility to ensure that a Action Item is resolved within the Programs Service Level Agreements for the given severity and priority. </li>
+<li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
+<li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
 
 <li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p></li>
 
@@ -90,7 +93,7 @@ The Sections of the Details Tab:
 
 * **Record Administration**
 
-<p align="justify">This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.</p>
+<p align="justify"><b>Created by and Last Modified By</b> - This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time.</p>
 
 * **Historical Comment Overview**
 
