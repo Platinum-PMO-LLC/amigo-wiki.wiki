@@ -22,7 +22,8 @@ In AMIGO, to create an Action Item record, the higher level hierarchy must be cr
 ## Available features
 
 ## Highlights Panel
-
+<p align="justify"> The highlights panel is a customizable table of up to four columns at the top of every record page. It helps users see key information at a glance. It can be customized by editing the compact layout in Lightning Experience. Likewise, in the Action Item record page, the highlight panel contains Action Item record name on the left column and the action buttons on the right column. Below the compact layout is attached that contains two fields, current status and auto approval days.
+</p>
 <img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/214229139-4c5fb5d9-f77f-4ac6-b330-bfac8447d7c0.png">
 
 ### Approvals
@@ -30,12 +31,10 @@ In AMIGO, to create an Action Item record, the higher level hierarchy must be cr
 We have our coordinator, our owner, and a "sign-off" person already laid out here. So, when I wanted to go and send us for approval, it's already in coordination, as you can see. I can go and take the next action. Put in some historical comments. By clicking on sending resolution, we can see the status is down in resolution. What's happened in the background is that the AI messenger has gone out and started sending these micro messages out to all the different individuals who are going to be impacted by this action item. And that concludes our demonstration of action items. The `Approvals` button is for serving the above purpose in AMIGO Action Item. </p>
 
 ### Edit
-
 <p align="justify">Using this Edit button, the record can be edited to do any kind of changes and modifications. After editing and making the required changes, the users must add some meaningful text in the historical comments section before saving the record, so that they can trace their changes later. </p>
 
 ### Delete
-
-If the user wants to delete a record, they can use this delete button.
+<p>If the user wants to delete a record, they can use this delete button.</p>
 
 ## Action Item Tabs
 
