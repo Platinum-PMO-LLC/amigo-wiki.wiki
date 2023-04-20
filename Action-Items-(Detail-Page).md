@@ -57,7 +57,7 @@ The Details Tab contains detailed information about the Action Item record in th
 
 
 <p><b>The Sections of the Details Tab:</b></p>
-<p> <b>General Information</b></p>
+<p><h4>General Information</h4></p>
 <p>
 <ul>
 <li><b>Associated Organization</b> - Displays the name of the Organization related to which the Action has been created, this is a hyperlink. </li>
@@ -67,35 +67,27 @@ The Details Tab contains detailed information about the Action Item record in th
 <li><b>Associated Work Package</b> - Displays the name of the associated Work Package of the Project of this Action Item record and contains a hyperlink. </li> </ul>
 </p>
 
-<p> Action Item Details </p>
+<p><h4>Action Item Details</h4></p>
 <p>
 <ul>
 <li><b>Action Items Name</b> - This field displays the name of the Action Item record. </li>
-
 <li><b>Action Item Type - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
-
 <li><b>Action Items Coordinator</b> - An Action Item Coordinator has responsibility to ensure that a Action Item is resolved within the Programs Service Level Agreements for the given severity and priority. </li>
 <li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
 <li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
-
 <li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p></li>
-
 <li><b>Object</b> - </li>
-
 <li align="justify"><b>Meeting Minutes</b> - If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </li>
-
 <li><b>Due Date</b> - In this field, the due date can be assigned for this record. When this field is edited, a calendar will be displayed from which the date can be selected. </li>
-
 <li><b>Priority</b> - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options. </li>
-
 <li><b>Description</b> - This is a text field where any important information and content that describes the significance of this particular action item record can be added. </li>
 </ul></p>
 
-<p><b>Record Administration</b></p>
+<p><h4>Record Administration</h4></p>
 
 <p align="justify"><b>Created by and Last Modified By</b> - This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time. </p>
 
-<p><b>Historical Comment Overview</b></p>
+<p><h4>Historical Comment Overview</h4></p>
 <p align="justify">This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track. </p>
 
 ## Business Usage
