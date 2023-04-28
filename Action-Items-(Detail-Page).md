@@ -27,8 +27,8 @@ In AMIGO, to create an Action Item record, the higher level hierarchy must be cr
 <img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/214229139-4c5fb5d9-f77f-4ac6-b330-bfac8447d7c0.png">
 
 ### Current status
-The current status field in the compact layout of the action item record page displays the stage of the record, in which currently it is present. It is a dynamic field, it updates the stage of the record as per it gets changed.
-The Action Item has different stages of Approval - Initialize, In Coordination, In Resolution, Resolved, and Completed. When the record is created, the current status sets to In Initialize by default, and after the approval actions, the record went through the stages of approval. To know more details about this approval process of action item please refer [to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Action-Items-(Detail-Page)#approvals).
+<p align="justify">The current status field in the compact layout of the action item record page displays the stage of the record, in which currently it is present. It is a dynamic field, it updates the stage of the record as per it gets changed.
+The Action Item has different stages of Approval - Initialize, In Coordination, In Resolution, Resolved, and Completed. When the record is created, the current status sets to In Initialize by default, and after the approval actions, the record went through the stages of approval. To know more details about this approval process of action item please refer [to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Action-Items-(Detail-Page)#approvals).<p align="justify">
 
 ### Approvals
 <p align="justify">Workflow is slightly different because when an action item is created, we may not know to who to assign that action item. But we should know who our coordinator is. Typically speaking, it's going to be the project manager whenever this action came up from. We can give this if we don't know exactly who is going to be resolving this. We could give it to this coordinator. It gives us some options where we may not know all the RACI Chart or the people who are going to be involved with this at the beginning. We allow this to go from initialized to an in-coordination status. If you know who the person is, you can go right into the result resolution status and assign it directly to the person who will be completing that action. Once they complete that action, it moves to a stage where the person created will review the action item closure and resolve it. If they like it, they close it. If they don't, they reject it. And it goes back to resolution status. So, this is how this approval workflow works.
@@ -58,9 +58,10 @@ The Details Tab contains detailed information about the Action Item record in th
 
 <img width="620" alt="image" src="https://user-images.githubusercontent.com/85743317/214774875-dbb3e8bf-6f6a-4c85-aa00-28888348e26d.png">
 
-
-<p><b>The Sections of the Details Tab:</b></p>
-<p><h4>General Information</h4></p>
+<p> </br> </p>
+<p>
+<b>The Sections of the Details Tab:</b></br>
+<h4><u>General Information</u></h4></p>
 <p>
 <ul>
 <li><b>Associated Organization</b> - Displays the name of the Organization related to which the Action has been created, this is a hyperlink. </li>
@@ -70,7 +71,7 @@ The Details Tab contains detailed information about the Action Item record in th
 <li><b>Associated Work Package</b> - Displays the name of the associated Work Package of the Project of this Action Item record and contains a hyperlink. </li> </ul>
 </p>
 
-<p><h4>Action Item Details</h4></p>
+<p><h4><u>Action Item Details</u></h4></p>
 <p>
 <ul>
 <li><b>Action Items Name</b> - This field displays the name of the Action Item record. </li>
@@ -79,18 +80,18 @@ The Details Tab contains detailed information about the Action Item record in th
 <li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
 <li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
 <li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p></li>
-<li><b>Object</b> - </li>
+<li><b>Object</b> - This field populates the record name of Object(another custom object in AMIGO). To populate a value in this field, there must be an existing (or newly created by the user) Object record that is created under the same hierarchy of this particular action item, that also must be associated with the related Deliverable (parent object record of the associated work package record of the action item) record of this action item.</li>
 <li align="justify"><b>Meeting Minutes</b> - If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </li>
 <li><b>Due Date</b> - In this field, the due date can be assigned for this record. When this field is edited, a calendar will be displayed from which the date can be selected. </li>
 <li><b>Priority</b> - This is a pick-list field, having options High, Medium, and Low. The users can set this field value according to the priority by choosing from these options. </li>
 <li><b>Description</b> - This is a text field where any important information and content that describes the significance of this particular action item record can be added. </li>
 </ul></p>
 
-<p><h4>Record Administration</h4></p>
+<p><h4><u>Record Administration</u></h4></p>
 
 <p align="justify"><b>Created by and Last Modified By</b> - This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time. </p>
 
-<p><h4>Historical Comment Overview</h4></p>
+<p><h4><u>Historical Comment Overview</u></h4></p>
 <p align="justify">This section contains three columns/fields - Created Date, Created By, and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in the future the changes could be kept on track. </p>
 
 ## Business Usage
