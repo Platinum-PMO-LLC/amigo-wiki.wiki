@@ -9,12 +9,12 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
-Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
-Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have the access to the particular Portfolio | [Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
+Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
+Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
 ## How to create an Action Item in AMIGO
 
 In AMIGO, to create an Action Item record, the higher level hierarchy must be created first. That means the user must create Organization, Portfolio, Program, Project, Deliverable, and Work Packages, associating each other like a hierarchy. 
@@ -22,13 +22,16 @@ In AMIGO, to create an Action Item record, the higher level hierarchy must be cr
 ## Available features
 
 ## Highlights Panel
-<p align="justify"> The highlights panel is a customizable table of up to four columns at the top of every record page. It helps users see key information at a glance. It can be customized by editing the compact layout in Lightning Experience. Likewise, in the Action Item record page, the highlight panel contains Action Item record name on the left column and the action buttons on the right column. Below the compact layout is attached that contains two fields, current status and auto approval days.
+<p align="justify"> The highlights panel is a customizable table of up to four columns at the top of every record page. It helps users see key information at a glance. It can be customized by editing the compact layout in Lightning Experience. Likewise, on the Action Item record page, the highlight panel contains the object's (here it is the Action Item object) name and the particular object's record name on the left column and the action buttons on the right column. Below the compact layout is attached that contains two fields, current status and auto-approval days.
 </p>
 <img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/214229139-4c5fb5d9-f77f-4ac6-b330-bfac8447d7c0.png">
 
+### Current status
+The current status field in the compact layout of the action item record page displays the stage of the record, in which currently it is present. It is a dynamic field, it updates the stage of the record as per it gets changed.
+
 ### Approvals
 <p align="justify">Workflow is slightly different because when an action item is created, we may not know to who to assign that action item. But we should know who our coordinator is. Typically speaking, it's going to be the project manager whenever this action came up from. We can give this if we don't know exactly who is going to be resolving this. We could give it to this coordinator. It gives us some options where we may not know all the RACI Chart or the people who are going to be involved with this at the beginning. We allow this to go from initialized to an in-coordination status. If you know who the person is, you can go right into the result resolution status and assign it directly to the person who will be completing that action. Once they complete that action, it moves to a stage where the person created will review the action item closure and resolve it. If they like it, they close it. If they don't, they reject it. And it goes back to resolution status. So, this is how this approval workflow works.
-We have our coordinator, our owner, and a "sign-off" person already laid out here. So, when I wanted to go and send us for approval, it's already in coordination, as you can see. I can go and take the next action. Put in some historical comments. By clicking on sending resolution, we can see the status is down in resolution. What's happened in the background is that the AI messenger has gone out and started sending these micro messages out to all the different individuals who are going to be impacted by this action item. And that concludes our demonstration of action items. The `Approvals` button is for serving the above purpose in AMIGO Action Item. </p>
+We have our coordinator, our owner, and a "sign-off" person already laid out here. So, when I wanted to go and send us for approval, it's already in coordination, as you can see. Go and take the next action. Put in some historical comments. By clicking on sending resolution, we can see the status is down in resolution. What's happened in the background is that the AI messenger has gone out and started sending these micro messages out to all the different individuals who are going to be impacted by this action item. And that concludes our demonstration of action items. The `Approvals` button is for serving the above purpose in AMIGO Action Item. </p>
 
 ### Edit
 <p align="justify">Using this Edit button, the record can be edited to do any kind of changes and modifications. After editing and making the required changes, the users must add some meaningful text in the historical comments section before saving the record, so that they can trace their changes later. </p>
@@ -42,7 +45,7 @@ We have our coordinator, our owner, and a "sign-off" person already laid out her
 
 <img width="617" alt="image" src="https://user-images.githubusercontent.com/85743317/214232453-768da0a2-d387-4610-9fdc-bf6e61dbd2e5.png">
 
-<p align="justify">The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts and Historical Comments.
+<p align="justify">The Related Tab always contains some information that is related to the object record. This tab of Action Item contains - Notes & Attachments, Approval History, RACI Charts, and Historical Comments.
 Notes & Attachments contain the files/attachments that are related to the action item record. The files/attachments that are uploaded through the upload button are displayed here.
 Approval History contains the details of the approval process carried on to the record. It displays the details that when the record was sent for approval, sent by which user, and the status of the approval.
 The Historical Comments section contains all the historical comments added by the record owner and other users those who edited this record.
@@ -71,14 +74,14 @@ The Details Tab contains detailed information about the Action Item record in th
 <ul>
 <li><b>Action Items Name</b> - This field displays the name of the Action Item record. </li>
 <li><b>Action Item Type</b> - This is a pick-list field where users can select options of different action item types matching their requirements. </b></li>
-<li><b>Action Items Coordinator</b> - An Action Item Coordinator has responsibility to ensure that a Action Item is resolved within the Programs Service Level Agreements for the given severity and priority. </li>
+<li><b>Action Items Coordinator</b> - An Action Item Coordinator has the responsibility to ensure that an Action Item is resolved within the Program's Service Level Agreements for the given severity and priority. </li>
 <li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
 <li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
 <li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. For knowing about this quick action feature, refer to... </p></li>
 <li><b>Object</b> - </li>
 <li align="justify"><b>Meeting Minutes</b> - If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </li>
 <li><b>Due Date</b> - In this field, the due date can be assigned for this record. When this field is edited, a calendar will be displayed from which the date can be selected. </li>
-<li><b>Priority</b> - This is a pick-list field, having options High, Medium and Low. The users can set this field value according to the priority by choosing from these options. </li>
+<li><b>Priority</b> - This is a pick-list field, having options High, Medium, and Low. The users can set this field value according to the priority by choosing from these options. </li>
 <li><b>Description</b> - This is a text field where any important information and content that describes the significance of this particular action item record can be added. </li>
 </ul></p>
 
@@ -87,7 +90,7 @@ The Details Tab contains detailed information about the Action Item record in th
 <p align="justify"><b>Created by and Last Modified By</b> - This section consists of two fields, Created by and Last Modified By. Created By displays the name of the Owner or who created the record along with the Creation Date & Time. The Last Modified Date displays the name of the User (can be any other user other than the owner) who did any kind of changes or modification in the record along with the modification Date and Time. </p>
 
 <p><h4>Historical Comment Overview</h4></p>
-<p align="justify">This section contains three columns/fields - Created Date, Created By and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in future the changes could be kept on track. </p>
+<p align="justify">This section contains three columns/fields - Created Date, Created By, and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in the future the changes could be kept on track. </p>
 
 ## Business Usage
 
