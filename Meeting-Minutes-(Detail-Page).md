@@ -1,8 +1,9 @@
 # Introduction
+<p align="justify">From our AMIGO platform diagram, meeting minutes are part of our governing processes and we do this as part of our integrated care because this gives us allows us to document and govern all the different meetings that are going on and all the content that's being shared from those meeting minutes and kind of knowing exactly what's coming out of those meetings that everyone is having. So meeting minutes are written or recorded documentation that is used to inform attendees and non-attendees about what was discussed or what happened during a meeting. And we use the AMIGO meeting minutes functionality to capture all that meeting documentation, key decisions, action items, risks, and everything else that is collected and maintained.</p>
 
 ## Key Relationship
 
-![MeetingMinutes](https://user-images.githubusercontent.com/85743317/171418918-2e36d6d7-47dd-4325-9ef4-256cd4f67721.jpeg)
+![Meeting_Minutes](https://user-images.githubusercontent.com/85743317/235285763-8a27f16d-60d6-4623-93cb-a573a5d50d64.jpeg)
 
 ## Important Field Dependencies
 
@@ -12,9 +13,10 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
+Organization | Any changes in the Organization record will be updated in this Meeting Minutes | The users Invited in the Organization record will have access to the particular Meeting Minutes | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in this Meeting Minutes | The users Invited in the Portfolio record will have access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in this Meeting Minutes | The users Invited in the Program record will have access to the particular Meeting Minutes | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in this Meeting Minutes | The users Invited in the associated parent objects - Organization, Portfolio, and Program, of this Project record, will have access to the particular Meeting Minutes | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 
 <!--EndFragment-->
 </body>
