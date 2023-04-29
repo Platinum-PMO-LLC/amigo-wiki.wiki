@@ -49,6 +49,37 @@ Project | Any changes in the Project record will be updated in this Meeting Minu
 
 ### Delete
 
+## Meeting Minutes Tabs
+
+### Details
+
+### Attendees And Absentees
+
+<p align="justify">The Attendees And Absentees quick action provides functionality in Meeting Minutes where they could put in that this person attended and put in the names of the people who actually attended and those who were absent and helped document them there.
+To perform this action, the user needs to click on the button Attendees and Absentees, which will open a modal from where the attendees and absentees can be selected and saved. When the modal shows up, it displays the Attendee's form at first, and then the Absentees form. The form contains a search bar at the top where the users can type and search for those persons they are looking for, else, they can find them in the underneath section where there is a list of users with a label Name, that has a checkbox next to each user names. 
+
+</p>
+
+<img width="863" alt="image" src="https://user-images.githubusercontent.com/85743317/235289563-a6430e57-7752-44b3-8d73-ccb4cc3584d7.png">
+
+<img width="856" alt="image" src="https://user-images.githubusercontent.com/85743317/235289591-729e520d-dc93-47f1-bffa-e82de9163a65.png">
+
+<img width="858" alt="image" src="https://user-images.githubusercontent.com/85743317/235289624-a509201d-6e62-4d6a-abb8-106adafb7b48.png">
+
+### Action Items
+
+### Issue Logs
+
+### Key Decisions
+
+### Risk Register
+
+### Notes & Attachments
+
+### Insights and Accelerators
+
+### Related
+
 ## Business Usage
 
 ## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness)
