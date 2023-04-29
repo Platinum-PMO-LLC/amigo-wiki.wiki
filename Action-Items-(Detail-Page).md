@@ -15,6 +15,7 @@ Program | Any changes in the Program record will be updated in this Action Item 
 Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
 Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
 Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
+
 ## How to create an Action Item in AMIGO
 
 In AMIGO, to create an Action Item record, the higher level hierarchy must be created first. That means the user must create Organization, Portfolio, Program, Project, Deliverable, and Work Packages, associating each other like a hierarchy. 
