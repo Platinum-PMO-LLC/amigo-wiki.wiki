@@ -22,17 +22,32 @@ Project | Any changes in the Project record will be updated in this Meeting Minu
 </body>
 </html>
 
+## How to create an Action Item in AMIGO
+
 ## Available features
+
+## Highlights Panel
+<p align="justify"> The highlights panel is a customizable table of up to four columns at the top of every record page. It helps users see key information at a glance. It can be customized by editing the compact layout in Lightning Experience. Likewise, on the Meeting record page, the highlights panel contains the object's (here it is the Meeting Minutes object) name, the particular object's record name on the left column, and the action buttons on the right column.</p>
+
+![Screenshot (49)](https://user-images.githubusercontent.com/85743317/235287694-f66348ff-f527-45a1-b49f-276d9aefa9c2.png)
 
 ### Add Attendees and Absentees
 
+### Send Meeting Minutes
+
 ### Add Action Item
 
-### Add Key Decision
+### Add Key Decisions
+
+### Add Issue Log
 
 ### Add Risk Register
 
-### Add Issue Log
+### Generate PDF
+
+### Edit
+
+### Delete
 
 ## Business Usage
 
