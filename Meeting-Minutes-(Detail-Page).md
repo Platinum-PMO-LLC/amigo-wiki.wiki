@@ -32,6 +32,8 @@ Project | Any changes in the Project record will be updated in this Meeting Minu
 ![Screenshot (49)](https://user-images.githubusercontent.com/85743317/235287694-f66348ff-f527-45a1-b49f-276d9aefa9c2.png)
 
 ### Add Attendees and Absentees
+<p align="justify"> Attendees are the individuals who participated in the meeting and should review the minutes to ensure that they accurately reflect the discussions, decisions, and action items. Absentees are individuals who were unable to attend the meeting and can use the minutes to stay informed about the topics discussed and decisions made. 
+The quick action button Add Attendees and Absentees let users add the attendees and absentees of their meetings. After clicking this button a form opens, which contains a list of users from their organization. </p>
 
 ### Send Meeting Minutes
 
