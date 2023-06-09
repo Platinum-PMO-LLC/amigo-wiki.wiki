@@ -32,8 +32,18 @@ Project | Any changes in the Project record will be updated in this Meeting Minu
 ![Screenshot (49)](https://user-images.githubusercontent.com/85743317/235287694-f66348ff-f527-45a1-b49f-276d9aefa9c2.png)
 
 ### Add Attendees and Absentees
-<p align="justify"> Attendees are the individuals who participated in the meeting and should review the minutes to ensure that they accurately reflect the discussions, decisions, and action items. Absentees are individuals who were unable to attend the meeting and can use the minutes to stay informed about the topics discussed and decisions made. 
+<p align="justify"> Attendees are the individuals who participated in the meeting and should review the minutes to ensure that they accurately reflect the discussions, decisions, and action items. Unlikely, Absentees are individuals who were unable to attend the meeting and can use the minutes to stay informed about the topics discussed and decisions made. 
 The quick action button Add Attendees and Absentees let users add the attendees and absentees of their meetings. After clicking this button a form opens, which contains a list of users from their organization. </p>
+See the below images for a better understanding -
+
+<img width="863" alt="image" src="https://user-images.githubusercontent.com/85743317/235289563-a6430e57-7752-44b3-8d73-ccb4cc3584d7.png">
+
+<img width="856" alt="image" src="https://user-images.githubusercontent.com/85743317/235289591-729e520d-dc93-47f1-bffa-e82de9163a65.png">
+
+<img width="858" alt="image" src="https://user-images.githubusercontent.com/85743317/235289624-a509201d-6e62-4d6a-abb8-106adafb7b48.png">
+
+<p align="justify">First, the form indicates the place where the Attendees can be added by selecting the checkboxes from the Available Users section, and by doing that the users get placed under the Selected Users section. Then the users must click the Next button to get the place for selecting Absentees and again click Next to see the overview. After confirmation by seeing the overview of the selected users, it can be saved by hitting the Save button below. A success toast message will appear.</p>
+
 
 ### Send Meeting Minutes
 
@@ -56,17 +66,8 @@ The quick action button Add Attendees and Absentees let users add the attendees 
 ### Details
 
 ### Attendees And Absentees
+Here in this tab, the users will be able to see the overview of the Attendees And Absentees of the meeting which were added by them. To know how to add them, please [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Meeting-Minutes-%28Detail-Page%29/_edit#add-attendees-and-absentees).
 
-<p align="justify">The Attendees And Absentees quick action provides functionality in Meeting Minutes where they could put in that this person attended and put in the names of the people who actually attended and those who were absent and helped document them there.
-To perform this action, the user needs to click on the button Attendees and Absentees, which will open a modal from where the attendees and absentees can be selected and saved. When the modal shows up, it displays the Attendee's form at first, and then the Absentees form. The form contains a search bar at the top where the users can type and search for those persons they are looking for, else, they can find them in the underneath section where there is a list of users with a label Name, that has a checkbox next to each user names. 
-
-</p>
-
-<img width="863" alt="image" src="https://user-images.githubusercontent.com/85743317/235289563-a6430e57-7752-44b3-8d73-ccb4cc3584d7.png">
-
-<img width="856" alt="image" src="https://user-images.githubusercontent.com/85743317/235289591-729e520d-dc93-47f1-bffa-e82de9163a65.png">
-
-<img width="858" alt="image" src="https://user-images.githubusercontent.com/85743317/235289624-a509201d-6e62-4d6a-abb8-106adafb7b48.png">
 
 ### Action Items
 
