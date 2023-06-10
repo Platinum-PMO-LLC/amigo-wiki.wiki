@@ -44,10 +44,20 @@ See the below images for a better understanding -
 
 <p align="justify">First, the form indicates the place where the Attendees can be added by selecting the checkboxes from the Available Users section, and by doing that the users get placed under the Selected Users section. Then the users must click the Next button to get the place for selecting Absentees and again click Next to see the overview. After confirmation by seeing the overview of the selected users, it can be saved by hitting the Save button below. A success toast message will appear.</p>
 
-
 ### Send Meeting Minutes
 
 ### Add Action Item
+
+The Add Action Item action button is used o create an Action Item record associated with this particular Meeting Minutes record. After clicking the button, a form will show up like the below image, which contains two buttons - Add Existing buttons and Add New Action. Both these two buttons have different user interfaces and different functions.
+
+![Screenshot (116)](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/f196898e-00a2-412e-8774-8fbdd17ffeaa)
+
+The Add Existing Action allows us to add the Action Item records that are already existing and are created under the same Organization, Portfolio, Program and Project like this particular Meeting Minutes. When the button is selected, a form appears that shows the available action item/s. The users must select the record/s as per their wish, add a historical comment and save it. 
+
+![Screenshot (117)](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/ee243d68-73d0-453e-a316-5c548116ec47)
+
+If there are no existing Action Item records in the org, then the available Action Item will be blank and users will need to choose the other button which is Create New Action. The create new action button will display a form that contains all the fields which are required to create a new Action Item record. Here in this form, the Organization, Portfolio, Program and Project fields will be automatically inherited by AMIGO. The users have to select the Deliverable and Work Package from there, fill in the other fields, at least the fields marked as required and then save it.
+Note: If there is no record for Deliverable and Work Package with the same hierarchy, then the users must create them and then only they will be able to fill those two fields since they are required fields for creating an Action Item. To know how to create a Deliverable and Work Package in AMIGO, please [Click here for Deliverable](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page)), and [Click here for Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page)).
 
 ### Add Key Decisions
 
