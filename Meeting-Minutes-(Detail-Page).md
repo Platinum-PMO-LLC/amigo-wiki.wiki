@@ -111,7 +111,11 @@ To know how to create a Deliverable and Work Package in AMIGO, please [Click her
 
 ### Edit
 
+<p align="justify">Using this Edit button, the record can be edited to do any kind of changes and modifications. After editing and making the required changes, the users must add some meaningful text in the historical comments section before saving the record, so that they can trace their changes later.</p>
+
 ### Delete
+
+If the user wants to delete a record, they can use this delete button.
 
 ## Meeting Minutes Tabs
 
