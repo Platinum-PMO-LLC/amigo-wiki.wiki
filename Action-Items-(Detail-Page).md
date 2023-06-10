@@ -1,3 +1,19 @@
+- [Introduction](#introduction)
+  * [Key Relationship](#key-relationship)
+  * [Important Field Dependencies](#important-field-dependencies)
+  * [How to create an Action Item in AMIGO](#how-to-create-an-action-item-in-amigo)
+  * [Available features](#available-features)
+  * [Highlights Panel](#highlights-panel)
+    + [Current status](#current-status)
+    + [Approvals](#approvals)
+    + [Edit](#edit)
+    + [Delete](#delete)
+  * [Action Item Tabs](#action-item-tabs)
+    + [Related](#related)
+    + [Details](#details)
+  * [Business Usage](#business-usage)
+  * [References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
+
 # Introduction
 <p align="justify">We can navigate Action Items from the Road Map. We go into our governance section, and here are our action items. We can click on a brand new one to kind of show you the type of information that will be on an action item. We're going to have our general information, the organization, the portfolio, the program, and the project. You put your action name, the type of action that it is, and the coordinator. If you don't need a coordinator and know who will own it, you can go right through to the action item owner and then the person who's going to sign off. So, if you don't know these two individuals, I would give it to the coordinator and have the coordinator figure it out. You want to put the associated deliverable. If there are any meeting minutes where this action item came from, you can put that in there and then the due date. And then you put a description of what that action item is in a historical comment. </p>
 
