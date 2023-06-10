@@ -79,6 +79,20 @@ To know how to create a Deliverable and Work Package in AMIGO, please [Click her
 
 ### Add Issue Log
 
+<p align="justify">The Add Issue Log button contains the feature by which a Key Decision object record can be created associated with this particular Meeting Minutes record. After clicking the button, a form will show up like the below image, which contains two buttons - Add Existing Issue and Create New Issue. These two buttons have different user interfaces and a little different purpose.</p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/f43d17c4-e3a7-42d7-99af-30e8e6fd89ad)
+
+<p align="justify">The Add Existing Issue will allow adding the Issue Log records that are already existing and are created under the same Organization, Portfolio and Program as this particular Meeting Minutes. When the button is clicked, a form appears that shows the available Issue Log record/s. The users must select the record/s as per their wish, add a historical comment and save it.</p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/11878474-65d0-4757-9094-a6b1b52078cb)
+
+<p align="justify">If there are no existing Issue Log record/s in the org, then the available Name list under Available Issue Log will be blank and users will need to choose the other button which is Create New Issue. The Create new issue button will display a form that contains all the fields which are required to create a new Issue Log record. The Organization, Portfolio and Program fields will be automatically inherited by AMIGO. The users have to fill in the other fields, at least the fields marked as required and then save it. </p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b068446c-b0f0-4ac5-a875-91f17d92173c)
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/11dccee1-0c76-4efa-b9e4-49763a3993fb)
+
 ### Add Risk Register
 
 ### Generate PDF
