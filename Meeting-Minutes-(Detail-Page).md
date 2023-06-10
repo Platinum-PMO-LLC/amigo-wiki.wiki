@@ -95,6 +95,18 @@ To know how to create a Deliverable and Work Package in AMIGO, please [Click her
 
 ### Add Risk Register
 
+<p align="justify">Using the Add Risk Register button, a Key Decision object record can be created associated with this particular Meeting Minutes record. After clicking the button, a form will show up like the below image, which contains two buttons - Add Existing Risk and Create New Risk. These two buttons have different user interfaces and a little different purpose.</p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/fab5abce-339f-4d1c-a390-b1728eebcdfc)
+
+<p align="justify">The Add Existing Risk will allow adding the Risk Register records that are already existing and are created under the same Organization, Portfolio and Program as this particular Meeting Minutes. When the button is clicked, a form appears that shows the available Risk Register record/s. The users must select the record/s as per their wish, add a historical comment and save it.</p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/3ecc2926-3a6c-4d33-8f15-f376bcc7851c)
+
+<p align="justify">If there are no existing Risk Register record/s in the org, then the available Name list under Available Risk Register will be blank and users will need to choose the other button which is Create New Issue. The Create new risk button will display a form that contains all the fields which are required to create a new Risk Register record. The Organization, Portfolio and Program fields will be automatically inherited by AMIGO. The users have to fill in the other fields, at least the fields marked as required and then save it. </p>
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/d15bae43-2a1e-4bea-8cd2-018ebf7e675c)
+
 ### Generate PDF
 
 ### Edit
