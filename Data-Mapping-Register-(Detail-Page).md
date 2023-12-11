@@ -31,10 +31,34 @@ Data Field | Any changes in the Data Field record will be updated in the Data Ma
 
 ## Available features
 
+## Highlights Panel
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/3befd07a-30b9-4d4b-9685-d9e52dc6cdf9)
+
 ### Add New Rule
 
-### Data Mapping Rules
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/3557b6d9-e9d0-4676-a475-3789fd83a369)
 
-## Business Usage
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/e20a4ec9-15d6-466e-a0d7-7588315e39a3)
+
+### Edit
+
+The Edit button allows the users to modify the record.
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b46a664e-6131-4c03-be97-b86782daa367)
+
+### Delete
+
+The delete button allows the users to delete the record.
+
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/91050b1d-1fe3-44df-8900-eeb5f8bd0584)
+
+## Compact Layout
+
+### Current Status
+
+### Auto Approval Days
+
+### Remaining Days Email
 
 ## References - [Data](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
