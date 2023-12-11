@@ -15,9 +15,15 @@ Now, a data mapping register is some special functionality that is used to creat
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Hyperlink to Portfolio | Parent |   |  
-Hyperlink to Project | Child |   |  
-  |   |   |  
+Organization | Any changes in the Organization record will be updated in Deliverable | The users invited to the Organization record will have access to the particular Data Mapping Register | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in the Data Mapping Register | The users Invited in the associated Organization and Portfolio will have access to the particular Data Mapping Register | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Project](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
+Deliverable | Any changes in the Deliverable record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Deliverable](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
+Work Package | Any changes in the Work Package record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Work Package](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
+System | Any changes in the System record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [System](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Systems-(Detail-Page))
+Data Table | Any changes in the Data Table record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Data Table](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Tables-(Detail-Page))
+Data Field | Any changes in the Data Field record will be updated in the Data Mapping Register | The users invited to the associated Organization, Portfolio and Program record will have access to the particular Data Mapping Register | [Data Field](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Fields-(Detail-Page))
 
 <!--EndFragment-->
 </body>
