@@ -12,6 +12,7 @@
 * [Testing](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Testing)
 * [Operation Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness)
 * [Time And Expense](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-and-Expense)
+* [RACI Chart](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/RACI-Chart)
 * [Report and Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Report-and-Dashboard)
 * [AMIGO Planner (Optional)](https://amigo.my.salesforce.com)
 ##
