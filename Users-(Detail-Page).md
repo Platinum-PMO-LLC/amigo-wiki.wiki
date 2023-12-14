@@ -6,10 +6,28 @@
 <p><b>In AMIGO there are four user Profiles:</b></p>
 <ul> 
 <li align="justify"><b>System Administrator (Already exists upon installation)</b> - Administrative users have access to all objects and can view edit modify delete any or all objects. Please note that Administrative Users can overrule the business rules and restrictions/validations set in the code. So, users need to be extra careful while performing operations as an administrator.</li>
-<li align="justify"><b>Organization Level User</b> - Organization level users have visibility and access rights for (one or more) Organization objects and their underlining objects. However, users who belong to one organization, cannot access another organization or the underlying objects of that organization.</li>
+<li align="justify"><b>Organization Level User</b> - Organization-level users have visibility and access rights for (one or more) Organization objects and their underlining objects. However, users who belong to one organization, cannot access another organization or the underlying objects of that organization.</li>
 <li align="justify"><b>Portfolio Level User</b> - Portfolio level users have visibility and access rights for (one or more) Portfolio objects and their underlining objects. However, the user belongs to one Portfolio, and cannot access another Portfolio or underlying objects of that Portfolio.</li>
 <li align="justify"><b>Program Level User</b> - Program level users have visibility and access rights for (one or more) Program objects and their underlining objects. However, users who belong to one Program, cannot access another Program or underlying objects of that Program. </li>
 </ul>
+
+## Create Profiles
+* From Setup enter Profiles in the Quick Find box and select Profiles.
+* From the list of Profiles, find Standard User.
+* Click Clone.
+* For Profile Name, enter Portfolio Level User (For example).
+* Click Save.
+* While still on the Portfolio Level User profile page, then click Edit.
+* Scroll down to Custom Object Permissions and change the Basic Access for each object to reflect the table below, provided by the list.
+
+## Add users
+* From Setup, enter Users in the Quick Find box, then select Users.
+* Click New User to add a single user or click Add Multiple Users to add up to 10 users at a time.
+* Enter each user's name, email address, and a unique username in the form of an email address. By default, the username is the same as the email address, but you can overwrite this.
+* Select the user license you want to associate with the users you create (the license determines which profiles are available for each user).
+* Select a Profile.
+* Select Generate passwords and notify users via email to email a login name and temporary password to each new user.
+* Click Save.
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
 
