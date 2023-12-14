@@ -29,7 +29,31 @@
 * Select Generate passwords and notify users via email to email a login name and temporary password to each new user.
 * Click Save.
 
-## Records Visibility for different level users:
+## Records Visibility for different level users
+<p align="justify"><b>1. Organization Level User:</b>Organization level users have visibility and access rights for (one or more) Organization objects and their underlining objects. However, users who belong to one organization, cannot access another organization or the underlying objects of that organization.</p>
+<p align="justify">To assign a user to organization level access you need to add the user to the Organization using the Organization User Associations functionality. The Steps are given below:</p>
+<ul>
+<li align="justify">Create a new organization record or open an existing Organization record.</li>
+<li align="justify">Click on the Invite User button in the Page layout.</li>
+<li align="justify">After clicking on the Invite User button a modal will be opened. Select one or more users from the dropdown lists of Organization level users.</li>
+<li align="justify">Click Save. <br>After the record is saved the added user (or Users) gets the permissions of the Organization level user means he/she gets the visibility and access rights for (one or more) Organization objects and its underlining objects.</li>
+</ul>
+<p align="justify"><b>2. Portfolio Level User:</b>Portfolio level users have visibility and access rights for (one or more) Portfolio objects and their underlining objects. However, the user who belongs to one Portfolio, cannot access another Portfolio or underlying objects of that Portfolio.</p>
+<p align="justify">To assign a user to Portfolio level access you need to add the user to the Portfolio record using Portfolio User Associations functionality. The Steps are given below:</p>
+<ul>
+<li align="justify">Create a new Portfolio record or open an existing Portfolio record.</li>
+<li align="justify">Click on the Invite User button in the Page layout.</li>
+<li align="justify">After clicking on the Invite User button a modal will be opened. Select one or more users from the dropdown lists of Portfolio level users.</li>
+<li align="justify">Click Save. <br>After the record is saved the added user (or Users) gets the permissions of the Portfolio level user, which means he/she gets the visibility and access rights for (one or more) Portfolio object and its underlining objects.</li>
+</ul>
+<p align="justify"><b>3. Program Level User:</b>Program level users have visibility and access rights for (one or more) Program objects and their underlining objects. However, if the user belongs to one Program, they cannot access another Program or the underlying objects of that Program.</p>
+<p align="justify">To assign a user to Portfolio level access you need to add the user to the Portfolio record using Program User Associations functionality. The Steps are given below:</p>
+<ul>
+<li align="justify">Create a new Program record or open an existing Program record.</li>
+<li align="justify">Click on the Invite User button in Page layout.</li>
+<li align="justify">After clicking on the Invite User button a modal will be opened. Select one or more users from the dropdown lists of Program level users.</li>
+<li align="justify">Click Save. <br>After the record is saved the added user (or Users) gets the permissions of the Program level user, which means he/she gets the visibility and access rights for (one or more) Program object and its underlining objects.</li>
+</ul>
 
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
