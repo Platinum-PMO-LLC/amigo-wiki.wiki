@@ -29,5 +29,8 @@
 * Select Generate passwords and notify users via email to email a login name and temporary password to each new user.
 * Click Save.
 
+## Records Visibility for different level users:
+
+
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
 
