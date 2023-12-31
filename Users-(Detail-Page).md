@@ -60,7 +60,7 @@
 The sensitive data flag is set in the user profile by the administrator. Once the user has sensitive data flag(s) set (s)he will be able to access & create records with matching sensitive data flag. Once a sensitive data flag is associated with a record the users with a matching flag will be able to access that record and its underlining records (when created).</p>
 <p align="justify">Sensitive data types are a configurable component in AMIGO. There are three standard types of sensitive data flags currently established in Platinum PMO AMIGO base product:</p>
 <ul>
-<li align="justify"><b>HR sensitive data flag:</b>HR Sensitive data flags may be used to mark records which contain employee confidential information like payroll data. These are to be accessed by authorised persons from the HR department or designated Project/Program Managers.</li>
+<li align="justify"><b>HR sensitive data flag:</b>HR Sensitive data flags may be used to mark records which contain employee confidential information like payroll data. These are to be accessed by authorized persons from the HR department or designated Project/Program Managers.</li>
 <li align="justify"><b>Finance sensitive data flag:</b>Finance Sensitive Data flags records as sensitive from the financial accounting perspective.</li>
 <li align="justify"><b>Government sensitive data flag:</b>Government Sensitive data is for records related to Policies or Compliance Reporting purposes.<br>
 You can choose a sensitive data flag using the below steps:<br>
