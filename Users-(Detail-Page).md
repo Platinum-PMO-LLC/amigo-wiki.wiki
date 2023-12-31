@@ -72,9 +72,9 @@ You can choose a sensitive data flag using the below steps:<br>
 </ul>
 
 ## Illustrations of Record Access by Users:
-### Case A. When a program does not have any sensitive data set:
+<h3> Case A. When a program does not have any sensitive data set: </h3>
 <p align="justify">In the illustration (see above) the cells are colour-coded based on the visibility to different levels of users. The administrator can Create, Read, Update and Delete (CRUD) for any record, which is highlighted by the purple rectangle. An Org Level User can view records created under the particular org. But if another org exists in the same installation, then this user will not be able to CRUD records belonging to that other org. In the illustration, User 2 is created as a Portfolio level user under Org A and hence (s)he cannot CRUD records belonging to Portfolio A2 and A3. On the other hand, the other portfolio-level user, User 4 has been granted access to Portfolio A2 and A3. With this privilege, User 4 can access Portfolio A2 and A3 along with their underlying records. User 6 has been granted access to program A1P1 - which enables him/her to CRUD records under A1P1 ,but cannot read records belonging to A1P2/A2P3/A3P4/B1P5.</p>
-### Case B. When programs have sensitive records as well as normal records:
+<h3> Case B. When programs have sensitive records as well as normal records: </h3>
 <p align="justify">In the illustration (see above), Organization A has multiple Programs. The records marked in white rectangles are normal (concerning sensitive flags) records. The records marked in Yellow rectangles are Finance sensitive records and those enclosed in Blue are HR sensitive records. As can be seen in the table records can be HR and Finance Sensitive at the same time. In such a scenario, the records shall only be visible to the user who has both flags present in their profile. <br>
 The other noteworthy thing that comes out of this illustration is the hierarchical inheritance of sensitive flags to the child records. If a record is marked as sensitive its underlying records inherit the sensitive flag. <br>
 For sensitive records, the record name will be visible to the user who does not have the corresponding sensitive flag set, but the details of the record shall not be visible.</p>
