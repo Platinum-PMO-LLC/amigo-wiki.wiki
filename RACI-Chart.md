@@ -11,7 +11,7 @@
 
 ## How to add RACI Chart for AMIGO objects?
 <ul>
-<li align="justify">First select a record of the object where you want to create the RACI chart. As shown in the following image.</li>
+<li align="justify">First select a record of the object where you want to create the RACI chart.</li>
 <li align="justify">After clicking on the 'RACI Chart' button a pop-up will come up.</li>
 <li align="justify">You need to select User, User Type and give a comment. If You want to save this RACI member then click on the 'Save' button or if you want to cancel this RACI member then click on the 'Cancel'.</li>
 <li align="justify">If you click on the 'Save' button then a RACI member will be added. You can see added RACI members in the Related list.</li>
