@@ -80,4 +80,3 @@ The other noteworthy thing that comes out of this illustration is the hierarchic
 For sensitive records, the record name will be visible to the user who does not have the corresponding sensitive flag set, but the details of the record shall not be visible.</p>
 
 ## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
-
