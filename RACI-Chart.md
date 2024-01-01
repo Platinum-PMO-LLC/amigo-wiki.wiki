@@ -10,16 +10,12 @@
 </p>
 
 ## How to add RACI Chart for AMIGO objects?
-<ul>
-<li align="justify">First select a record of the object where you want to create the RACI chart. Let's select a Program record here for adding RACI.<br>
+* First, select a record of the object where you want to create the RACI chart. Let's select a Program record here for adding RACI.<br>
 As shown in the following image.
 ![Screenshot 2024-01-01 110939](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/e1fe5652-553b-4978-be0c-22f6156a57ea)
-</li>
-<li align="justify">After clicking on the 'RACI Chart' button a pop-up will come up.
-![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/c083e48c-2b4e-4c1f-baf4-e197916598d2)
-</li>
-<li align="justify">You need to select User, User Type and give a comment. If You want to save this RACI member then click on the 'Save' button or if you want to cancel this RACI member then click on the 'Cancel'.</li>
-<li align="justify">If you click on the 'Save' button then a RACI member will be added. You can see added RACI members in the Related list. As shown in the following image.
-![Screenshot 2024-01-01 115333](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/6ac34b4a-a4a6-4a86-8471-eb283462816a)
-</li>
+* After clicking on the 'RACI Chart' button a pop-up will come up.
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/1f793a96-26d3-4f20-ad6d-5726705b9350)
+* You need to select User, User Type and give a comment. If You want to save this RACI member then click on the 'Save' button or if you want to cancel this RACI member then click on the 'Cancel'.
+* If you click on the 'Save' button then a RACI member will be added. You can see added RACI members in the Related list. As shown in the following image.
+![Screenshot 2024-01-01 115333](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b737b81e-c731-43fa-a487-8987da75d9ad)
 </ul>
