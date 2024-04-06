@@ -46,6 +46,8 @@ The Delete button is to delete the record as per the user's wish.
 
 ## System Tabs
 
+![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/906b546f-5479-48a5-9970-4aad6994c88c)
+
 ### Dashboard
 
 ### Fields
