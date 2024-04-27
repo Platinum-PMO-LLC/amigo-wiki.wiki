@@ -14,33 +14,39 @@ Hyperlink to Project | Child |   |  
 
 ## Available features
 
-### Invite User/s
+### Highlights Panel
 
-### Add Portfolio
+* RACI Chart
+* Approvals
+* Add Child Business Process
+* Add Existing Deliverables
+* Add Predecessor
+* Add Associated Job Role
+* Add Successor
+* Clone
+* Edit
+* Scope Disposition
+* Delete
 
-### Map Resources
+## Business Process Tabs
 
-## Organization Dashboard
+### Dashboards
 
-### Organization Portfolios (Tabular Report)
+![Screenshot (541)](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/7c12d523-8e9b-4b49-ae95-58b26477408e)
 
-### Portfolio Budget Allocation
+* Details
+* RACI
+* Approvals
+* Predecessor Business Processes
+* Successor Business Processes
+* Child Business Processes
+* Job Roles
+* Deliverables
+* Work Packages
+* Benefit
+* Other Related
+* Insights And Accelerators
 
-### Projected Benefits across Organization
-
-### Realized Benefit Across Organization
-
-### Allocated Budget Across Portfolio
-
-### Used Budget Across Portfolio
-
-### Total Budget Already Used
-
-### Actual Cost Across Organization
-
-### Benefit Analysis
-
-### Cost Analysis
 
 ## Business Usage
 
