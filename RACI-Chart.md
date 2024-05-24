@@ -10,12 +10,32 @@
 </p>
 
 ## How to add RACI Chart for AMIGO objects?
+
 * First, select a record of the object where you want to create the RACI chart. Let's select a Program record here for adding RACI.<br>
+
 As shown in the following image.
-![Screenshot 2024-01-01 110939](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/e1fe5652-553b-4978-be0c-22f6156a57ea)
+
+<img width="932" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/c210c854-65bc-4d42-a650-f1b4d75e9754">
+
 * After clicking on the 'RACI Chart' button a pop-up will come up.
-![image](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/1f793a96-26d3-4f20-ad6d-5726705b9350)
-* You need to select User, User Type and give a comment. If You want to save this RACI member then click on the 'Save' button or if you want to cancel this RACI member then click on the 'Cancel'.
-* If you click on the 'Save' button then a RACI member will be added. You can see added RACI members in the Related list. As shown in the following image.
-![Screenshot 2024-01-01 115333](https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b737b81e-c731-43fa-a487-8987da75d9ad)
+
+<img width="866" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/0fef7e25-dd09-4651-b864-6ec9e9800ee4">
+
+<img width="852" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/d01f3dc9-cb47-489e-99a7-a8dd8ae0aeff">
+
+<img width="865" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/ca1c37ba-60c1-4793-9300-36715711c1a2">
+
+<img width="851" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b91ebdca-3ca7-4e01-93f2-bb757cbf7891">
+
+<img width="853" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/f3c2bbd6-a9c1-43f6-9d03-954f9dd1d6c0">
+
+* You have to select a user from the Available Users list, and to do this select the checkbox and the user will be under the Selected Users list. After that click Next. Then follow the same process for Accountable, Consulted and Informed. Then add a comment in the Change Description field before clicking on the Save button, since it is a required field.
+
+<img width="862" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/4cd63693-5469-4e1f-a5c8-3814968ac5dd">
+
+* If You want to save this RACI member then click on the 'Save' button or if you want to cancel this RACI member then click on the 'Cancel'.
+* If you click on the 'Save' button then the RACI members will be added. You can see added RACI members in the Related list. As shown in the following image.
+
+<img width="928" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/d34a604d-8fe5-4d33-ab67-caad5732861c">
+
 </ul>
