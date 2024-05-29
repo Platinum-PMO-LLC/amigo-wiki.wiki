@@ -1,5 +1,7 @@
 # Introduction
 
+<p align="justify">We have something in AMIGO called a Work Package Type. This is a mechanism that we're going to use to categorise the types of deliverables that we want to create for our projects or our programs.</p>
+
 ## Key Relationship
 
 ## Important Field Dependencies
