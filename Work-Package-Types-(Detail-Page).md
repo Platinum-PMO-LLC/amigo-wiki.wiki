@@ -45,6 +45,8 @@ Deliverable Type | Modifications to the Deliverable Type record will be reflecte
 
 ### Details
 
+<img width="915" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/cb4f680d-f32d-43fa-9e23-c80d11ecc357">
+
 * General Information
 * Work Package Type Details
 * Record Administration
@@ -52,11 +54,15 @@ Deliverable Type | Modifications to the Deliverable Type record will be reflecte
 
 ### Work Packages
 
+<img width="929" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/e67cf2d7-279c-4753-b2ee-00de637de6fa">
+
 ### Add Estimated Hours
 
 ### Work Package Type Estimates
 
 ### Notes & Attachments
+
+<img width="926" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/72a0dc35-9a2c-4515-9f5c-2329525aad2d">
 
 ### Related
 
