@@ -23,7 +23,48 @@ Deliverable Type | Modifications to the Deliverable Type record will be reflecte
 
 ## Available features
 
+## Highlights Panel
+
+<img width="923" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/9e389c91-9267-4a8d-afcd-8fde54ba8713">
+
 ### Add Estimated Hours
+
+<img width="384" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/561512df-f847-4320-888d-8cb77e871482">
+
+<img width="380" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/3b7ff3e3-9d00-4852-8e72-41d53c3f8cde">
+
+### Edit
+
+### Delete
+
+### Sharing
+
+## Work Package Type Tabs
+
+<img width="925" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/b23a5b26-3855-4c8e-a922-45d1f0c26804">
+
+### Details
+
+### Work Packages
+
+### Add Estimated Hours
+
+### Work Package Type Estimates
+
+### Notes & Attachments
+
+### Related
+
+* Notes & Attachments
+* Work Packages
+* Historical Comments
+* Methodology Activities
+* Programs
+* Work Package Type Estimates
+
+### Insights and Accelerators
+
+<img width="928" alt="image" src="https://github.com/Platinum-PMO-LLC/amigo-wiki/assets/85743317/22526f12-fca5-4fea-b253-6d0156d32292">
 
 ## Business Usage
 
