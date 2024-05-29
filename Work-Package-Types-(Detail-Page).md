@@ -45,6 +45,11 @@ Deliverable Type | Modifications to the Deliverable Type record will be reflecte
 
 ### Details
 
+* General Information
+* Work Package Type Details
+* Record Administration
+* Historical Comment Overview
+
 ### Work Packages
 
 ### Add Estimated Hours
