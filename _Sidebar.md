@@ -2,6 +2,9 @@ AMIGO WIKI
 
 [Introduction](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Introduction)
 
+***
+
+
 AMIGO Road Map 
 
 * [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
@@ -19,3 +22,5 @@ AMIGO Road Map
 * [Report and Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Report-and-Dashboard)
 * [AMIGO Planner (Optional)](https://amigo.my.salesforce.com)
 
+
+***
