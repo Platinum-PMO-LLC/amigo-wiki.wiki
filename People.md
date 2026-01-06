@@ -1,25 +1,73 @@
-# [Job Roles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Job-Roles-(Detail-Page))
-<p align="justify">We use the AMIGO job role functionality to define that function. A person will fulfil within your future state organization. This is something that's typically defined by your human resource department or in conjunction with your solutions integrators. If you're working on a large-scale transformational initiative, you're redefining how work is performed within your organization. This is typically how this work is done. So let's talk a little bit about the relationships associated with the job role within AMIGO. You'll see here in the program we have a little actor here. This is an upcoming release that we're in. In our next release, we're putting this relationship to help protect the job role information. So what we're going to have is the AMIGO program level. And this is very similar to the functionality that we had. If you've been through the goals lesson and AMIGO program can have many job roles. However, a job role can only be associated with one AMIGO program. The other thing you need to consider when setting up a job role is the security profiles of all the different applications that that job role needs to perform and fulfil what they need to do for the organization. So security profiles can be associated with your job roles and a job role can have many security profiles and security profiles could be assigned to many different job roles.</p>
+# 👥 People Management
 
-# [Job Security Profiles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Job-Security-Profiles-(Detail-Page))
-<p align="justify">An AMIGO security profile is to find the collection of those application system transactions that are logically grouped and add it to a profile to help in the future assignment of those profiles to job roles. As a security specialist, you do not want to be mapping the literally thousands of transactions to individual job roles. When you're doing this type of work, you like to clump them together into logical groupings so that they're easily assigned and to help in the net speed and maintenance of your security administration. So there are a few relationships to the AMIGOS security profile. First and foremost is the job roles. So we're gonna build this relationship between our job roles that we've established. We talked about that in our prior lesson and the security profiles that we're talking about now. We're gonna establish a relationship with business transactions. An AMIGO security profile could have many, many business transactions. Those same business transactions can be used across different security profiles depending on how you want to sign things and test components. This is something that we'll talk about in the future, but we want to be able to test the security profiles to make sure that they're working per our governance risk and compliance standards.</p>
+> People and resource management capabilities within the AMIGO platform for managing users, roles, and stakeholder engagement.
 
-# [Stakeholder Group](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Stakeholder-Group-(Detail-Page))
-<p align="justify">An AMIGO stakeholder group is a group of individuals or organizations whose decisions or actions can affect the actions of an organization. For our programs and our projects, stakeholders and stakeholder groups are typically members of project teams or project managers: Executives, project sponsors, customers, suppliers, and users. Anyone basically can become part of a stake as a stakeholder or can be part of a stakeholder group. Stakeholders are those individuals who are somehow either directly or indirectly invested in the project and who can affect your project at any point along the way. Given the type of influence and impact, they may have on a project or a program and your overall program's outcome. Now there are a couple of key relationships associated with the AMIGO stakeholder group level. The first and foremost is the RACI chart because we use the RACI chart functionality to define members of a given stakeholder group. Now a stakeholder group is usually a group, and there's no leader. But if you do have some type of leadership or hierarchy, you can use the RACI chart functionality to define that. You could set up the person who's going to be responsible for that stakeholder group and the person who's going to be accountable for that stakeholder group. Otherwise, you can just set everyone up equally and put them as consultants in your stakeholder group, and they're all treated equally.</p>
+---
 
-# [Roles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Roles-(Detail-Page))
+## 📖 Overview
 
-# [Resources](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Resources-(Detail-Page))
-<p align="justify">An AMIGO role resource is that individual resource who is assigned to a given workstream role because of their specialized skills, as well as the need for those skills for a given program. Now we assign these role resources to a thing called the worst dream roles, which we've talked about in our previous lesson. Now how do you do your initial capacity planning at the program level to determine the number of resources that are required for each workstream role, the project managers will then go ahead and start assigning actual work packages to the actual role resources via the RACI assignment functionality that is in each one of those sections and perform their individual resource capacity constraint planning to make sure that the work within their projects will be completed in the time allowed by the high-level program plan.</p>
+The People module in AMIGO provides comprehensive functionality for managing all human resources involved in your digital transformation program. From defining job roles to managing stakeholder groups, AMIGO ensures proper resource allocation and communication channels.
 
-# [Solution Integrator](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Solution-Integrator-(Detail-Page))
-<p align="justify">A solution integrator is an organization that assists a company with delivering a program. Now many companies bring in outside help that has specialized skills to assist them when delivering their strategic initiatives. If you think about your big, hairy, audacious digital transformations, sometimes a company is going to bring in the help of an outside skilled consulting company to help them with that implementation. AMIGO uses the solution integrator functionality to identify these companies, also known as vendors, and how they are a side effort across the portfolio and the associated programs. So let's talk about the relationships at the AMIGO solution integrator level. First, we have portfolios and this is part of our upcoming release where we're going to also associate the solution integrators to the portfolio level as that dignifies which portfolios. The solution integrator is assisting. This also allows AMIGO to help protect the solution of integrating information from client to client. If you are a consulting company, then we have a relationship with the programs and this is defining the programs a solution integrator is assisting with. Now a solution integrator can work on multiple programs and a program can have multiple solution integrators. We also have projects where we can define solution integrators at the project level.</p>
+---
 
-# [My Message](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page))
-<p align="justify">The user timeline or My Message impacts everything that's going on. It's really at the heart of the AMIGO application as that communication mechanism. And I will demonstrate to you the power behind the user timeline and what it does for you as a user of the AMIGO platform. So think about your role within a program, a large-scale digital transformation. We've used this slide before, kind of describe the business process analyst. You're a CIO, you're a consultant or a subject matter expert, a program leader, a project manager, data migration, or integration, professional testing deployment, organizational transformation, production support, consulting practice, executive developer, and technology expert. You name it. These are some of the high-level roles and through AMIGO all of these roles the people behind these roles and the teams behind those people are all connected in some way, shape, or form within AMIGO.</p>
+## 📋 People Objects
 
-# [Workstreams](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Workstreams-(Detail-Page))
-<p align="justify">In terms of AMIGO, a workstream is a group of individuals who work on assigned tasks to complete either a work package, a deliverable, and/or a project. Now, in complex projects, programs, and processes, work is performed by people in several areas of an organization that have different specialities or different skills. We use workstream functionality to define those functional and technical teams that are collectively contributing to our business processes, our technologies, our data, our projects, and our programs. So in terms of relationships within AMIGO coming to the workstream level, a workstream will have something called workstream roles and these will be represented as individual specialities or specialized roles that one has within a given workstream. It works when you can have many of these types of speciality roles. However, a workstream role can only be associated with one workstream. Then we have our insights and accelerators, which are those custom-defined resources in leading practices and how to best use the workstream capabilities for your organization. And then last but not least, our historical comments and this are the updates that we're going to make to the workstream information any time something changes.</p>
+### Organizational Roles
 
-# [Users](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Users-(Detail-Page))
-<p align="justify">A user is anyone who logs in to Salesforce. They can be employees at your company, such as Sales Reps, Managers, and IT Specialists, who need access to the company's records. Every user in Salesforce has a user account. The user account identifies the user, and the user account settings determine what features and records the user can access.</p>
+| Object | Description |
+|--------|-------------|
+| [Job Roles](https://platinum-pmo-llc.github.io/amigo-wiki/Job-Roles-(Detail-Page)) | Future state organizational function definitions |
+| [Job Security Profiles](https://platinum-pmo-llc.github.io/amigo-wiki/Job-Security-Profiles-(Detail-Page)) | Transaction groupings for security administration |
+| [Roles](https://platinum-pmo-llc.github.io/amigo-wiki/Roles-(Detail-Page)) | Generic role definitions within workstreams |
+
+### Resources & Teams
+
+| Object | Description |
+|--------|-------------|
+| [Resources](https://platinum-pmo-llc.github.io/amigo-wiki/Resources-(Detail-Page)) | Individual resource assignments with specialized skills |
+| [Workstreams](https://platinum-pmo-llc.github.io/amigo-wiki/Workstreams-(Detail-Page)) | Functional and technical team definitions |
+| [Solution Integrator](https://platinum-pmo-llc.github.io/amigo-wiki/Solution-Integrator-(Detail-Page)) | External vendor/consulting support organizations |
+
+### Stakeholder Management
+
+| Object | Description |
+|--------|-------------|
+| [Stakeholder Group](https://platinum-pmo-llc.github.io/amigo-wiki/Stakeholder-Group-(Detail-Page)) | Groups affecting program decisions and actions |
+| [Users](https://platinum-pmo-llc.github.io/amigo-wiki/Users-(Detail-Page)) | Salesforce user accounts and access management |
+
+### Communication
+
+| Object | Description |
+|--------|-------------|
+| [My Message](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)) | User timeline and AI-powered communication |
+
+---
+
+## 🔗 Key Relationships
+
+```
+Organization → Workstreams → Roles → Resources
+                    ↓
+              Job Roles → Job Security Profiles
+                    ↓
+              Stakeholder Groups → Users
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+People management in AMIGO supports the critical resource planning and stakeholder engagement activities essential for program success. By providing comprehensive tracking of roles, resources, and communication channels, program teams can ensure proper staffing and stakeholder alignment throughout the transformation.
+
+### Common Use Cases
+
+- **Resource Planning**: Define workstreams and assign specialized resources to projects
+- **Stakeholder Engagement**: Identify and communicate with key stakeholder groups
+- **Security Administration**: Define job roles with appropriate security profiles
+- **Vendor Management**: Track solution integrator involvement across programs
+
+---
+
+*Related: [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map)) | [Administration](https://platinum-pmo-llc.github.io/amigo-wiki/Administration)*

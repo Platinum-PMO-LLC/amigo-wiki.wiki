@@ -19,4 +19,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Administration](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Administration)
+## References - [Administration](https://platinum-pmo-llc.github.io/amigo-wiki/Administration)

@@ -13,10 +13,10 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in this Meeting Minutes | The users Invited in the Organization record will have access to the particular Meeting Minutes | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in this Meeting Minutes | The users Invited in the Portfolio record will have access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in this Meeting Minutes | The users Invited in the Program record will have access to the particular Meeting Minutes | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in this Meeting Minutes | The users Invited in the associated parent objects - Organization, Portfolio, and Program, of this Project record, will have access to the particular Meeting Minutes | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in this Meeting Minutes | The users Invited in the Organization record will have access to the particular Meeting Minutes | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in this Meeting Minutes | The users Invited in the Portfolio record will have access to the particular Portfolio | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in this Meeting Minutes | The users Invited in the Program record will have access to the particular Meeting Minutes | [Program](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in this Meeting Minutes | The users Invited in the associated parent objects - Organization, Portfolio, and Program, of this Project record, will have access to the particular Meeting Minutes | [Projects](https://platinum-pmo-llc.github.io/amigo-wiki/Projects-(Detail-Page))
 
 <!--EndFragment-->
 </body>
@@ -59,7 +59,7 @@ See the below images for a better understanding -
 <p align="justify">If there are no existing Action Item records in the org, then the available Action Item will be blank and users will need to choose the other button which is Create New Action. The create new action button will display a form that contains all the fields which are required to create a new Action Item record. Here in this form, the Organization, Portfolio, Program and Project fields will be automatically inherited by AMIGO. The users have to select the Deliverable and Work Package from there, fill in the other fields, at least the fields marked as required and then save it. <br>
 Note: If there is no record for Deliverable and Work Package with the same hierarchy, then the users must create them and then only they will be able to fill those two fields since they are required fields for creating an Action Item. </p>
 
-To know how to create a Deliverable and Work Package in AMIGO, please [Click here for Deliverable](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page)), and [Click here for Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page)).
+To know how to create a Deliverable and Work Package in AMIGO, please [Click here for Deliverable](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverables-(Detail-Page)), and [Click here for Work Packages](https://platinum-pmo-llc.github.io/amigo-wiki/Work-Packages-(Detail-Page)).
 
 ### Add Key Decisions
 
@@ -122,7 +122,7 @@ If the user wants to delete a record, they can use this delete button.
 ### Details
 
 ### Attendees And Absentees
-Here in this tab, the users will be able to see the overview of the Attendees And Absentees of the meeting which were added by them. To know how to add them, please [Refer to this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Meeting-Minutes-%28Detail-Page%29/_edit#add-attendees-and-absentees).
+Here in this tab, the users will be able to see the overview of the Attendees And Absentees of the meeting which were added by them. To know how to add them, please [Refer to this section](https://platinum-pmo-llc.github.io/amigo-wiki/Meeting-Minutes-%28Detail-Page%29/_edit#add-attendees-and-absentees).
 
 
 ### Action Items
@@ -139,6 +139,46 @@ Here in this tab, the users will be able to see the overview of the Attendees An
 
 ### Related
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness)
+### PMO Application
+
+Meeting Minutes serve as the official record of project governance, capturing decisions, action items, and discussions. AMIGO's integrated approach links meeting outcomes directly to RAID items, ensuring accountability and traceability across the program.
+
+### Common Use Cases
+
+| Use Case | Description |
+|----------|-------------|
+| **Steering Committee** | Executive-level decisions and escalations |
+| **Project Status Meetings** | Weekly/bi-weekly progress reviews |
+| **Technical Design Reviews** | Architecture and design decisions |
+| **Sprint Reviews** | Iteration demos and feedback |
+| **Stakeholder Meetings** | External communications and agreements |
+| **Risk/Issue Reviews** | RAID item status and mitigation planning |
+
+### Meeting Governance Benefits
+
+- **Accountability**: Track who said what and when
+- **Action Tracking**: Link action items directly to responsible parties
+- **Decision Audit Trail**: Document rationale for key choices
+- **Stakeholder Communication**: Share outcomes with absent parties
+- **Compliance**: Meet regulatory documentation requirements
+
+### Integration Points
+
+| Meeting Output | AMIGO Object |
+|----------------|--------------|
+| Decisions Made | Key Decisions |
+| Action Items | Action Items |
+| Risks Identified | Risk Register |
+| Issues Raised | Issue Log |
+| Changes Requested | Change Request Log |
+
+---
+
+## 📚 References
+
+- [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) - Governance overview
+- [Operational Readiness](https://platinum-pmo-llc.github.io/amigo-wiki/Operational-Readiness) - Cutover meeting coordination
+- [Action Items](https://platinum-pmo-llc.github.io/amigo-wiki/Action-Items-(Detail-Page)) - Meeting action tracking
+- [Key Decision](https://platinum-pmo-llc.github.io/amigo-wiki/Key-Decision-(Detail-Page)) - Decision documentation

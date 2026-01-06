@@ -23,4 +23,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

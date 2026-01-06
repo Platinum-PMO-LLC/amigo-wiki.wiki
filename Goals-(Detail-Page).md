@@ -25,4 +25,4 @@ By using the `Add Objective` button, Objectives are tied to Goals. Most importan
 
 ### Business Usage
 
-### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

@@ -55,7 +55,7 @@
   * [Benefit](#benefit)
   * [Insights and accelerators](#insights-and-accelerators)
   * [Other Related](#other-related)
-  * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
+  * [References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)]
 
 
 # Introduction
@@ -69,11 +69,11 @@ A deliverable is a unique or verifiable product result or capability to perform 
 # Important Field Dependencies
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
-Deliverable Type | Any changes in the Deliverable Type record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Deliverable Type record will have the access to the particular Deliverable|[Deliverable Type](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverable-Types-(Detail-Page)) 
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Deliverable| [Projects](https://platinum-pmo-llc.github.io/amigo-wiki/Projects-(Detail-Page))
+Deliverable Type | Any changes in the Deliverable Type record will be updated in Deliverable | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Deliverable Type record will have the access to the particular Deliverable|[Deliverable Type](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverable-Types-(Detail-Page)) 
 
 # How to Create A Deliverable
 
@@ -391,4 +391,4 @@ In this section all the object which are associated with this Deliverable record
 
 
 
-## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

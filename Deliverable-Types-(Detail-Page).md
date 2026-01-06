@@ -8,8 +8,8 @@ We have something in AMIGO called a Deliverable Type. This is a mechanism we wil
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have access to the particular Deliverable | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have access to the particular Deliverable | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
 
 # Available features
 
@@ -48,4 +48,4 @@ In this section, all the associated objects related to the Workpackage type are 
 
 <img width="946" alt="image" src="https://github.com/user-attachments/assets/e0fd6484-bdde-46a0-b238-ae75a02968fc" />
 
-## References - [Administration](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Administration), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Administration](https://platinum-pmo-llc.github.io/amigo-wiki/Administration), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

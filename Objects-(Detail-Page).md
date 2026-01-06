@@ -42,4 +42,4 @@ Using the `Take Action` button can perform the above-mentioned action. Users can
 
 ## Business Usage
 
-## References - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

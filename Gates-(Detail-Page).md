@@ -36,6 +36,42 @@ Then you have the approvals. Using the Take Action button approval process can b
 
 Here's a diagram of our Gate Approval workflow. It's one of those approvals that have embedded approval. Because first, we're going to establish the Gate and come up with what the Gate Metrics are, and then based on that Gate, we will go and approve the Gate and Gate Metrics. But then, when we go through them, we want to finalize those Gate Metrics' actual results, and all those gate metrics are completed. The final gate will be auto-approved. This will allow us to track just how many gate metrics have been created and how many gate metrics have been approved. Then when that last gate metric has been approved, the overall gate will be approved.
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+### PMO Application
+
+Gates provide formal checkpoints to validate project readiness before proceeding to the next phase. They ensure quality standards are met, risks are acceptable, and stakeholder approval is obtained before committing additional resources.
+
+### Common Use Cases
+
+| Use Case | Description |
+|----------|-------------|
+| **Phase Transitions** | Validate readiness to move from design to build |
+| **Go-Live Decisions** | Approve production deployment |
+| **Investment Gates** | Authorize funding for next phase |
+| **Quality Gates** | Verify testing completion and defect closure |
+| **Compliance Gates** | Confirm regulatory requirements are met |
+
+### Gate Review Process
+
+1. **Preparation** - Define gate metrics and success criteria
+2. **Evidence Collection** - Gather supporting documentation
+3. **Review** - Present to gate reviewers
+4. **Decision** - Approve, conditional approve, or reject
+5. **Action** - Address conditions or proceed
+
+### Gate Types
+
+- **Phase Gates**: Major transitions between project phases
+- **Milestone Gates**: Significant achievements within phases
+- **Quality Gates**: Technical quality checkpoints
+- **Financial Gates**: Budget and investment decisions
+
+---
+
+## 📚 References
+
+- [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) - Governance overview
+- [Operational Readiness](https://platinum-pmo-llc.github.io/amigo-wiki/Operational-Readiness) - Go-live readiness
+- [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management) - Scope context
+- [Gate Metrics and Results](https://platinum-pmo-llc.github.io/amigo-wiki/Gate-Metrics-and-Results-(Detail-Page)) - Gate criteria

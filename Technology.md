@@ -1,11 +1,63 @@
-# [Systems](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Systems-(Detail-Page))
-<p align="justify">Systems are something that's fairly technical, so they fall under the technology components of our integrated core. And a system is traditionally comprised of some kind of user interface, some business logic, and some kind of database. And they're all designed together to connect an organization's parts and steps, all working together to achieve some sort of business strategy. And within AMIGO, what we're trying to do is define all the current state systems and all the future state systems that are going to be in scope, or are going to be impacted by the scope of our programs and or our portfolios within a given organization.</p>
+# 💻 Technology Management
 
-# [Environments](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Environments-(Detail-Page))
-<p align="justify">An AMIGO environment represents the logical domain of the systems within the scope of your program that will be used to validate that your final production system is ready for operational use. Now, traditionally speaking, here are some examples of types of environments that most organizations have. You'll have a sandbox, a development, a test or a QA, a training environment, a production support environment, a demonstration environment, production QA, and production. So these are the types of environments that we're talking about. Now we use this information in AMIGO to define all the different environments that are available to be used by the teams and the conditions by which they should be used. And we also use this as a mechanism to provide governed approval of code change movements, which we call transports, from one environment to another. And that's what this does in turn, is it sends out a series of micro communications to let people know who might be impacted by these code movements, what's happening, and if it all goes through our A.I. messenger.</p>
+> Technology infrastructure and system management capabilities within the AMIGO platform.
 
-# [Security Profiles](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Security-Profiles-(Detail-Page))
-<p align="justify">An AMIGO security profile represents the logical grouping, a systems transaction, or business transactions, as we call them. One would typically use and put a security profile together because instead of having to assign every transaction to a given user to perform their job, security professionals will assign a security profile to that job role instead. This significantly simplifies the security administration and protects organizations from improper system access through governance risk and compliance process management. So here are a few of the relationships associated with an AMIGO security profile.</p>
+---
 
-# [Transport Approval Log](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Transport-Approval-Log-(Detail-Page))
-<p align="justify">A transport approval is part of our technology stack and part of the technology components of our overall integrated core. So an AMIGO transport approval log represents the logging of approval for the movement of program code from one environment to another. The term AMIGO uses to define this program code movement is called transport. This functionality provides the following benefits. It allows a program to formally govern the approval of code changes from one environment to another. This is a leading practice for change control boards. And also through the AMIGO AI messenger. It provides the impacted users with a heads up that code changes to a given environment have been approved, what is changing when it's going to change, and what they can expect to be different as part of processes as the execution of this new code change.</p>
+## 📖 Overview
+
+The Technology module in AMIGO provides comprehensive functionality for managing all technical aspects of your digital transformation program. From defining current and future state systems to governing code deployments across environments, AMIGO ensures technical clarity and change control.
+
+---
+
+## 📋 Technology Objects
+
+### System Management
+
+| Object | Description |
+|--------|-------------|
+| [Systems](https://platinum-pmo-llc.github.io/amigo-wiki/Systems-(Detail-Page)) | Current and future state system definitions |
+| [Environments](https://platinum-pmo-llc.github.io/amigo-wiki/Environments-(Detail-Page)) | Logical domains (sandbox, dev, QA, production) |
+
+### Security & Access
+
+| Object | Description |
+|--------|-------------|
+| [Security Profiles](https://platinum-pmo-llc.github.io/amigo-wiki/Security-Profiles-(Detail-Page)) | Transaction groupings for user access control |
+
+### Change Management
+
+| Object | Description |
+|--------|-------------|
+| [Transport Approval Log](https://platinum-pmo-llc.github.io/amigo-wiki/Transport-Approval-Log-(Detail-Page)) | Code movement approval logging |
+
+---
+
+## 🔗 Key Relationships
+
+```
+Systems → Environments
+    ↓
+Security Profiles → Job Roles → Users
+    ↓
+Transport Approval Log → AI Messenger Notifications
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Technology management in AMIGO supports the critical technical planning and change control activities essential for successful system implementations. By providing comprehensive tracking of systems, environments, and code deployments, program teams maintain technical governance throughout the transformation.
+
+### Common Use Cases
+
+- **System Inventory**: Document all current and future state systems in scope
+- **Environment Management**: Define and govern access to development, test, and production environments
+- **Security Administration**: Create logical groupings of transactions for role-based access
+- **Change Control**: Govern and communicate code deployments through the Transport Approval Log
+
+---
+
+*Related: [Data](https://platinum-pmo-llc.github.io/amigo-wiki/Data) | [Administration](https://platinum-pmo-llc.github.io/amigo-wiki/Administration)*

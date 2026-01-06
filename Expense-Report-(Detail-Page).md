@@ -28,4 +28,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Time and Expense](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-and-Expense), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Time and Expense](https://platinum-pmo-llc.github.io/amigo-wiki/Time-and-Expense), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

@@ -14,4 +14,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [People](https://platinum-pmo-llc.github.io/amigo-wiki/People), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

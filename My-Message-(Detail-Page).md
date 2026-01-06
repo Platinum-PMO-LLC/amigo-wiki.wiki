@@ -9,11 +9,11 @@ Every change that is made to this software impacts someone in some way, shape, o
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Business Process | Any changes in the Business Process record will be updated in My Messages | The users assigned to RACI Chart in the Business Process record will have the access to the particular My Message | Please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page)#usage) for more details
-System | Any changes in the System record will be updated in My Messages | The users assigned to RACI Chart in the System record will have the access to the particular My Message | Please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page)#usage) for more details
-Data Table | Any changes in the Data Table record will be updated in My Messages | The users assigned to RACI Chart in the System record associated to the Data Table will have the access to the particular My Message | Please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page)#usage) for more details
-Object | Any changes in the Object record will be updated in My Messages | The users assigned to RACI Chart in the Object record will have the access to the particular My Message | Please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page)#usage) for more details
-Project | Any changes in the Project record will be updated in My Messages | The users assigned to RACI Chart in the Project record will have the access to the particular My Message | Please refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Message-(Detail-Page)#usage) for more details
+Business Process | Any changes in the Business Process record will be updated in My Messages | The users assigned to RACI Chart in the Business Process record will have the access to the particular My Message | Please refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)#usage) for more details
+System | Any changes in the System record will be updated in My Messages | The users assigned to RACI Chart in the System record will have the access to the particular My Message | Please refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)#usage) for more details
+Data Table | Any changes in the Data Table record will be updated in My Messages | The users assigned to RACI Chart in the System record associated to the Data Table will have the access to the particular My Message | Please refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)#usage) for more details
+Object | Any changes in the Object record will be updated in My Messages | The users assigned to RACI Chart in the Object record will have the access to the particular My Message | Please refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)#usage) for more details
+Project | Any changes in the Project record will be updated in My Messages | The users assigned to RACI Chart in the Project record will have the access to the particular My Message | Please refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/My-Message-(Detail-Page)#usage) for more details
 
 ## Business Usage
 
@@ -95,4 +95,4 @@ A modal will display showing the fields - User Timeline Name, Mark as Read, I'm 
 
 ## Last Modified Date: 19th Nov. 2022
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
+## References - [People](https://platinum-pmo-llc.github.io/amigo-wiki/People)

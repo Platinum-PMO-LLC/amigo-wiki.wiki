@@ -24,4 +24,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Testing](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Testing), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Testing](https://platinum-pmo-llc.github.io/amigo-wiki/Testing), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

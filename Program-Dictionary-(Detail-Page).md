@@ -22,4 +22,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management
+## References - [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance), https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management

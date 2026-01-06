@@ -27,6 +27,45 @@ We have this System relationship because a System is going to be associated with
 
 ![image](https://user-images.githubusercontent.com/85743317/184694634-d2b2ced0-ad07-4d80-8f2b-c3e789211fbc.png)
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [Data](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data)
+### PMO Application
+
+Data Tables define the structure of data entities within systems, capturing table names, descriptions, and relationships. They form the foundation for data mapping, migration planning, and integration design.
+
+### Common Use Cases
+
+| Use Case | Description |
+|----------|-------------|
+| **System Documentation** | Catalog tables across source and target systems |
+| **Migration Planning** | Identify tables for data migration scope |
+| **Integration Design** | Map tables between systems |
+| **Impact Analysis** | Understand data dependencies |
+| **Data Dictionary** | Maintain enterprise data definitions |
+
+### Table Attributes
+
+- **Table Name**: Physical or logical name
+- **Description**: Business purpose and content
+- **System**: Parent system containing the table
+- **Record Count**: Volume of data
+- **Sensitivity**: Data classification level
+
+### Data Table Relationships
+
+```text
+System
+    └── Data Table
+        └── Data Fields
+            └── Data Mapping Rules
+                └── Data Quality Rules
+```
+
+---
+
+## 📚 References
+
+- [Data](https://platinum-pmo-llc.github.io/amigo-wiki/Data) - Data management overview
+- [Data Fields](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Fields-(Detail-Page)) - Field definitions
+- [Systems](https://platinum-pmo-llc.github.io/amigo-wiki/Systems-(Detail-Page)) - Parent systems
+- [Data Mapping Rules](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Mapping-Rules-(Detail-Page)) - Mapping specifications

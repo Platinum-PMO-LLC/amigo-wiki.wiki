@@ -1,25 +1,69 @@
-# [Systems](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Systems-(Detail-Page))
-<p align="justify">Systems are something that's fairly technical, so they fall under the technology components of our integrated core. And a system is traditionally comprised of some kind of user interface, some business logic, some kind of database. And they're all designed together to connect an organization's parts and steps, all working together to achieve some sort of business strategy. And within AMIGO, what we're trying to do is define all the current state systems and all the future state systems that are going to be in scope, or are going to be impacted by the scope of our programs and or our portfolios within a given organization.</p>
+# 📁 Data Management
 
-# [Data Tables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Tables-(Detail-Page))
-<p align="justify">Data tables is probably a technical thing, but also has the word data in it. So from an integrated core perspective, it touches on data and it touches on the technology, the actual technical aspects of storing that data, and something called the data table. So a data table is a display of information traditionally in a tabular form that has rows and columns. So if you think of an Excel spreadsheet, that is a data table, information is stored and then some kind of logical grouping and then you can also take a bunch of these tables and integrate them into something that is called a database. So we use AMIGO to define all the different data tables that are associated with a current state or future state system that is going to be in scope or is gonna be impacted by the scope of our program and or our overall portfolio.</p>
+> Data management capabilities within the AMIGO platform for defining, mapping, and migrating data across systems.
 
-# [Data Fields](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Fields-(Detail-Page))
-<p align="justify">Data fields fall under technology. And as you can imagine, data, since it is data related that we're talking about. The actual data fields of information that we're going to be storing within a data table, which is stored within a system. So that's how all these things work together. So a data field is an individual type of data that you want to store into a data table, which if you have a spreadsheet, think about your columns. That column header is the data field itself. And this information stored together and you put all these data fields together within a table and your group does those tables together. This is what's forming something that's called a database.</p>
+---
 
-# [Data Cleansing Tracker](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Cleansing-Tracker-(Detail-Page))
-<p align="justify">The data cleansing tracker represents, it's a project tracking tool that allows you to look at all your different current legacy data that cannot be corrected through a data migration transformation, and subsequently has to be manually corrected in the legacy environment, or through a temporary staging environment. So what this functionality allows you to do is track that progress, set up a data cleansing plan, and track the progress of all that data cleansing activities to ensure that all cleansing will be completed prior to the start of your production cutover activities.</p>
+## 📖 Overview
 
-# [Data Mapping Register](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Register-(Detail-Page))
-<p align="justify">A data mapping register is some special functionality that is used to create a work package where the user needs to document the transformation of data from one system to another. The data mapping registers are typically created when documenting a deliverable that has a deliverable type. That is if a data migration or an interface because those are the two primary types of deliverables that require moving data from one place to another. This functionality allows the user to create multiple data mapping register records, to move field-level data from one place to another. It also allows the user to create transformation rules associated with each one of these data mapping register records to instruct the developer on just how to transform that field-level data from one system to another.</p>
+The Data module in AMIGO provides comprehensive functionality for managing all aspects of data throughout your digital transformation program. From defining data structures to tracking migration execution, AMIGO ensures data integrity and traceability.
 
-# [Data Mapping Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Mapping-Rules-(Detail-Page))
-<p align="justify">Data mapping rule is special functionality that allows a user to create logic rules associated with each data mapping register record to instruct a program developer.</p>
+---
 
-# [Data Migration Execution Statistics](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Migration-Execution-Statistics-(Detail-Page))
+## 📋 Data Objects
 
-# [Data Domains](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Domains-(Detail-Page))
+### Core Data Structures
 
-# [Data Quality Rules](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Data-Quality-Rules-(Detail-Page))
+| Object | Description |
+|--------|-------------|
+| [Systems](https://platinum-pmo-llc.github.io/amigo-wiki/Systems-(Detail-Page)) | Current and future state system definitions |
+| [Data Tables](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Tables-(Detail-Page)) | Tabular data storage structures within systems |
+| [Data Fields](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Fields-(Detail-Page)) | Individual data types within tables |
+| [Data Domains](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Domains-(Detail-Page)) | Logical groupings of related data |
 
-# [Strategic Datum](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Strategic-Datum-(Detail-Page))
+### Data Migration & Mapping
+
+| Object | Description |
+|--------|-------------|
+| [Data Mapping Register](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Mapping-Register-(Detail-Page)) | Field-level data transformation documentation |
+| [Data Mapping Rules](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Mapping-Rules-(Detail-Page)) | Logic rules for data transformation |
+| [Data Migration Execution Statistics](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Migration-Execution-Statistics-(Detail-Page)) | Migration metrics and validation results |
+
+### Data Quality
+
+| Object | Description |
+|--------|-------------|
+| [Data Cleansing Tracker](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Cleansing-Tracker-(Detail-Page)) | Manual data correction tracking |
+| [Data Quality Rules](https://platinum-pmo-llc.github.io/amigo-wiki/Data-Quality-Rules-(Detail-Page)) | Data quality validation rules |
+| [Strategic Datum](https://platinum-pmo-llc.github.io/amigo-wiki/Strategic-Datum-(Detail-Page)) | Strategic data definitions |
+
+---
+
+## 🔗 Key Relationships
+
+```
+Systems → Data Tables → Data Fields
+    ↓
+Data Mapping Register → Data Mapping Rules
+    ↓
+Data Migration Execution Statistics
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Data management in AMIGO supports the critical data migration and integration activities that are central to any digital transformation program. By providing comprehensive tracking of data structures, mappings, and migration execution, program teams can ensure data integrity throughout the transformation lifecycle.
+
+### Common Use Cases
+
+- **Data Migration Planning**: Document source-to-target field mappings for ETL development
+- **Data Quality Assurance**: Define and track data cleansing activities before cutover
+- **Migration Validation**: Track execution statistics to verify successful data transfers
+- **Compliance Documentation**: Maintain audit trails of data transformation rules
+
+---
+
+*Related: [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology) | [Testing](https://platinum-pmo-llc.github.io/amigo-wiki/Testing)*

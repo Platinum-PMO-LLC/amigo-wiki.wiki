@@ -9,9 +9,9 @@ a project is a temporary endeavor undertaken to create a unique product, service
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in Deliverable | The users Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy and also Invited in Program record associated to the Program will have the access to the particular Deliverable | [Program](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page))
 
 ## Available Actions
 
@@ -65,8 +65,41 @@ If you want to go and create a PDF, you can go and create a PDF of that project 
 
 ### Project Risk Profile
 
-### Business Usage
-###Historical Comments
+## 💼 Business Usage
+
+### PMO Application
+
+Projects are the primary execution unit within AMIGO, representing temporary endeavors to deliver specific outcomes. They contain deliverables, work packages, and all governance artifacts required for successful delivery.
+
+### Common Use Cases
+
+| Use Case | Description |
+|----------|-------------|
+| **System Implementation** | Deploy new software or platforms |
+| **Process Improvement** | Optimize business operations |
+| **Product Development** | Create new products or services |
+| **Infrastructure** | Build or upgrade technical infrastructure |
+| **Compliance** | Meet regulatory requirements |
+
+### Project Artifacts
+
+- **Project Charter**: Formal authorization and scope
+- **Deliverables**: Major outputs and milestones
+- **Work Packages**: Detailed work breakdown
+- **RACI Chart**: Role assignments
+- **Risk/Issue Logs**: Governance items
+
+### Project Lifecycle
+
+1. **Initiation** - Charter approval and kickoff
+2. **Planning** - Scope, schedule, and resource planning
+3. **Execution** - Work package delivery
+4. **Monitoring** - Progress tracking and governance
+5. **Closure** - Handover and lessons learned
+
+---
+
+### Historical Comments
 the historical comments, which is that ledger of all the different changes we're making to the project record of the project information from a business perspective. And every time we go and make a change, we're going to update that historical comment and provide that business perspective of why we made that change. Because it's always good to document this type of information because you never know what comments that you make today may be important months or years from now.
 
-### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

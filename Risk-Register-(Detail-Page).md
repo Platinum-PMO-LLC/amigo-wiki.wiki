@@ -49,6 +49,35 @@ Once the RACI members have been added successfully, the user can perform some ac
 ### Open by Classification
 ### Open by Category
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+### PMO Application
+
+The Risk Register in AMIGO supports proactive risk management throughout the program lifecycle. By documenting risks with clear ownership and linking them to impacted projects and deliverables, program teams can quantify potential impact and implement effective mitigation strategies.
+
+### Common Use Cases
+
+- **Risk Identification**: Document potential risks during planning phases and ongoing execution
+- **Impact Assessment**: Link risks to projects and deliverables to quantify potential impact
+- **Mitigation Planning**: Assign RACI responsibilities for risk response activities
+- **Risk Monitoring**: Track risk status through the approval workflow
+- **Stakeholder Communication**: AI Messenger alerts affected teams about risk changes
+
+### Risk Management Process
+
+| Stage | Description |
+|-------|-------------|
+| **Identify** | Document the uncertain event or condition |
+| **Assess** | Evaluate probability and impact |
+| **Plan Response** | Define mitigation or contingency strategies |
+| **Assign Ownership** | Set RACI responsibilities |
+| **Monitor** | Track status and update as conditions change |
+| **Close** | Document outcome when risk is resolved |
+
+---
+
+## 📚 References
+
+- [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) - RAID management overview
+- [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management) - Project and deliverable management
+- [Risk Register Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Risk-Register-Dashboard) - Risk analytics

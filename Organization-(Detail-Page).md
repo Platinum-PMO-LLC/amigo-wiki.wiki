@@ -23,7 +23,7 @@
   * [Other Organization Users](#other-organization-users)
   * [Insights & Accelerators](#insights--accelerators)
   * [Other Related](#other-related)
-  * [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
+  * [**References** - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))]
 
 # Introduction
 
@@ -45,9 +45,9 @@
 <p align="justify">Other than this, using this action button System Admins can also map Organizational Resource Hierarchy for other Level Users Like Portfolio Level (Note: Profile Hyperlink) and Program Level Users (Note: Profile Hyperlink). When Inviting a Portfolio/ Program Level User they will not directly get access to the Organizational Level, but Admin/ Org Level User have to invite them to Portfolio or, Program Level Records to give access. </p> 
 
 ### Other user cases for Invite User Feature
-To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#invite-users)
+To Invite a Portfolio Level User to Portfolio records please refer to this reference: [Click Here](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page)#invite-users)
 
-To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
+To Invite a Program Level User to Program records please refer to this reference: [Click Here](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page)#invite-users)
 
 ### Add Portfolio
 <p align="justify">The Organization page layout has an action button - 'Add Portfolio'. To add a Portfolio record associated with the current Organization, users need to click on the 'Add Portfolio' button, which will bring up a modal form containing the fields which are needed to fill for creating a new Portfolio record. After saving it, the Portfolio will be saved and added to the Portfolio tab-related list. </p>
@@ -237,7 +237,7 @@ The Sections of the Details Tab:
 
 ## Portfolio
 
-<p align="justify">In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. The Portfolio is a Child Object of an Organization and has a One-To-Many Relationship with it, which means the Users can create more than one Portfolio record associated with one Organization. The Portfolio Tab contains the Portfolio record names which are created and associated with the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)). </p>
+<p align="justify">In the Portfolio Tab, the Users will be able to view the Portfolio/s related to the particular Organization they are viewing. The Portfolio is a Child Object of an Organization and has a One-To-Many Relationship with it, which means the Users can create more than one Portfolio record associated with one Organization. The Portfolio Tab contains the Portfolio record names which are created and associated with the particular Organization. For more information about the Portfolio Object please refer to this [Page](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page)). </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/205685672-7ad5a6b4-5099-4127-81f8-5300ebf010df.png)
 
@@ -255,7 +255,7 @@ In the `Other Organization Users` Tab, users can view the Users invited to the O
 
 ## Insights & Accelerators
 
-<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Organization. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)). </p>
+<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Organization. Each Insights & Accelerators record contains proper content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://platinum-pmo-llc.github.io/amigo-wiki/Insights-and-Accelerators-(Detail-Page)). </p>
 
 Reference image below:
 ![image](https://user-images.githubusercontent.com/85743317/205705512-42753752-2138-4dd5-9d6e-fa1cd16cb400.png)
@@ -266,4 +266,4 @@ Reference image below:
 
 ![image](https://user-images.githubusercontent.com/85743317/205721055-756d97ad-f757-4d16-b8ec-b7624cc700c4.png)
 
-## **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## **References** - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

@@ -1,14 +1,67 @@
-# [Cutover Deliverable](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Cutover-Deliverable-(Detail-Page))
+# 🚀 Operational Readiness
 
-# [Cutover Event Journal](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Cutover-Event-Journal-(Detail-Page))
-<p align="justify">Within AMIGO We're trying to do here is document those events and make sure that there is a record of what happened, why did it happen, and kind of do that autopsy so that it doesn't happen again. And this is what creating a cutover event is all about. So here are some of the relationships associated with a cutover event with inter cut over event journal. First, you want to assign the cutover task that, you know, when you're creating this event, you want to be associated with a cutover task within you're cut over plan and then you want to. You can also have notes and attachments again. So if this event or hour requires some kind of video description or something that took place that you want to document that requires something above and beyond written context, you can use the notes and attachments. Then you have insights and accelerators and these are those custom defined resources and how to best use the medium cut over event journal capabilities for your organization. And then last but not least, the historical comments. And this is that ledger of documenting any changes you need to make to that cutover event from a business perspective.</p>
+> Cutover planning and go-live management capabilities within the AMIGO platform.
 
-# [Cutover Plan Change Requests](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Cutover-Plan-Change-Requests-(Detail-Page))
-<p align="justify">An AMIGO cut overplaying change requests special functionality that allows a cutover manager to govern suggested changes to the overall cutover plan. So if you've ever gone through a large scale enterprise, digital transformation cut over and you've gone through one of these runs of a cutover plan. Sometimes you learn a lot and you get a lot of different suggestions on how to improve the cutover plan. And they're coming from you from a variety of different places in a variety, different resources. Literally dozens, if not hundreds of change requests in order to make sure that we capture all of them and that we govern them, and that we analyze them in an appropriate manner. There's a couple of details here that we're capturing because of the uniqueness associated with the cutover plan. </p>
+---
 
-# [Cutover Tasks](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Cutover-Tasks-(Detail-Page))
-<p align="justify">An AMIGO cutover task is a single step or a task within an AMIGO cut over project plan. Each individual cutover project plan will be set up as an independent project within your program. Now, as the cutover manager, you will build a cutover task to a given cutover project plan. Now, what're all the tasks that are built into your kind of project plan? The cutover manager will then submit the project for approval. So let's discuss the relationships associated with an AMIGO cutover task. First, we have the project that we've just been talking about where a project can have multiple cutover tasks. However, a cutover task is associated with one and only one project.</p>
+## 📖 Overview
 
-# [Gates](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gates-(Detail-Page))
+The Operational Readiness module in AMIGO provides comprehensive functionality for managing all aspects of cutover planning and go-live activities. From cutover task planning to event journaling, AMIGO ensures a controlled and documented transition to production.
 
-# [Gate Metrics and Results](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Gate-Metrics-and-Results-(Detail-Page))
+---
+
+## 📋 Operational Readiness Objects
+
+### Cutover Planning
+
+| Object | Description |
+|--------|-------------|
+| [Cutover Deliverable](https://platinum-pmo-llc.github.io/amigo-wiki/Cutover-Deliverable-(Detail-Page)) | Go-live deliverables and dependencies |
+| [Cutover Tasks](https://platinum-pmo-llc.github.io/amigo-wiki/Cutover-Tasks-(Detail-Page)) | Individual steps in the cutover plan |
+
+### Event & Change Management
+
+| Object | Description |
+|--------|-------------|
+| [Cutover Event Journal](https://platinum-pmo-llc.github.io/amigo-wiki/Cutover-Event-Journal-(Detail-Page)) | Go-live event logging and documentation |
+| [Cutover Plan Change Requests](https://platinum-pmo-llc.github.io/amigo-wiki/Cutover-Plan-Change-Requests-(Detail-Page)) | Cutover plan change management |
+
+### Phase Gates
+
+| Object | Description |
+|--------|-------------|
+| [Gates](https://platinum-pmo-llc.github.io/amigo-wiki/Gates-(Detail-Page)) | Go/No-Go decision points |
+| [Gate Metrics and Results](https://platinum-pmo-llc.github.io/amigo-wiki/Gate-Metrics-and-Results-(Detail-Page)) | Readiness metrics and sign-off |
+
+---
+
+## 🔗 Key Relationships
+
+```text
+Cutover Project → Cutover Tasks → Cutover Deliverables
+       ↓
+Cutover Event Journal (issues/events during cutover)
+       ↓
+Cutover Plan Change Requests (improvements for next run)
+       ↓
+Gates → Gate Metrics and Results (Go/No-Go decisions)
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Operational Readiness in AMIGO supports the critical go-live planning and execution activities essential for successful deployment. By providing comprehensive cutover planning and event tracking, program teams can manage the high-stakes transition to production with confidence.
+
+### Common Use Cases
+
+- **Cutover Planning**: Define detailed cutover tasks with owners, durations, and dependencies
+- **Dress Rehearsals**: Execute mock cutover runs to validate timing and identify issues
+- **Event Journaling**: Document events and issues during cutover for continuous improvement
+- **Go/No-Go Decisions**: Track gate metrics to make informed deployment decisions
+
+---
+
+*Related: [Testing](https://platinum-pmo-llc.github.io/amigo-wiki/Testing) | [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance)*

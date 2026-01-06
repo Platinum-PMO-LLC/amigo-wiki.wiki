@@ -15,8 +15,8 @@ Relationship of Portfolio with its lower-level hierarchy or child objects.
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the associated Organization record will be updated in Portfolio | The users (having Organization) Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
+Organization | Any changes in the associated Organization record will be updated in Portfolio | The users (having Organization) Invited in the Organization record will have the access to the particular Deliverable | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in Deliverable | The users Invited in the Organization record  and portfolio using the same hierarchy  will have the access to the particular Deliverable | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
 
 ## Available features
 
@@ -226,7 +226,7 @@ In this Tab, the Approval History is visualized. When the record is sent for app
 
 ## Projects
 
-<p align="justify">In the Projects Tab, the Users will be able to view the Project/s related to this Program they are viewing. The Project is a Child Object of a Program and has a One-To-Many Relationship with it, which means the Users can create more than one Project record associated with one Program. It contains the Project record/s names which are created and associated with this particular Program. For more information about the Project object please [visit this page.](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page)).</p>
+<p align="justify">In the Projects Tab, the Users will be able to view the Project/s related to this Program they are viewing. The Project is a Child Object of a Program and has a One-To-Many Relationship with it, which means the Users can create more than one Project record associated with one Program. It contains the Project record/s names which are created and associated with this particular Program. For more information about the Project object please [visit this page.](https://platinum-pmo-llc.github.io/amigo-wiki/Projects-(Detail-Page)).</p>
 
 <img width="934" alt="image" src="https://user-images.githubusercontent.com/85743317/211604183-47af1f59-65e5-4055-b81b-5a5197384a46.png">
 
@@ -239,7 +239,7 @@ In this Tab, the Approval History is visualized. When the record is sent for app
 ## Insights and Accelerators
 
 <p align="justify">If a User clicks on this Tab, they will be able to see all the Insights & Accelerators related to the particular Program. Each Insights & Accelerator help the users if they get stuck, or looking for those special leading practices to help them accelerate their initiative.
-To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
+To know more about the Insights & Accelerators, please visit this [Page](https://platinum-pmo-llc.github.io/amigo-wiki/Insights-and-Accelerators-(Detail-Page)).</p>
 
 <img width="515" alt="image" src="https://user-images.githubusercontent.com/85743317/211598998-16ac9a43-69ca-4c4f-a204-da983d030ff7.png">
 
@@ -249,4 +249,4 @@ To know more about the Insights & Accelerators, please visit this [Page](https:/
 
 <img width="926" alt="image" src="https://user-images.githubusercontent.com/85743317/211594939-ca77c0e2-27e9-4dca-945c-12fb40aad018.png">
 
-## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

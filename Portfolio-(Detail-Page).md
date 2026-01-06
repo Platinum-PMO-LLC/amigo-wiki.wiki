@@ -34,7 +34,7 @@
   * [Programs](#programs)
   * [Insights & Accelerators](#insights---accelerators)
   * [Other Related](#other-related)
-    + [**References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))]
+    + [**References** - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))]
 
 # Introduction
 
@@ -48,7 +48,7 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in Portfolio | The users Invited in the Organization record will have the access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in Portfolio | The users Invited in the Organization record will have the access to the particular Portfolio | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
 
 ## Available features
 
@@ -72,7 +72,7 @@ Action Button Reference image from AMIGO App (below image)
 
 ### Other user cases for Invite User Feature
 
-To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)#invite-users)
+To Invite a Program Level User to Program records please refer to this ref: [Click Here](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page)#invite-users)
 
 ### Approvals
 
@@ -108,7 +108,7 @@ After submitting the Portfolio Evaluation, if the user clicks on the Portfolio E
 
 ### Program Evaluation Score
 
-<p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to [this section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#evaluation-dashboard).
+<p align="justify">Now, after the first stage of the Portfolio Evaluation, here comes the second stage where the users have to use this quick action Program Evaluation Score. A modal will appear and the users need to fill in the Criteria Score when the Program Evaluation Score button is clicked. The Total Weight depends on the Criteria Score since the Total Weight is equal to the Sum of the (Criteria Weight * Program Score selected per criteria). As mentioned before, in this case, the users should save before submitting the score for best practice so that you can perform as many changes as per their requirement before final submission. Because the Total Weight changes based on the given Program score per Criteria. After submitting it, the Program Score gets reflected on the Evaluation Dashboard. To learn more about this part refer to [this section](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page)#evaluation-dashboard).
 When the Program Evaluation Score is submitted, users need to click on the Approvals button to complete the Evaluation, and then the Portfolio status changes to 'Evaluation Completed'. Once this process gets completed, the users (who must be the Portfolio owner) will be able to send the portfolio evaluation request again. This is how the process can be performed.</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206472443-5407130c-89fb-4a06-b539-348987201d5e.png)
@@ -386,7 +386,7 @@ When a user clicks on this tab, he/she will be able to view the Portfolio Level 
 
 ## Portfolio Evaluation Request
 
-<p align="justify">In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name, and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. The Evaluated column contains a checkbox which stays unchecked when the Evaluation is in Process and becomes checked when the station changes to Evaluation Completed. To know more about this feature please refer to [this section] (https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request). </p>
+<p align="justify">In this tab, the users will be able to view the Portfolio Evaluation Request Name, Criteria Weight and Evaluated status. The Portfolio Evaluation Request Name implies the Criteria Name, and the Criteria weight is the respective values of the criteria weight, given by the users at the time of performing the Portfolio Evaluation Request. The Evaluated column contains a checkbox which stays unchecked when the Evaluation is in Process and becomes checked when the station changes to Evaluation Completed. To know more about this feature please refer to [this section] (https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page)#portfolio-evaluation-request). </p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206503266-03090fd5-317c-4490-8aae-0e79d607b8d6.png)
 
@@ -408,13 +408,13 @@ By clicking on the table icon the tab switch to the Tabular view of the Evaluati
 
 ## Programs
 
-<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of a Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Portfolio. For more information about the Program Object please refer to this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page)).</p>
+<p align="justify">In the Programs Tab, the Users will be able to view the Program/s related to the particular Portfolio they are viewing. The Program is a Child Object of a Portfolio and has a One-To-Many Relationship with it, which means the Users can create more than one Program record associated with one Portfolio. This Tab contains the record names of those Programs which are created and associated with the particular Portfolio. For more information about the Program Object please refer to this [Page](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page)).</p>
 
 ![image](https://user-images.githubusercontent.com/85743317/206252252-f922de03-cde4-42a0-8068-eda4cc7175d5.png)
 
 ## Insights & Accelerators
 
-<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Portfolio. Each Insights & Accelerators record contains useful content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page)).</p>
+<p align="justify">If a User clicks on this Tab, he/she will be able to see all the Insights & Accelerators related to the particular Portfolio. Each Insights & Accelerators record contains useful content that guides the User about the features of a particular object and how to use them in AMIGO. To know more about the Insights & Accelerators, please visit this [Page](https://platinum-pmo-llc.github.io/amigo-wiki/Insights-and-Accelerators-(Detail-Page)).</p>
 
 <img width="568" alt="image" src="https://user-images.githubusercontent.com/85743317/206252897-b92a019c-7562-4d2f-9342-5534dc03138b.png">
 
@@ -422,4 +422,4 @@ By clicking on the table icon the tab switch to the Tabular view of the Evaluati
 
 <p align="justify">The Other Related Tab contains the Notes & Attachments section where any document related to the particular Organization record can be uploaded and saved for work. Besides this section contains the other objects related list are present (those that have a lookup relationship with the Organization) along with the Historical Comment section.</p>
 
-### **References** - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### **References** - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

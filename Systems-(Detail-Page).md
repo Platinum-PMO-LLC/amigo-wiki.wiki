@@ -33,7 +33,7 @@ The attached image showcases the Highlights Panel on the System record page. Thi
 
 ### Approvals
 When the user wants to define the Approval Processes and who's going to be signing off on the disposition of those systems, the `Approvals` button can be used to perform, this action. Typically, it's hand in hand with the RACI chart. The Approvals button feature progresses only when the RACI Chart is assigned.
-To learn about the `RACI Chart` feature, please [click here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/RACI-Chart).
+To learn about the `RACI Chart` feature, please [click here](https://platinum-pmo-llc.github.io/amigo-wiki/RACI-Chart).
 
 ### Add Data Table
 When the user/s is gonna define all the tables associated with those systems, also known as your database that is using the system, then using the `Add Data Table` button the action can be performed. 
@@ -68,4 +68,4 @@ The Delete button is to delete the record as per the user's wish.
 
 ## Business Usage
 
-## References - [Technology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Technology), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

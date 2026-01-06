@@ -25,4 +25,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

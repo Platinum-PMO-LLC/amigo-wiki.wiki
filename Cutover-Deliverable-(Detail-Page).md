@@ -24,4 +24,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Operational Readiness](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Operational-Readiness)
+## References - [Operational Readiness](https://platinum-pmo-llc.github.io/amigo-wiki/Operational-Readiness)

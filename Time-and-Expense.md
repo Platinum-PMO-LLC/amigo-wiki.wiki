@@ -1,11 +1,60 @@
-# [Time Reports](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-Reports-(Detail-Page))
-<p align="justify">Time reports start every Monday and every Sunday following the ISO eighty-six. So one standard. However, there are a couple of things that are a little bit different for the end of the month and the beginning of the month's time. Reports can be partial weeks at the end of the month to allow for a month in accounting and billing. And then a start date of the first week of each month can be any day of the week and their first week will end on the first Sunday of that month. So here are some of the relationships associated with an AMIGO Time report. First, we're going to have the time tracking details. And these are generally the detailed records that show how much time was spent each day working on the work packages that were efforts for that day. Then we have our insights and accelerators and also their custom-defined resources and how to best use the AMIGO capabilities for time reporting in your organization. And then we have our historical comments. And this is documenting each time the report record and any changes to the time report record that happen over time.</p>
+# ⏰ Time and Expense
 
-# [Time Tracking Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Time-Tracking-Details-(Detail-Page))
-<p align="justify">Time tracking details are the detailed records with any time report that show how much time was spent each day working on the work packages that were an effort. Now, as a user, you can have as many time tracking details assigned to any day of the week and a day of that time reporting period. It all depends on the number of work packages that you worked on during a given day as needed. Here are some of the relationships associated with a time-tracking detail record within Armijo. Well, first you have the time tracking report itself. And this is the report that the detailed record is associated with. A detailed record can only be associated with a one-time tracking report and a time track and report can have many detailed records. Then you have the time approver. Now, the time approver is actually associated with the detailed record of the time tracking detailed record within the TIME report.</p>
+> Time tracking and expense management capabilities within the AMIGO platform.
 
-# [Expense Report](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Expense-Report-(Detail-Page))
-<p align="justify">When looking at our AMIGO platform diagram, expense reports are a people-based and a governance-based activity under our integrated core. And the AMIGO Expense report is a report that shows the recording of the expenses from working on a project that has been accumulated by a user over a given time. Now, these restorations are defined by the program. You can have expense reports that are weekly, bi, monthly, monthly or other, all depending on your program's cadence. Expenses are associated with a project. If you want to capture expenses at the program level, then what you want to do is select the not-applicable project within that program. And this will be the indicator to say that these are program-level expenses. So let's discuss the relationships associated with an expense report within AMIGO. First, you have the expense tracking details. Now, these are going to be the detailed records or the expense receipts that show how much an expense was and how it should be categorized within your report.</p>
+---
 
-# [Expense Tracking](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Expense-Tracking-(Detail-Page)) 
-<p align="justify">Expense tracking details are those detailed records or think of your detailed receipts that show just how much an expense was and how it should be categorized and tracked to our projects within our programs. Within AMIGO we have the expense track and report and all our tracking details are going to be associated with a given expense report. Now, especially the poor can have many expense tracking details, but that expense tracking detail can only be associated with one and only one expense report.</p>
+## 📖 Overview
+
+The Time and Expense module in AMIGO provides comprehensive functionality for tracking time spent on work packages and managing project expenses. From weekly time reports to detailed expense tracking, AMIGO ensures accurate resource utilization and cost management.
+
+---
+
+## 📋 Time and Expense Objects
+
+### Time Tracking
+
+| Object | Description |
+|--------|-------------|
+| [Time Reports](https://platinum-pmo-llc.github.io/amigo-wiki/Time-Reports-(Detail-Page)) | Weekly time reports (ISO 8601 standard) |
+| [Time Tracking Details](https://platinum-pmo-llc.github.io/amigo-wiki/Time-Tracking-Details-(Detail-Page)) | Daily time entries per work package |
+
+### Expense Management
+
+| Object | Description |
+|--------|-------------|
+| [Expense Report](https://platinum-pmo-llc.github.io/amigo-wiki/Expense-Report-(Detail-Page)) | Expense reports by period (weekly, monthly) |
+| [Expense Tracking](https://platinum-pmo-llc.github.io/amigo-wiki/Expense-Tracking-(Detail-Page)) | Individual expense line items and receipts |
+
+---
+
+## 🔗 Key Relationships
+
+```text
+Time Report → Time Tracking Details → Work Packages
+      ↓
+Time Approver (RACI-based approval)
+
+Expense Report → Expense Tracking Details → Projects
+      ↓
+Expense Approver (RACI-based approval)
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Time and Expense management in AMIGO supports the critical resource tracking and cost management activities essential for accurate project accounting. By linking time entries to work packages and expenses to projects, program teams can track actual effort and costs against plans.
+
+### Common Use Cases
+
+- **Time Tracking**: Record daily time spent on work packages for resource utilization
+- **Time Approval**: Route time reports through RACI-based approval workflows
+- **Expense Tracking**: Record project expenses with receipts and categorization
+- **Billing Support**: Generate time and expense data for client billing or internal accounting
+
+---
+
+*Related: [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management) | [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)*

@@ -12,7 +12,7 @@
     + [Related](#related)
     + [Details](#details)
   * [Business Usage](#business-usage)
-  * [References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
+  * [References - [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)]
 
 # Introduction
 <p align="justify">We can navigate Action Items from the Road Map. We go into our governance section, and here are our action items. We can click on a brand new one to kind of show you the type of information that will be on an action item. We're going to have our general information, the organization, the portfolio, the program, and the project. You put your action name, the type of action that it is, and the coordinator. If you don't need a coordinator and know who will own it, you can go right through to the action item owner and then the person who's going to sign off. So, if you don't know these two individuals, I would give it to the coordinator and have the coordinator figure it out. You want to put the associated deliverable. If there are any meeting minutes where this action item came from, you can put that in there and then the due date. And then you put a description of what that action item is in a historical comment. </p>
@@ -25,12 +25,12 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Any changes in the Organization record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Any changes in the Portfolio record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Program | Any changes in the Program record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
-Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
-Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Work Packages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Packages-(Detail-Page))
+Organization | Any changes in the Organization record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Any changes in the Portfolio record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
+Program | Any changes in the Program record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Program](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Projects](https://platinum-pmo-llc.github.io/amigo-wiki/Projects-(Detail-Page))
+Deliverable | Any changes in the Deliverable record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Deliverables](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverables-(Detail-Page))
+Work Package | Any changes in the Work Package record will be updated in this Action Item | The users Invited in the Organization record will have access to the particular Portfolio | [Work Packages](https://platinum-pmo-llc.github.io/amigo-wiki/Work-Packages-(Detail-Page))
 
 ## How to create an Action Item in AMIGO
 
@@ -96,7 +96,7 @@ The Details Tab contains detailed information about the Action Item record in th
 <li><b>Action Items Coordinator</b> - An Action Item Coordinator has the responsibility to ensure that an Action Item is resolved within the Program's Service Level Agreements for the given severity and priority. </li>
 <li><b>Action Items Owner</b> - An Action Item owner is responsible to resolve the action item. </li>
 <li><b>Action Items Signoff Owner</b> - An Action Item Signoff Owner is responsible to close the action item once it is resolved. </li>
-<li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. To learn more about this quick action feature, refer to [here](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page)#add-action). </p></li>
+<li><p align="justify"><b>Associated Deliverable</b> - The Associated Deliverable field is a mandatory field in the action item page layout, while creating this record, this field needs to fill. If there is a deliverable associated with the project of this action item record, then only this associated deliverable field populates the value. In the Deliverable record page, there is a quick action present by which an Action Item record can be created. In that case, also the associated deliverable field gets added to the action item record. To learn more about this quick action feature, refer to [here](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverables-(Detail-Page)#add-action). </p></li>
 <li><b>Object</b> - This field populates the record name of Object(another custom object in AMIGO). To populate a value in this field, there must be an existing (or newly created by the user) Object record that is created under the same hierarchy of this particular action item, that also must be associated with the associated Deliverable record of this action item.</li>
 <li align="justify"><b>Meeting Minutes</b> - If there is a meeting minutes record associated with the same hierarchy as this action item, then this field populated the record. A meeting minute contains all the meeting details and actions needed to be done that have been discussed in a meeting, and with the help of this field, the users can associate that with this action item record. </li>
 <li><b>Due Date</b> - In this field, the due date can be assigned for this record. When this field is edited, a calendar will be displayed from which the date can be selected. </li>
@@ -111,7 +111,34 @@ The Details Tab contains detailed information about the Action Item record in th
 <p><h4><u>Historical Comment Overview</u></h4></p>
 <p align="justify">This section contains three columns/fields - Created Date, Created By, and the comment itself. Historical Comment is provided whenever a record is created and at the time of making any modifications by editing it. The best practice that should be followed by the users is to leave an appropriate comment every time they are making any kind of modifications in the record so that in the future the changes could be kept on track. </p>
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+### PMO Application
+
+Action Items in AMIGO support the critical task management activities that fall outside formal project work packages. They provide a governed mechanism for tracking follow-up activities arising from meetings, governance reviews, and ad-hoc requests while maintaining full RACI accountability.
+
+### Common Use Cases
+
+- **Meeting Follow-ups**: Track action items arising from steering committee meetings, status reviews, and team meetings
+- **Governance Actions**: Document corrective actions from audit findings, gate reviews, or quality assessments
+- **Ad-hoc Requests**: Manage requests from stakeholders that don't warrant a formal work package
+- **Issue Resolution Tasks**: Track specific tasks required to resolve logged issues
+- **Risk Mitigation Activities**: Document and track risk response actions
+
+### Key Benefits
+
+| Benefit | Description |
+|---------|-------------|
+| **Accountability** | Clear ownership through coordinator, owner, and sign-off roles |
+| **Traceability** | Link to meeting minutes, deliverables, and work packages |
+| **Visibility** | AI Messenger notifications keep stakeholders informed |
+| **Governance** | Approval workflow ensures proper oversight |
+
+---
+
+## 📚 References
+
+- [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) - RAID management overview
+- [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management) - Work package management
+- [Meeting Minutes](https://platinum-pmo-llc.github.io/amigo-wiki/Meeting-Minutes-(Detail-Page)) - Meeting documentation
 

@@ -1,7 +1,7 @@
 # Introduction
 
 ## Key Relationship
-The Benefit has a key lookup relationship with Organization, Portfolio, and Program Financial objects, since without these three objects users will not be able to create a Benefit record in AMIGO. Benefit Tracking has a lookup relationship with two other objects - Measures & Metrics, and Job Roles, but these are not mandatory. After a Benefit record gets created, the users will be able to link this Benefit with other objects using some quick actions. Benefit Tracking has also a parent-child relationship with the Benefit Tracking Details object. To know in detail please refer to the: [Available Features Section](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Benefit-Tracking-(Detail-Page)#available-features)
+The Benefit has a key lookup relationship with Organization, Portfolio, and Program Financial objects, since without these three objects users will not be able to create a Benefit record in AMIGO. Benefit Tracking has a lookup relationship with two other objects - Measures & Metrics, and Job Roles, but these are not mandatory. After a Benefit record gets created, the users will be able to link this Benefit with other objects using some quick actions. Benefit Tracking has also a parent-child relationship with the Benefit Tracking Details object. To know in detail please refer to the: [Available Features Section](https://platinum-pmo-llc.github.io/amigo-wiki/Benefit-Tracking-(Detail-Page)#available-features)
 
 ## Important Field Dependencies
 <html>
@@ -44,4 +44,4 @@ This action button clears all the data of the Quarter fields in Benefit all at a
 
 ## Business Usage
 
-## References - [Value Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Value-Management), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map)), [Program Financial](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-Financial-(Detail-Page))
+## References - [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map)), [Program Financial](https://platinum-pmo-llc.github.io/amigo-wiki/Program-Financial-(Detail-Page))

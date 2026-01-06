@@ -52,4 +52,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

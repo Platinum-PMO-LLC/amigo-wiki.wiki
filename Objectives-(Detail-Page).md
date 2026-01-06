@@ -25,4 +25,4 @@ The `Measures and Metrics` button is used to tie Measures and Metrics to objecti
 
 ### Business Usage
 
-### References - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### References - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

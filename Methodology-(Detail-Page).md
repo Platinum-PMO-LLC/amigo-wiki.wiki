@@ -52,4 +52,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance), [Proccess](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process)
+## References - [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance), [Proccess](https://platinum-pmo-llc.github.io/amigo-wiki/Process)

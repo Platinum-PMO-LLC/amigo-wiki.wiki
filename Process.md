@@ -1,12 +1,58 @@
-# [Business Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Business-Process-(Detail-Page))
-<p align="justify">A business process is part of a business process hierarchy, which is a representation of the course of decomposition of complex processes into their lower-level processes. Basically taking those big rock processes and breaking them down into smaller rocks. Now, AMIGO supports unlimited decomposition. However, we do recommend that your hierarchies have no more than five levels. Were they a fourth or fifth level of your business process, decomposition is getting down to the lowest level, which we refer to as the elementary procedure AMIGO. Business processes can also be part of a business process flow, which is a representation of the sub-processes required to complete a defined process. And this is usually done at a level 3 or level 4 getting down into how processes secrets with one another.</p>
+# ⚙️ Process Management
 
-# [Business Transaction Library](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Business-Transaction-Library-(Detail-Page))
-<p align="justify">A business process can have multiple business transactions. However, then that lowest level, that level for a level five can have one and only one business transaction. And then a business transaction can be used across multiple business processes. Our business transactions are also associated with our work packages. A business transaction can be associated with multiple work packages. However, a work package could only have to be associated with one and only one business transaction. It's associated with a defect log, our defect log as we're going through and we're running our test components, as you can see right next to it, the test components. We want to be able to assign business transactions to test components so we can test out those business transactions. Sometimes that's going to generate a defect. So we want to be able to create a defect associated with that business transaction. And a defect can have only one business transaction, but that business transaction could generate multiple defects.</p>
+> Business process and methodology management capabilities within the AMIGO platform.
 
-# [Methodology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Methodology-(Detail-Page))
-<p align="justify">A methodology is defined as a system of practices, techniques, procedures, and rules used by those who work in a particular discipline. Now, because of the variety of things that happen in a program, you might need different methodologies and different methodologies have different strategies that aid in managing the execution of your program and its delivery. Now AMIGO supports the ability to use any and all methodologies that you choose to run a project within one of your programs. The AMIGO methodology functionality allows you to build your methodology right into the AMIGO platform and integrate it with the delivery of all your initiatives. So everyone on your AMIGO platform will know how your organization wants to run and deliver its initiatives.</p>
+---
 
-# [Methodology Activity](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Methodology-Activity-(Detail-Page))
-<p align="justify">The AMIGO methodology activity houses all the information for an individual step or activity in a methodology. You'll have the methodology activity name, the associated methodology, the phase of the methodology, the purpose, and the inputs needed in order to perform the activities within that component of the methodology. The key activities and procedures that need to be executed in order to effectively complete that methodology activity. As well as the outputs that will result as a result of executing that portion of the methodology activity.
-Now, the methodology is integrated into the fabric of AMIGO. AMIGO methodology activities that are directly related to the work package types that you define for your program. These work package types represent the formal inputs and former outputs of a given piece of methodology activity. This provides your users instant access to all the standard inputs needed to complete that activity in the methodology and complete their work and if inputs are not finished, this also gives them a point of reference to who to contact for a status of when they can expect to start their activities in order to keep your program going.</p>
+## 📖 Overview
+
+The Process module in AMIGO provides comprehensive functionality for documenting business processes and integrating implementation methodologies. From defining process hierarchies to linking methodology activities with deliverables, AMIGO ensures process clarity and methodology alignment.
+
+---
+
+## 📋 Process Objects
+
+### Business Process Management
+
+| Object | Description |
+|--------|-------------|
+| [Business Process](https://platinum-pmo-llc.github.io/amigo-wiki/Business-Process-(Detail-Page)) | Process hierarchy with up to 5 decomposition levels |
+| [Business Transaction Library](https://platinum-pmo-llc.github.io/amigo-wiki/Business-Transaction-Library-(Detail-Page)) | Process transactions linked to work packages |
+
+### Methodology Management
+
+| Object | Description |
+|--------|-------------|
+| [Methodology](https://platinum-pmo-llc.github.io/amigo-wiki/Methodology-(Detail-Page)) | Implementation practices, techniques, and procedures |
+| [Methodology Activity](https://platinum-pmo-llc.github.io/amigo-wiki/Methodology-Activity-(Detail-Page)) | Individual steps within a methodology |
+
+---
+
+## 🔗 Key Relationships
+
+```
+Business Process (Level 1-5)
+    ↓
+Business Transaction Library → Work Packages
+    ↓
+Methodology → Methodology Activity → Work Package Types
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Process management in AMIGO supports the critical business analysis and methodology integration activities essential for digital transformation success. By documenting business processes and linking them to implementation methodology, teams gain clear visibility into what needs to be transformed and how.
+
+### Common Use Cases
+
+- **Process Documentation**: Define business process hierarchies from high-level to elementary procedures
+- **Transaction Mapping**: Link business transactions to work packages for traceability
+- **Methodology Integration**: Build your organization's methodology directly into AMIGO
+- **Accelerated Onboarding**: Help new team members understand processes and expected work patterns
+
+---
+
+*Related: [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology) | [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)*

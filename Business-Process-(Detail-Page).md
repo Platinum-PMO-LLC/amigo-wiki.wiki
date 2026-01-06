@@ -50,4 +50,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Business Process](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Process), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+## References - [Business Process](https://platinum-pmo-llc.github.io/amigo-wiki/Process), [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

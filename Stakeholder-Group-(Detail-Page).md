@@ -20,6 +20,51 @@ The RACI Chart is the key relationships associated with the AMIGO Stakeholder Gr
 
 ![image](https://user-images.githubusercontent.com/85743317/184856339-2cd16ecc-27f9-498e-a768-ccfadb174447.png)
 
-## Business Usage
+## 💼 Business Usage
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People), [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+### PMO Application
+
+Stakeholder Groups organize individuals by their relationship to the program, enabling targeted communications and engagement strategies. They support stakeholder analysis using power/interest indicators for effective management.
+
+### Common Use Cases
+
+| Use Case | Description |
+|----------|-------------|
+| **Executive Sponsors** | Senior leadership oversight |
+| **Steering Committee** | Governance decision-makers |
+| **Project Team** | Core delivery team members |
+| **Business Users** | End users affected by changes |
+| **External Partners** | Vendors, consultants, regulators |
+
+### Stakeholder Analysis
+
+| Power | Interest | Strategy |
+|-------|----------|----------|
+| High | High | Manage Closely |
+| High | Low | Keep Satisfied |
+| Low | High | Keep Informed |
+| Low | Low | Monitor |
+
+### Group Types
+
+- **Internal Stakeholders**: Employees within the organization
+- **External Stakeholders**: Vendors, partners, customers
+- **Project Teams**: Delivery-focused groups
+- **Governance Bodies**: Decision-making committees
+
+### Engagement Planning
+
+1. **Identify** - Define stakeholder groups
+2. **Analyze** - Assess power and interest
+3. **Plan** - Develop engagement strategy
+4. **Engage** - Execute communication plan
+5. **Monitor** - Track stakeholder sentiment
+
+---
+
+## 📚 References
+
+- [People](https://platinum-pmo-llc.github.io/amigo-wiki/People) - People management
+- [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map)) - Organizational context
+- [Communications Register](https://platinum-pmo-llc.github.io/amigo-wiki/Communications-Register-(Detail-Page)) - Stakeholder communications
+- [RACI Chart](https://platinum-pmo-llc.github.io/amigo-wiki/RACI-Chart) - Role assignments

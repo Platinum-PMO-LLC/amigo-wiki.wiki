@@ -42,7 +42,7 @@
     + [Insights & Accelerators](#insights---accelerators)
     + [Other Related](#other-related)
 - [Business Usage](#business-usage)
-  * [References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)]
+  * [References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)]
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -61,10 +61,10 @@ A work package is the lowest level within our hierarchy and this is the lowest l
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization/Portfolio/Program | Any changes in the Organization/Portfolio/Program record will be updated in Work Package | The users Invited in the Organization record will have the access to the particular Work Package | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))/[Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))/[Program](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Program-(Detail-Page))
-Project | Any changes in the Project record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Projects](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Projects-(Detail-Page))
-Deliverables | A deliverable can have one or many work packages. However, a work package can only be associated with one deliverable. Any changes in the deliverable will be updated in the work package. | The users Invited in the Organization,program record and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Deliverables](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverables-(Detail-Page))
-Work Package Types | Work Package Type need to be created compusorily while creating a work package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Work Package Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Package-Types-(Detail-Page))
+Organization/Portfolio/Program | Any changes in the Organization/Portfolio/Program record will be updated in Work Package | The users Invited in the Organization record will have the access to the particular Work Package | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))/[Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))/[Program](https://platinum-pmo-llc.github.io/amigo-wiki/Program-(Detail-Page))
+Project | Any changes in the Project record will be updated in Work Package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Projects](https://platinum-pmo-llc.github.io/amigo-wiki/Projects-(Detail-Page))
+Deliverables | A deliverable can have one or many work packages. However, a work package can only be associated with one deliverable. Any changes in the deliverable will be updated in the work package. | The users Invited in the Organization,program record and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Deliverables](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverables-(Detail-Page))
+Work Package Types | Work Package Type need to be created compusorily while creating a work package | The users Invited in the Organization,program record  and portfolio ,project using the same hierarchy associated to the Project record will have the access to the particular Work Package| [Work Package Types](https://platinum-pmo-llc.github.io/amigo-wiki/Work-Package-Types-(Detail-Page))
 
 
 
@@ -268,4 +268,4 @@ In this section all the objects which are associated with this Work Package reco
 # Business Usage
 The use of work packages allows for multiple resources or multiple vendors or companies to own components of an overall deliverable. This is a very powerful piece of functionality that doesn't exist in other packages that allows you to provide that lower level, detailed ownership across different resources, across different teams, and different companies if need be based on the complexity of the overall deliverable.We can do perform non-data related types of work packages and data related types of work packages. 
 
-## References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

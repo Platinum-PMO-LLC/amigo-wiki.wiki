@@ -15,4 +15,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-References - [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Road-Map))
+References - [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map))

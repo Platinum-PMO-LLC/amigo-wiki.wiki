@@ -1,12 +1,64 @@
-# [Deliverable Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverable-Types-(Detail-Page))
-<p align="justify">A deliverable type is a mechanism to categorize the deliverables you want to create for your projects and programs. Typical deliverable types include reports. Interfaces. Conversions. Enhancements. Workflows. Test program documents. Project documents. You can do this in a variety of different ways. It's just how you want to categorize. These are some examples that I'm giving you right now. However, suppose you want to classify the types of deliverables you will be executing for your programs. In that case, your AMIGO administrator will work through program leadership to define the deliverable types for your program and they will maintain those.</p>
+# 🔧 Administration
 
-# [Work Package Types](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Work-Package-Types-(Detail-Page))
-<p align="justify">A work package type is a way of categorizing the standard types of work packages that are typically needed to complete one of its corresponding deliverable types. So the example I want to give you if you are creating a report deliverable type as an example, then at a minimum, you're probably going to want to create three separate work package types. You're going to have a report functional design work package. You're going to have to report the technical design work package and then you're going to have the report development and the corresponding unit test results work package.</p>
+> Platform setup and configuration capabilities within the AMIGO platform.
 
-# [CFG Approval](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/CFG-Approval-(Detail-Page))
-<p align="justify">CFG approvals are the behind-the-scenes configuration of the approval rules for every piece of functionality that requires RACI chart approval. AMIGO applies all the standard configurations that were responsible, accountable, consulted, and informed parties approved for the documents using the approval functionality. However, you can change this based on your custom configurations to either more tightly or loosely govern each functionality requiring our RACI chart approval. Now your AMIGO administrator will work with your program leadership to define their approval requirements for each one of these approval components within the AMIGO platform. </p>
+---
 
-# [Insights and Accelerators](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Insights-and-Accelerators-(Detail-Page))
-<p align="justify">What is an insight or an accelerator? Are those key pieces of information that you or your systems integrator bring to the table to help provide deeper insights into what you're trying to accomplish or accelerate to help accomplish it faster?
-As part of the AMIGO installation package, we provide you with some programs, leadership insights and accelerators, program management inside accelerators, and some how-to-use AMIGO accelerators as part of the standard package. And if these do not work for your organization, you're more than welcome to remove them if you choose to. Your AMIGO administrator will work with your program leaders and solution integrators to update these insights and accelerators on a case-by-case basis. So if your solutions integrators have some standard insights and accelerators, they would like to add them as part of the AMIGO package. They're more than welcome to do that as well. And we'll show you how to do that.</p>
+## 📖 Overview
+
+The Administration module in AMIGO provides comprehensive functionality for configuring and managing the platform. From defining deliverable types to setting up approval workflows, AMIGO ensures proper platform governance and customization.
+
+---
+
+## 📋 Administration Objects
+
+### Configuration Objects
+
+| Object | Description |
+|--------|-------------|
+| [Deliverable Types](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverable-Types-(Detail-Page)) | Categories for deliverables (reports, interfaces, etc.) |
+| [Work Package Types](https://platinum-pmo-llc.github.io/amigo-wiki/Work-Package-Types-(Detail-Page)) | Standard work package categories per deliverable type |
+| [CFG Approval](https://platinum-pmo-llc.github.io/amigo-wiki/CFG-Approval-(Detail-Page)) | RACI chart approval configuration rules |
+
+### Knowledge Management
+
+| Object | Description |
+|--------|-------------|
+| [Insights and Accelerators](https://platinum-pmo-llc.github.io/amigo-wiki/Insights-and-Accelerators-(Detail-Page)) | Best practices and accelerators library |
+
+### User Management
+
+| Object | Description |
+|--------|-------------|
+| [How to Add Users](https://platinum-pmo-llc.github.io/amigo-wiki/How-to-Add-or-invite-to-user-into-Amigo-org) | User onboarding guide |
+
+---
+
+## 🔗 Key Relationships
+
+```text
+Deliverable Types → Work Package Types (standard packages per deliverable)
+       ↓
+CFG Approval (approval rules for each component)
+       ↓
+Insights and Accelerators (guidance for each feature)
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Administration in AMIGO supports the critical platform setup and ongoing maintenance activities essential for effective program management. By providing comprehensive configuration options, administrators can tailor AMIGO to their organization's specific needs and methodology.
+
+### Common Use Cases
+
+- **Platform Setup**: Configure deliverable types and work package types for your methodology
+- **Approval Workflows**: Define RACI-based approval rules for governance activities
+- **Knowledge Management**: Maintain insights and accelerators to guide users
+- **User Onboarding**: Add and configure users with appropriate access
+
+---
+
+*Related: [People](https://platinum-pmo-llc.github.io/amigo-wiki/People) | [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology)*

@@ -1,18 +1,68 @@
-# [Test Plans](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Plan-(Detail-Page))
+# ✅ Testing
 
-# [Test Plan Details](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Plan-Details-(Details-Page))
+> Testing and quality assurance capabilities within the AMIGO platform for test planning, execution, and defect tracking.
 
-# [Test Scenarios](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Scenario-(Detail-Page))
-<p align="justify">A test scenario is a logical grouping of test cases. A test scenario may test the integration across all functional process teams or a subset of process teams within a given program's scope. We use the AMIGO test scenario functionality as the highest level note of the AMIGO Test Library to document all those unique test scenarios that can impact your business and test fail, therefore impacting your program delivery. The AMIGO Test Library is a reusable repository of testing content that can be leveraged over and over again to create an infinite variety of test plans that will be used during your program lifecycle as well beyond your program lifecycle as you're evolving your program and in sustaining your program. And coming up with those regression tests, you can continue to use this library repeatedly. So let's discuss the relationships associated with an AMIGO test scenario at the test scenario level. There is a direct relationship to test scenarios associated with the organization portfolio program and project relationship and test scenarios tied back to a combination of projects within a given program below the test scenario.</p>
+---
 
-# [Test Cases](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Case-(Detail-Page))
-<p align="justify">A test case, therefore, can have multiple test components. And a test component is a logical grouping of the steps that are used to test the transaction. And that transaction actually being the business process procedure or a component of a business process procedure that could be part of a given work package. What we're trying to do at the test component level is a test to validate that the system functions according to the business requirements and or the converted data.</p>
+## 📖 Overview
 
-# [Test Components](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Components-(Detail-Page))
-<p align="justify">A test component is a logical grouping of the steps that are used to test a transaction that is associated with a business process procedure or a component of a business process, a procedure, or a work package. So as I was just saying, a test component is a logical grouping of steps that are used to test a business transaction, which we define as a business process procedure or a component of a business process procedure from our business transaction library, or it could be testing and overall work package. What we're doing here is testing to validate that the system functions according to the business requirements and or if it's a work package. The converted data. Now we use our AMIGO Tess Library as a reusable repository of all this testing content that can be leveraged to create an infinite variety of test plants.</p>
+The Testing module in AMIGO provides comprehensive functionality for managing all aspects of testing throughout your digital transformation program. From test planning to defect resolution, AMIGO ensures quality assurance through a reusable test library approach.
 
-# [Test Steps](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Test-Steps-(Detail-Page))
-<p align="justify">As per our AMIGO platform diagram, you can imagine, very similar to our test components. The test steps, touch deliverables, work packages, and then depending on the work package, whether or data work packages or non-data work packages, test stuffs also interact with the people in the roles that are going to be executing those test steps within the daily activities of the jobs that they're assigned to. And we're all going to be governing our test plan or the test library to set up our upcoming test plans. So we're looking at our building blocks for testing. Test UPS's at the bottom of the test library and test that's essentially Eidos logical groupings of rules and requirements in the series of steps one is going to take. Essentially those working procedures on how to follow and execute the actual test. And from there we're going to go in. The neat thing about the test steps is this will allow us to go into the rules and requirements that we defined at the work package level.</p>
+---
 
-# [Defect Log](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Defect-Log-(Detail-Page))
-<p align="justify">In our AMIGO platform diagram, you can see that defects are part of the governance modules and it ties a lot back to our testing and all the stuff that we were talking about as part of the testing lessons. So what is a defect? Well, a defect is an error, a bug, or a misunderstanding in the design and development of the functionality that you laid out within the design of your program's product. And we used the AMIGO defect log as the functionality to document defects and govern them through the resolution process. So there are a few relationships at the AMIGO defect level.</p>
+## 📋 Testing Objects
+
+### Test Planning
+
+| Object | Description |
+|--------|-------------|
+| [Test Plans](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Plan-(Detail-Page)) | Test planning documentation and scheduling |
+| [Test Plan Details](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Plan-Details-(Details-Page)) | Detailed test plan information |
+
+### Test Library (Reusable)
+
+| Object | Description |
+|--------|-------------|
+| [Test Scenarios](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Scenario-(Detail-Page)) | Highest level - logical grouping of test cases |
+| [Test Cases](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Case-(Detail-Page)) | Individual test definitions |
+| [Test Components](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Components-(Detail-Page)) | Logical grouping of test steps |
+| [Test Steps](https://platinum-pmo-llc.github.io/amigo-wiki/Test-Steps-(Detail-Page)) | Individual test procedures and expected results |
+
+### Defect Management
+
+| Object | Description |
+|--------|-------------|
+| [Defect Log](https://platinum-pmo-llc.github.io/amigo-wiki/Defect-Log-(Detail-Page)) | Bug tracking and resolution management |
+
+---
+
+## 🔗 Key Relationships
+
+```text
+Test Plan → Test Plan Details
+    ↓
+Test Scenario → Test Cases → Test Components → Test Steps
+    ↓
+Defect Log ← (generated from failed tests)
+    ↓
+Business Transaction Library (for transaction-level testing)
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Testing in AMIGO supports the critical quality assurance activities essential for successful go-live. By providing a reusable test library, program teams can efficiently create test plans for each testing cycle while maintaining consistency and traceability.
+
+### Common Use Cases
+
+- **Test Planning**: Create comprehensive test plans for each testing phase (SIT, UAT, Regression)
+- **Test Library Management**: Build reusable test scenarios, cases, components, and steps
+- **Test Execution**: Track test execution results and identify failures
+- **Defect Management**: Log, track, and resolve defects through governance workflows
+
+---
+
+*Related: [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) | [Operational Readiness](https://platinum-pmo-llc.github.io/amigo-wiki/Operational-Readiness)*

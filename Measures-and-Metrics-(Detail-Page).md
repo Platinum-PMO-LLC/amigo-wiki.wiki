@@ -26,4 +26,4 @@ By using the `Add Data Field` button, Measures and Metrics can be tied up with t
 
 ### Business Usage
 
-### References - [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management), [Governance](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Governance)
+### References - [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management), [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance)

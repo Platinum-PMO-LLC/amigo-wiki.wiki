@@ -1,20 +1,62 @@
-# [Reports](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Reports)
-<p align="justify">A report is a list of records that meet the criteria you define. It’s displayed in Salesforce in rows and columns, and can be filtered, grouped, or displayed in a graphical chart. Every report is stored in a folder. Folders can be public, hidden, or shared, and can be set to read-only or read/write. You control who has access to the contents of the folder based on roles, permissions, public groups, and license types. You can make a folder available to your entire organization, or make it private so that only the owner has access.</p>
+# 📊 Reports and Dashboards
 
-# [Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Dashboard)
-<p align="justify">A dashboard is a visual display of key metrics and trends for records in your org. The relationship between a dashboard component and a report is 1:1; for each dashboard component, there is a single underlying report. However, you can use the same report in multiple dashboard components on a single dashboard (e.g., use the same report in both a bar chart and pie chart). Multiple dashboard components can be shown together on a single dashboard page layout, creating a powerful visual display and a way to consume multiple reports that often have a common theme, like sales performance, customer support, etc.</p>
+> Reporting and visual analytics capabilities within the AMIGO platform.
 
-# [My Messages](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/My-Messages)
+---
 
-In Experience Builder, click the Profile Header component on the Home page and select Include My Messages. The My Messages link appears in the user profile dropdown menu. Optionally, add other components to your pages to facilitate easy access to direct messages.
+## 📖 Overview
 
-# [Change Request Log Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Change-Request-Log-Dashboard)
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
-# [Issue Log Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Issue-Log-Dashboard)
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
-# [Key Decision Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Key-Decision-Dashboard)
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
-# [Lesson Learned Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Lesson-Learned-Dashboard)
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
-# [Risk Register Dashboard](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Risk-Register-Dashboard)
-## Reference:[Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+The Reports and Dashboards module in AMIGO provides comprehensive functionality for creating reports, building dashboards, and visualizing program data. From standard Salesforce reports to specialized governance dashboards, AMIGO ensures stakeholders have visibility into program health and progress.
+
+---
+
+## 📋 Reporting Objects
+
+### Core Reporting
+
+| Object | Description |
+|--------|-------------|
+| [Reports](https://platinum-pmo-llc.github.io/amigo-wiki/Reports) | List views with filtering, grouping, and charts |
+| [Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Dashboard) | Visual displays of key metrics and trends |
+| [My Messages](https://platinum-pmo-llc.github.io/amigo-wiki/My-Messages) | AI Messenger notifications and communications |
+
+### Governance Dashboards
+
+| Dashboard | Description |
+|-----------|-------------|
+| [Change Request Log Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Change-Request-Log-Dashboard) | Scope change metrics and status |
+| [Issue Log Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Issue-Log-Dashboard) | Issue tracking metrics and trends |
+| [Key Decision Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Key-Decision-Dashboard) | Decision velocity and status tracking |
+| [Lesson Learned Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Lesson-Learned-Dashboard) | Lessons learned metrics and categories |
+| [Risk Register Dashboard](https://platinum-pmo-llc.github.io/amigo-wiki/Risk-Register-Dashboard) | Risk metrics, heat maps, and trends |
+
+---
+
+## 🔗 Key Relationships
+
+```text
+Reports → Dashboard Components (1:1 relationship)
+    ↓
+Dashboards → Multiple Components (visual layout)
+    ↓
+Folders → Access Control (role-based permissions)
+```
+
+---
+
+## 💼 Business Usage
+
+### PMO Application
+
+Reports and Dashboards in AMIGO support the critical visibility and communication activities essential for program oversight. By providing pre-built governance dashboards and flexible reporting tools, program teams can quickly assess status and communicate with stakeholders.
+
+### Common Use Cases
+
+- **Executive Reporting**: Create dashboards for steering committee and executive visibility
+- **RAID Monitoring**: Use governance dashboards to track risks, actions, issues, and decisions
+- **Progress Tracking**: Build reports to monitor deliverable and work package completion
+- **Resource Utilization**: Report on time tracking and resource allocation
+
+---
+
+*Related: [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) | [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management)*

@@ -27,4 +27,4 @@ When setting up a job role the security profiles to all the different applicatio
 
 ## Business Usage
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
+## References - [People](https://platinum-pmo-llc.github.io/amigo-wiki/People)

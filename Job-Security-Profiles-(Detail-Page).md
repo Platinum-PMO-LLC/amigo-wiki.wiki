@@ -12,4 +12,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
+## References - [People](https://platinum-pmo-llc.github.io/amigo-wiki/People)

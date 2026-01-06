@@ -13,9 +13,9 @@
 
 Object | Usage Notes | Visibility | Filter & Search Criteria
 -- | -- | -- | --
-Organization | Modifications to the Organization record will be reflected in the Work Package Type | Users invited to the Organization record will gain access to the specific Work Package Type | [Organization](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Organization-(Detail-Page))
-Portfolio | Modifications to the Portfolio record will be reflected in the Work Package Type | Users invited to the Portfolio record will gain access to the specific Work Package Type | [Portfolio](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Portfolio-(Detail-Page))
-Deliverable Type | Modifications to the Deliverable Type record will be reflected in the Work Package Type | The users invited to the associated Organization and Portfolio record will have access to the particular Work Package Type | [Deliverable Type](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Deliverable-Types-(Detail-Page))
+Organization | Modifications to the Organization record will be reflected in the Work Package Type | Users invited to the Organization record will gain access to the specific Work Package Type | [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Detail-Page))
+Portfolio | Modifications to the Portfolio record will be reflected in the Work Package Type | Users invited to the Portfolio record will gain access to the specific Work Package Type | [Portfolio](https://platinum-pmo-llc.github.io/amigo-wiki/Portfolio-(Detail-Page))
+Deliverable Type | Modifications to the Deliverable Type record will be reflected in the Work Package Type | The users invited to the associated Organization and Portfolio record will have access to the particular Work Package Type | [Deliverable Type](https://platinum-pmo-llc.github.io/amigo-wiki/Deliverable-Types-(Detail-Page))
 
 <!--EndFragment-->
 </body>
@@ -79,4 +79,4 @@ Deliverable Type | Modifications to the Deliverable Type record will be reflecte
 
 ## Business Usage
 
-## References - [Administration](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Administration), [Scope Management](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Scope-Management)
+## References - [Administration](https://platinum-pmo-llc.github.io/amigo-wiki/Administration), [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management)

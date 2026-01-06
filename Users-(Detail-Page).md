@@ -79,4 +79,4 @@ You can choose a sensitive data flag using the below steps:<br>
 The other noteworthy thing that comes out of this illustration is the hierarchical inheritance of sensitive flags to the child records. If a record is marked as sensitive its underlying records inherit the sensitive flag. <br>
 For sensitive records, the record name will be visible to the user who does not have the corresponding sensitive flag set, but the details of the record shall not be visible.</p>
 
-## References - [People](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/People)
+## References - [People](https://platinum-pmo-llc.github.io/amigo-wiki/People)

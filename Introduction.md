@@ -1,57 +1,155 @@
+# 📖 Introduction to AMIGO
 
-# AMIGO Background and Description
-Platinum PMO believes that once the whole organization(employees, consultants and vendors alike) sees the interdependent pieces of the Digital Transformation puzzle, and how important each granular part is, making sure there is a way to thread the needle throughout, gives real clarity and understanding to it all. This is done by the Platinum PMO Software solution known as AMIGO. It provides unparalleled optics, interactivity, capabilities, and management of a program or project down to the work package level. Granular indeed!
-Applying one or multiple methodologies is not an issue either. As one of the core values is the RACI matrix integrated within the solution that ties each project element (Work Packages, Tests, Code, etc.) and the groups or people attached to those elements, regardless how far apart they are located, by what specific swim lane, or team they are a part of.
+> **AMIGO** - AI Managed Implementation Governance Office
 
-# Target Audience  
-This User manual is the guide for Admins, and other licensed users of the AMIGO software to create, update the different Project Management and Tracking Objects as listed in this document.  
+---
 
-# Pre Installation Tasks (ADMIN Only)
+## 🎯 What is AMIGO?
 
-![img.png](img.png)
+AMIGO is a comprehensive Salesforce-based program and project management platform designed for enterprise digital transformations. Built by Platinum PMO, AMIGO provides unparalleled optics, interactivity, and management capabilities from the program level down to individual work packages.
 
-# Post Installation Tasks (ADMIN Only)
+### Key Differentiators
 
-![img_1.png](image-resources/img_1.png)
+- **Granular Control**: Manage work down to the work package level with full traceability
+- **RACI Integration**: Responsibility assignment matrix built into every element
+- **AI Messenger**: Intelligent notifications that connect teams across the program
+- **Methodology Agnostic**: Support for any implementation methodology
+- **Reusable Test Library**: Build once, test many times across the program lifecycle
 
-# Getting Started
+---
 
-# AMIGO Utility Bar
+## 👥 Target Audience
 
+This documentation is designed for:
 
+| Role | Use Case |
+|------|----------|
+| **Administrators** | Platform setup, user management, and configuration |
+| **Program Leaders** | Strategic oversight and governance |
+| **Project Managers** | Day-to-day project execution and tracking |
+| **Team Members** | Work package execution and collaboration |
+| **Consultants** | Solution integration and methodology implementation |
 
+---
 
-## Road Map
-It's the platform that allows the Salesforce community to directly upvote which features they want to see as part of the Salesforce product.
-Road Map is needed for the navigation purpose.
+## 🚀 Getting Started
 
-![road map](https://user-images.githubusercontent.com/104622593/166637157-973f3047-33b0-4432-afb4-c62dd0ed1185.png)
+### For Administrators
 
-## My Favorites
-My Favorites let you quickly access frequently used object in Salesforce. They're similar to bookmarks in a web browser but better because your favorites are available no matter which device or browser you use to log into Lightning Experience.
-Objects which are used by an user on a random basis from Road Map can be kept in My favorite for regular uses.
-![My favourite](https://github.com/Platinum-PMO-LLC/amigo-wiki/blob/f824d53d3cb8a60b087eb9f15b5e3d84050a2060/resources/introduction/My%20favourite.png)
+#### Pre-Installation Tasks
 
+![Pre-Installation Tasks](img.png)
 
-## Custom User Notification
-How do I create a custom notification in Salesforce?
-Enter Notification Builder in the Quick Find box in Setup, then select Custom Notifications. Click New and add your Custom Notification Name and API Name, and supported channels. Sends a notification to the desktop notification tray. Sends an in-app and push notification to enabled supported apps.
-By this an user can configure if he/she will be responsible/informed then he or she will get the Mail or not.
+#### Post-Installation Tasks
 
-![notifi](https://user-images.githubusercontent.com/104622593/166637816-e1b7ab55-3dd7-42a1-9343-6f9a0d4ef821.png)
+![Post-Installation Tasks](image-resources/img_1.png)
 
+### For All Users
 
-# Navigating within AMIGO Application
-Road Map is not only the navigation process there are many other option like Tab selection,kanban view,Table view,Lists and Details view are used for the navigation purpose.
-* Tab:
-Tab in Salesforce is a User Interface to build records for objects and view records in objects. Objects are the database tables that permit us to store data specific to the organization.
-* Kanban View:
-Kanban views show records in a graphical way that helps you monitor your work and keep deals moving ahead. Kanban views are available for most objects, with exceptions such as tasks.
-* Table View:
-Table View display will allow you to easily view your data in rows, wrap text, and resize or sort by any column.
-* Lists and details View:
-With List Views you can quickly see particular segments of your data. Instead of spending the time to build a report when you just need to sort by one field (such a state or lead source), you can create a List View.
+1. **Log into Salesforce** and navigate to the AMIGO application
+2. **Explore the Road Map** to understand the platform structure
+3. **Set up My Favorites** for quick access to frequently used objects
+4. **Configure Notifications** to receive relevant updates
 
+---
 
+## 🧭 Navigating AMIGO
 
+### AMIGO Utility Bar
 
+The utility bar provides quick access to common functions and navigation elements.
+
+### Road Map
+
+The Road Map is your primary navigation tool for exploring AMIGO's capabilities.
+
+![Road Map](https://user-images.githubusercontent.com/104622593/166637157-973f3047-33b0-4432-afb4-c62dd0ed1185.png)
+
+### My Favorites
+
+Bookmark frequently used objects for quick access across any device or browser.
+
+![My Favorites](https://github.com/Platinum-PMO-LLC/amigo-wiki/blob/f824d53d3cb8a60b087eb9f15b5e3d84050a2060/resources/introduction/My%20favourite.png)
+
+### Custom User Notifications
+
+Configure your notification preferences to stay informed about relevant changes.
+
+![Notifications](https://user-images.githubusercontent.com/104622593/166637816-e1b7ab55-3dd7-42a1-9343-6f9a0d4ef821.png)
+
+---
+
+## 📱 Navigation Options
+
+AMIGO provides multiple ways to navigate and view your data:
+
+| View Type | Description |
+|-----------|-------------|
+| **Tab Selection** | Access object record lists via tabs |
+| **Kanban View** | Visual board for monitoring work progress |
+| **Table View** | Spreadsheet-style data display with sorting |
+| **Lists & Details** | Quick filtering and segmentation of records |
+
+---
+
+## 🏗️ Platform Architecture
+
+AMIGO is built around an integrated core with the following major components:
+
+```text
+Organization → Portfolio → Program → Project → Deliverable → Work Package
+                              ↓
+                    ┌─────────┴─────────┐
+                    │   Integrated Core │
+                    ├───────────────────┤
+                    │ • Organization    │
+                    │ • People          │
+                    │ • Process         │
+                    │ • Technology      │
+                    │ • Data            │
+                    │ • Governance      │
+                    └───────────────────┘
+```
+
+---
+
+## 📚 Documentation Structure
+
+This wiki is organized around the AMIGO Road Map:
+
+| Section | Description |
+|---------|-------------|
+| [Organization](https://platinum-pmo-llc.github.io/amigo-wiki/Organization-(Road-Map)) | Hierarchy and portfolio management |
+| [People](https://platinum-pmo-llc.github.io/amigo-wiki/People) | Users, roles, and stakeholder management |
+| [Process](https://platinum-pmo-llc.github.io/amigo-wiki/Process) | Business processes and methodology |
+| [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology) | Systems and environments |
+| [Data](https://platinum-pmo-llc.github.io/amigo-wiki/Data) | Data management and migration |
+| [Governance](https://platinum-pmo-llc.github.io/amigo-wiki/Governance) | RAID management and controls |
+| [Scope Management](https://platinum-pmo-llc.github.io/amigo-wiki/Scope-Management) | Programs, projects, deliverables |
+| [Value Management](https://platinum-pmo-llc.github.io/amigo-wiki/Value-Management) | Goals, benefits, and costs |
+| [Testing](https://platinum-pmo-llc.github.io/amigo-wiki/Testing) | Test library and defect management |
+| [Operational Readiness](https://platinum-pmo-llc.github.io/amigo-wiki/Operational-Readiness) | Cutover planning |
+| [Time & Expense](https://platinum-pmo-llc.github.io/amigo-wiki/Time-and-Expense) | Time and expense tracking |
+| [Reports & Dashboards](https://platinum-pmo-llc.github.io/amigo-wiki/Report-and-Dashboard) | Reporting and analytics |
+
+---
+
+## 🔗 Quick Links
+
+- [Quick Start Guide](https://platinum-pmo-llc.github.io/amigo-wiki/Quick-Start-Guide) - Get started in 5 minutes
+- [FAQ](https://platinum-pmo-llc.github.io/amigo-wiki/FAQ) - Frequently asked questions
+- [Glossary](https://platinum-pmo-llc.github.io/amigo-wiki/Glossary) - Key terms and definitions
+- [AMIGO Planner](https://amigo.my.salesforce.com) - Access Salesforce
+
+---
+
+## 📞 Support
+
+For support and feedback:
+
+- Follow us on [Twitter](https://twitter.com/platinumpmo)
+- Connect on [LinkedIn](https://www.linkedin.com/company/platinumpmo/mycompany/)
+
+---
+
+*© Platinum PMO LLC. All rights reserved.*

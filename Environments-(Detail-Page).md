@@ -24,4 +24,4 @@ Hyperlink to Project | Child |   |  
 
 ## Business Usage
 
-## References - [Technology](https://github.com/Platinum-PMO-LLC/amigo-wiki/wiki/Technology)
+## References - [Technology](https://platinum-pmo-llc.github.io/amigo-wiki/Technology)
